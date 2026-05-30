@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="32077">
+        <name>TC 15568841 - PASUDA_JGY</name>
+        <Folder id="32090">
+            <Style id="32078">
+                <IconStyle id="32079">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="32080">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="32081">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 15568841</name>
+            <Placemark id="32094">
+                <name>TC-15568841 (Loc: 7|22|1)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 15568841
+Location: 7|22|1
+Feeder: PASUDA_JGY
+Latitude: 23.1948408803998
+Longitude: 70.16807645559311</description>
+                <styleUrl>#32078</styleUrl>
+                <Point id="32093">
+                    <coordinates>70.16807645559311,23.1948408803998,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="32091">
+            <Style id="32082">
+                <IconStyle id="32083">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="32084">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="32085">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="32096">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8508897
+Location: 1
+Circuit: lt
+Feeder: PASUDA_JGY
+Latitude: 23.19485351561636
+Longitude: 70.16825918108225</description>
+                <styleUrl>#32082</styleUrl>
+                <Point id="32095">
+                    <coordinates>70.16825918108225,23.19485351561636,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="32098">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 8534858
+Location: 2
+Circuit: lt
+Feeder: PASUDA_JGY
+Latitude: 23.19484365398402
+Longitude: 70.168417096138</description>
+                <styleUrl>#32082</styleUrl>
+                <Point id="32097">
+                    <coordinates>70.168417096138,23.19484365398402,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="32100">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 8534859
+Location: 3
+Circuit: lt
+Feeder: PASUDA_JGY
+Latitude: 23.19475520743649
+Longitude: 70.16840402036905</description>
+                <styleUrl>#32082</styleUrl>
+                <Point id="32099">
+                    <coordinates>70.16840402036905,23.19475520743649,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="32102">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 8534860
+Location: 4
+Circuit: lt
+Feeder: PASUDA_JGY
+Latitude: 23.19456660345335
+Longitude: 70.16840066760778</description>
+                <styleUrl>#32082</styleUrl>
+                <Point id="32101">
+                    <coordinates>70.16840066760778,23.19456660345335,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="32104">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 8534861
+Location: 5
+Circuit: lt
+Feeder: PASUDA_JGY
+Latitude: 23.19433423804951
+Longitude: 70.16838926821947</description>
+                <styleUrl>#32082</styleUrl>
+                <Point id="32103">
+                    <coordinates>70.16838926821947,23.19433423804951,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="32106">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 8534862
+Location: 6
+Circuit: lt
+Feeder: PASUDA_JGY
+Latitude: 23.19410865215183
+Longitude: 70.16836781054735</description>
+                <styleUrl>#32082</styleUrl>
+                <Point id="32105">
+                    <coordinates>70.16836781054735,23.19410865215183,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="32108">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8534863
+Location: 1
+Circuit: rabari
+Feeder: PASUDA_JGY
+Latitude: 23.19468032059267
+Longitude: 70.1680700853467</description>
+                <styleUrl>#32082</styleUrl>
+                <Point id="32107">
+                    <coordinates>70.1680700853467,23.19468032059267,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="32110">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 8534864
+Location: 2
+Circuit: rabari
+Feeder: PASUDA_JGY
+Latitude: 23.1945203769463
+Longitude: 70.16805466264486</description>
+                <styleUrl>#32082</styleUrl>
+                <Point id="32109">
+                    <coordinates>70.16805466264486,23.1945203769463,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="32092">
+            <Style id="32088">
+                <LineStyle id="32089">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="32086">
+                <LineStyle id="32087">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="32112">
+                <name>1 → TC-15568841</name>
+                <description>Pole to TC Connection
+From: 8508897 (Loc: 1)
+To: TC-15568841 (Loc: 7|22|1)
+Span Length: 18.73</description>
+                <styleUrl>#32088</styleUrl>
+                <LineString id="32111">
+                    <coordinates>70.16825918108225,23.19485351561636,0.0 70.16807645559311,23.1948408803998,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="32114">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 8534858 (Loc: 2)
+To: 8508897 (Loc: 1)
+Span Length: 16.18</description>
+                <styleUrl>#32086</styleUrl>
+                <LineString id="32113">
+                    <coordinates>70.168417096138,23.19484365398402,0.0 70.16825918108225,23.19485351561636,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="32116">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 8534859 (Loc: 3)
+To: 8534858 (Loc: 2)
+Span Length: 9.93</description>
+                <styleUrl>#32086</styleUrl>
+                <LineString id="32115">
+                    <coordinates>70.16840402036905,23.19475520743649,0.0 70.168417096138,23.19484365398402,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="32118">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 8534860 (Loc: 4)
+To: 8534859 (Loc: 3)
+Span Length: 20.97</description>
+                <styleUrl>#32086</styleUrl>
+                <LineString id="32117">
+                    <coordinates>70.16840066760778,23.19456660345335,0.0 70.16840402036905,23.19475520743649,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="32120">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 8534861 (Loc: 5)
+To: 8534860 (Loc: 4)
+Span Length: 25.86</description>
+                <styleUrl>#32086</styleUrl>
+                <LineString id="32119">
+                    <coordinates>70.16838926821947,23.19433423804951,0.0 70.16840066760778,23.19456660345335,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="32122">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 8534862 (Loc: 6)
+To: 8534861 (Loc: 5)
+Span Length: 25.18</description>
+                <styleUrl>#32086</styleUrl>
+                <LineString id="32121">
+                    <coordinates>70.16836781054735,23.19410865215183,0.0 70.16838926821947,23.19433423804951,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="32124">
+                <name>1 → TC-15568841</name>
+                <description>Pole to TC Connection
+From: 8534863 (Loc: 1)
+To: TC-15568841 (Loc: 7|22|1)
+Span Length: 17.87</description>
+                <styleUrl>#32088</styleUrl>
+                <LineString id="32123">
+                    <coordinates>70.1680700853467,23.19468032059267,0.0 70.16807645559311,23.1948408803998,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="32126">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 8534864 (Loc: 2)
+To: 8534863 (Loc: 1)
+Span Length: 17.85</description>
+                <styleUrl>#32086</styleUrl>
+                <LineString id="32125">
+                    <coordinates>70.16805466264486,23.1945203769463,0.0 70.1680700853467,23.19468032059267,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

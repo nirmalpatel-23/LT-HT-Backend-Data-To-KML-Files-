@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="34096">
+        <name>TC 8228664 - TRISHUN - URBAN</name>
+        <Folder id="34109">
+            <Style id="34097">
+                <IconStyle id="34098">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="34099">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="34100">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8228664</name>
+            <Placemark id="34113">
+                <name>TC-8228664 (Loc: 120|5)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8228664
+Location: 120|5
+Feeder: TRISHUN - URBAN
+Latitude: 23.3175472950453
+Longitude: 70.3515361994505</description>
+                <styleUrl>#34097</styleUrl>
+                <Point id="34112">
+                    <coordinates>70.3515361994505,23.3175472950453,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="34110">
+            <Style id="34101">
+                <IconStyle id="34102">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="34103">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="34104">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="34115">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4795936
+Location: 1
+Circuit: 1
+Feeder: TRISHUN - URBAN
+Latitude: 23.3176033314714
+Longitude: 70.3520220145583</description>
+                <styleUrl>#34101</styleUrl>
+                <Point id="34114">
+                    <coordinates>70.3520220145583,23.3176033314714,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="34111">
+            <Style id="34107">
+                <LineStyle id="34108">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="34117">
+                <name>1 → TC-8228664</name>
+                <description>Pole to TC Connection
+From: 4795936 (Loc: 1)
+To: TC-8228664 (Loc: 120|5)
+Span Length: 50</description>
+                <styleUrl>#34107</styleUrl>
+                <LineString id="34116">
+                    <coordinates>70.3520220145583,23.3176033314714,0.0 70.3515361994505,23.3175472950453,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

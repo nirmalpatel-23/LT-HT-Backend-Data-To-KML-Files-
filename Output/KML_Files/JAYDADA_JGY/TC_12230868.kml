@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="24348">
+        <name>TC 12230868 - JAYDADA_JGY</name>
+        <Folder id="24361">
+            <Style id="24349">
+                <IconStyle id="24350">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="24351">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="24352">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 12230868</name>
+            <Placemark id="24365">
+                <name>TC-12230868 (Loc: 49|59)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 12230868
+Location: 49|59
+Feeder: JAYDADA_JGY
+Latitude: 23.4393745969455
+Longitude: 70.3716896474361</description>
+                <styleUrl>#24349</styleUrl>
+                <Point id="24364">
+                    <coordinates>70.3716896474361,23.4393745969455,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="24362">
+            <Style id="24353">
+                <IconStyle id="24354">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="24355">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="24356">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="24367">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8957161
+Location: 1
+Circuit: darbar
+Feeder: JAYDADA_JGY
+Latitude: 23.4395668528294
+Longitude: 70.37147540599108</description>
+                <styleUrl>#24353</styleUrl>
+                <Point id="24366">
+                    <coordinates>70.37147540599108,23.4395668528294,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="24369">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 8957162
+Location: 2
+Circuit: darbar
+Feeder: JAYDADA_JGY
+Latitude: 23.43975726278108
+Longitude: 70.37126049399376</description>
+                <styleUrl>#24353</styleUrl>
+                <Point id="24368">
+                    <coordinates>70.37126049399376,23.43975726278108,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="24363">
+            <Style id="24359">
+                <LineStyle id="24360">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="24357">
+                <LineStyle id="24358">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="24371">
+                <name>1 → TC-12230868</name>
+                <description>Pole to TC Connection
+From: 8957161 (Loc: 1)
+To: TC-12230868 (Loc: 49|59)
+Span Length: 30.57</description>
+                <styleUrl>#24359</styleUrl>
+                <LineString id="24370">
+                    <coordinates>70.37147540599108,23.4395668528294,0.0 70.3716896474361,23.4393745969455,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="24373">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 8957162 (Loc: 2)
+To: 8957161 (Loc: 1)
+Span Length: 30.48</description>
+                <styleUrl>#24357</styleUrl>
+                <LineString id="24372">
+                    <coordinates>70.37126049399376,23.43975726278108,0.0 70.37147540599108,23.4395668528294,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

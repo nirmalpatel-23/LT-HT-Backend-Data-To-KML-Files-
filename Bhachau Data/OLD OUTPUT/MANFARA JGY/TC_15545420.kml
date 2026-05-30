@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="25860">
+        <name>TC 15545420 - MANFARA JGY</name>
+        <Folder id="25873">
+            <Style id="25861">
+                <IconStyle id="25862">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="25863">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="25864">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 15545420</name>
+            <Placemark id="25877">
+                <name>TC-15545420 (Loc: 29|4A|1)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 15545420
+Location: 29|4A|1
+Feeder: MANFARA JGY
+Latitude: 23.47977694124125
+Longitude: 70.35372991114855</description>
+                <styleUrl>#25861</styleUrl>
+                <Point id="25876">
+                    <coordinates>70.35372991114855,23.47977694124125,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="25874">
+            <Style id="25865">
+                <IconStyle id="25866">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="25867">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="25868">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="25879">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8496528
+Location: 1
+Circuit: 1
+Feeder: MANFARA JGY
+Latitude: 23.47978186148945
+Longitude: 70.35408530384302</description>
+                <styleUrl>#25865</styleUrl>
+                <Point id="25878">
+                    <coordinates>70.35408530384302,23.47978186148945,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="25875">
+            <Style id="25871">
+                <LineStyle id="25872">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="25881">
+                <name>1 → TC-15545420</name>
+                <description>Pole to TC Connection
+From: 8496528 (Loc: 1)
+To: TC-15545420 (Loc: 29|4A|1)
+Span Length: 36.25</description>
+                <styleUrl>#25871</styleUrl>
+                <LineString id="25880">
+                    <coordinates>70.35408530384302,23.47978186148945,0.0 70.35372991114855,23.47977694124125,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

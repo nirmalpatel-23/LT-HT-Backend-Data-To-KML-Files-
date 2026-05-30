@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="5258">
+        <name>TC 8258428 - BHAVANIPUR URBN</name>
+        <Folder id="5271">
+            <Style id="5259">
+                <IconStyle id="5260">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="5261">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="5262">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8258428</name>
+            <Placemark id="5275">
+                <name>TC-8258428 (Loc: 139|9)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8258428
+Location: 139|9
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2956737354355
+Longitude: 70.3234621882439</description>
+                <styleUrl>#5259</styleUrl>
+                <Point id="5274">
+                    <coordinates>70.3234621882439,23.2956737354355,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="5272">
+            <Style id="5263">
+                <IconStyle id="5264">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="5265">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="5266">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="5277">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4799363
+Location: 2
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2955440913027
+Longitude: 70.3233230486512</description>
+                <styleUrl>#5263</styleUrl>
+                <Point id="5276">
+                    <coordinates>70.3233230486512,23.2955440913027,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="5279">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4799362
+Location: 3
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2953938148103
+Longitude: 70.3231872618198</description>
+                <styleUrl>#5263</styleUrl>
+                <Point id="5278">
+                    <coordinates>70.3231872618198,23.2953938148103,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="5281">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4799361
+Location: 4
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2952373792649
+Longitude: 70.3233133256435</description>
+                <styleUrl>#5263</styleUrl>
+                <Point id="5280">
+                    <coordinates>70.3233133256435,23.2952373792649,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="5283">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4799359
+Location: 2
+Circuit: 3
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2955779650788
+Longitude: 70.323584228754</description>
+                <styleUrl>#5263</styleUrl>
+                <Point id="5282">
+                    <coordinates>70.323584228754,23.2955779650788,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="5285">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4799358
+Location: 3
+Circuit: 3
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2953750302368
+Longitude: 70.3238155692816</description>
+                <styleUrl>#5263</styleUrl>
+                <Point id="5284">
+                    <coordinates>70.3238155692816,23.2953750302368,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="5287">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4799364
+Location: 1
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2956404775702
+Longitude: 70.3234159201384</description>
+                <styleUrl>#5263</styleUrl>
+                <Point id="5286">
+                    <coordinates>70.3234159201384,23.2956404775702,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="5289">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4799360
+Location: 1
+Circuit: 3
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2956500238102
+Longitude: 70.323504768312</description>
+                <styleUrl>#5263</styleUrl>
+                <Point id="5288">
+                    <coordinates>70.323504768312,23.2956500238102,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="5273">
+            <Style id="5267">
+                <LineStyle id="5268">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="5269">
+                <LineStyle id="5270">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="5291">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4799363 (Loc: 2)
+To: 4799364 (Loc: 1)
+Span Length: 14.31</description>
+                <styleUrl>#5267</styleUrl>
+                <LineString id="5290">
+                    <coordinates>70.3233230486512,23.2955440913027,0.0 70.3234159201384,23.2956404775702,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="5293">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4799362 (Loc: 3)
+To: 4799363 (Loc: 2)
+Span Length: 21.72</description>
+                <styleUrl>#5267</styleUrl>
+                <LineString id="5292">
+                    <coordinates>70.3231872618198,23.2953938148103,0.0 70.3233230486512,23.2955440913027,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="5295">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4799361 (Loc: 4)
+To: 4799362 (Loc: 3)
+Span Length: 21.64</description>
+                <styleUrl>#5267</styleUrl>
+                <LineString id="5294">
+                    <coordinates>70.3233133256435,23.2952373792649,0.0 70.3231872618198,23.2953938148103,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="5297">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4799359 (Loc: 2)
+To: 4799360 (Loc: 1)
+Span Length: 11.4</description>
+                <styleUrl>#5267</styleUrl>
+                <LineString id="5296">
+                    <coordinates>70.323584228754,23.2955779650788,0.0 70.323504768312,23.2956500238102,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="5299">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4799358 (Loc: 3)
+To: 4799359 (Loc: 2)
+Span Length: 32.67</description>
+                <styleUrl>#5267</styleUrl>
+                <LineString id="5298">
+                    <coordinates>70.3238155692816,23.2953750302368,0.0 70.323584228754,23.2955779650788,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="5301">
+                <name>1 → TC-8258428</name>
+                <description>Pole to TC Connection
+From: 4799364 (Loc: 1)
+To: TC-8258428 (Loc: 139|9)
+Span Length: 6</description>
+                <styleUrl>#5269</styleUrl>
+                <LineString id="5300">
+                    <coordinates>70.3234159201384,23.2956404775702,0.0 70.3234621882439,23.2956737354355,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="5303">
+                <name>1 → TC-8258428</name>
+                <description>Pole to TC Connection
+From: 4799360 (Loc: 1)
+To: TC-8258428 (Loc: 139|9)
+Span Length: 5.09</description>
+                <styleUrl>#5269</styleUrl>
+                <LineString id="5302">
+                    <coordinates>70.323504768312,23.2956500238102,0.0 70.3234621882439,23.2956737354355,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

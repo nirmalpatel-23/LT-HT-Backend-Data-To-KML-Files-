@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="24571">
+        <name>TC 8209889 - LUNVA(JGY) JGY</name>
+        <Folder id="24584">
+            <Style id="24572">
+                <IconStyle id="24573">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="24574">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="24575">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8209889</name>
+            <Placemark id="24588">
+                <name>TC-8209889 (Loc: 158)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8209889
+Location: 158
+Feeder: LUNVA(JGY) JGY
+Latitude: 23.3309654971591
+Longitude: 70.2550618350506</description>
+                <styleUrl>#24572</styleUrl>
+                <Point id="24587">
+                    <coordinates>70.2550618350506,23.3309654971591,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="24585">
+            <Style id="24576">
+                <IconStyle id="24577">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="24578">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="24579">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="24590">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4791152
+Location: 1
+Circuit: 1
+Feeder: LUNVA(JGY) JGY
+Latitude: 23.3312087074643
+Longitude: 70.2551134675741</description>
+                <styleUrl>#24576</styleUrl>
+                <Point id="24589">
+                    <coordinates>70.2551134675741,23.3312087074643,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="24592">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4791151
+Location: 2
+Circuit: 1
+Feeder: LUNVA(JGY) JGY
+Latitude: 23.3314870133938
+Longitude: 70.2551590651274</description>
+                <styleUrl>#24576</styleUrl>
+                <Point id="24591">
+                    <coordinates>70.2551590651274,23.3314870133938,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="24586">
+            <Style id="24582">
+                <LineStyle id="24583">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="24580">
+                <LineStyle id="24581">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="24594">
+                <name>1 → TC-8209889</name>
+                <description>Pole to TC Connection
+From: 4791152 (Loc: 1)
+To: TC-8209889 (Loc: 158)
+Span Length: 27.55</description>
+                <styleUrl>#24582</styleUrl>
+                <LineString id="24593">
+                    <coordinates>70.2551134675741,23.3312087074643,0.0 70.2550618350506,23.3309654971591,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="24596">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4791151 (Loc: 2)
+To: 4791152 (Loc: 1)
+Span Length: 31.29</description>
+                <styleUrl>#24580</styleUrl>
+                <LineString id="24595">
+                    <coordinates>70.2551590651274,23.3314870133938,0.0 70.2551134675741,23.3312087074643,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

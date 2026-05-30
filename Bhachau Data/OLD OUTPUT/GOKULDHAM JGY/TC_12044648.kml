@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="17080">
+        <name>TC 12044648 - GOKULDHAM JGY</name>
+        <Folder id="17093">
+            <Style id="17081">
+                <IconStyle id="17082">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="17083">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="17084">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 12044648</name>
+            <Placemark id="17097">
+                <name>TC-12044648 (Loc: 155|2)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 12044648
+Location: 155|2
+Feeder: GOKULDHAM JGY
+Latitude: 23.1995349352624
+Longitude: 70.2376244589686</description>
+                <styleUrl>#17081</styleUrl>
+                <Point id="17096">
+                    <coordinates>70.2376244589686,23.1995349352624,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="17094">
+            <Style id="17085">
+                <IconStyle id="17086">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="17087">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="17088">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="17099">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6141942
+Location: 1
+Circuit: 1
+Feeder: GOKULDHAM JGY
+Latitude: 23.1994378631864
+Longitude: 70.2373481914401</description>
+                <styleUrl>#17085</styleUrl>
+                <Point id="17098">
+                    <coordinates>70.2373481914401,23.1994378631864,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="17095">
+            <Style id="17091">
+                <LineStyle id="17092">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="17101">
+                <name>1 → TC-12044648</name>
+                <description>Pole to TC Connection
+From: 6141942 (Loc: 1)
+To: TC-12044648 (Loc: 155|2)
+Span Length: 30.23</description>
+                <styleUrl>#17091</styleUrl>
+                <LineString id="17100">
+                    <coordinates>70.2373481914401,23.1994378631864,0.0 70.2376244589686,23.1995349352624,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

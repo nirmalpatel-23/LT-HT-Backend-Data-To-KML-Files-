@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="28531">
+        <name>TC 8256338 - NANI CHIRAI JGY</name>
+        <Folder id="28544">
+            <Style id="28532">
+                <IconStyle id="28533">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="28534">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="28535">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8256338</name>
+            <Placemark id="28548">
+                <name>TC-8256338 (Loc: 156|1)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8256338
+Location: 156|1
+Feeder: NANI CHIRAI JGY
+Latitude: 23.1964113362171
+Longitude: 70.228420458734</description>
+                <styleUrl>#28532</styleUrl>
+                <Point id="28547">
+                    <coordinates>70.228420458734,23.1964113362171,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="28545">
+            <Style id="28536">
+                <IconStyle id="28537">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="28538">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="28539">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="28550">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4798685
+Location: 2
+Circuit: 1
+Feeder: NANI CHIRAI JGY
+Latitude: 23.196411952562
+Longitude: 70.2279772236943</description>
+                <styleUrl>#28536</styleUrl>
+                <Point id="28549">
+                    <coordinates>70.2279772236943,23.196411952562,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28552">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4798686
+Location: 1
+Circuit: 1
+Feeder: NANI CHIRAI JGY
+Latitude: 23.1963472363408
+Longitude: 70.2281173691154</description>
+                <styleUrl>#28536</styleUrl>
+                <Point id="28551">
+                    <coordinates>70.2281173691154,23.1963472363408,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="28546">
+            <Style id="28540">
+                <LineStyle id="28541">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="28542">
+                <LineStyle id="28543">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="28554">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4798685 (Loc: 2)
+To: 4798686 (Loc: 1)
+Span Length: 16.03</description>
+                <styleUrl>#28540</styleUrl>
+                <LineString id="28553">
+                    <coordinates>70.2279772236943,23.196411952562,0.0 70.2281173691154,23.1963472363408,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28556">
+                <name>1 → TC-8256338</name>
+                <description>Pole to TC Connection
+From: 4798686 (Loc: 1)
+To: TC-8256338 (Loc: 156|1)
+Span Length: 31.79</description>
+                <styleUrl>#28542</styleUrl>
+                <LineString id="28555">
+                    <coordinates>70.2281173691154,23.1963472363408,0.0 70.228420458734,23.1964113362171,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

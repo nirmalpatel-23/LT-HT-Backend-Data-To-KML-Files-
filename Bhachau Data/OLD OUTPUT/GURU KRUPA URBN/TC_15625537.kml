@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="18944">
+        <name>TC 15625537 - GURU KRUPA URBN</name>
+        <Folder id="18957">
+            <Style id="18945">
+                <IconStyle id="18946">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="18947">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="18948">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 15625537</name>
+            <Placemark id="18961">
+                <name>TC-15625537 (Loc: 56|1A)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 15625537
+Location: 56|1A
+Feeder: GURU KRUPA URBN
+Latitude: 23.29113303610265
+Longitude: 70.35133469849825</description>
+                <styleUrl>#18945</styleUrl>
+                <Point id="18960">
+                    <coordinates>70.35133469849825,23.29113303610265,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="18958">
+            <Style id="18949">
+                <IconStyle id="18950">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="18951">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="18952">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="18963">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8532567
+Location: 1
+Circuit: ashaapu
+Feeder: GURU KRUPA URBN
+Latitude: 23.29071483436819
+Longitude: 70.35130184143782</description>
+                <styleUrl>#18949</styleUrl>
+                <Point id="18962">
+                    <coordinates>70.35130184143782,23.29071483436819,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="18959">
+            <Style id="18955">
+                <LineStyle id="18956">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="18965">
+                <name>1 → TC-15625537</name>
+                <description>Pole to TC Connection
+From: 8532567 (Loc: 1)
+To: TC-15625537 (Loc: 56|1A)
+Span Length: 46.62</description>
+                <styleUrl>#18955</styleUrl>
+                <LineString id="18964">
+                    <coordinates>70.35130184143782,23.29071483436819,0.0 70.35133469849825,23.29113303610265,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

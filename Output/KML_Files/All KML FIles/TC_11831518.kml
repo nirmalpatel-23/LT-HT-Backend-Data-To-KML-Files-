@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1795">
+        <name>TC 11831518 - BANDHADI_JGY</name>
+        <Folder id="1808">
+            <Style id="1796">
+                <IconStyle id="1797">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="1798">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="1799">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 11831518</name>
+            <Placemark id="1812">
+                <name>TC-11831518 (Loc: 40|17)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 11831518
+Location: 40|17
+Feeder: BANDHADI_JGY
+Latitude: 23.3398337652428
+Longitude: 70.3013131767511</description>
+                <styleUrl>#1796</styleUrl>
+                <Point id="1811">
+                    <coordinates>70.3013131767511,23.3398337652428,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="1809">
+            <Style id="1800">
+                <IconStyle id="1801">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="1802">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="1803">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="1814">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6084475
+Location: 1
+Circuit: 1
+Feeder: BANDHADI_JGY
+Latitude: 23.3398934863584
+Longitude: 70.3016109019518</description>
+                <styleUrl>#1800</styleUrl>
+                <Point id="1813">
+                    <coordinates>70.3016109019518,23.3398934863584,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="1816">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 6084471
+Location: 5
+Circuit: 1
+Feeder: BANDHADI_JGY
+Latitude: 23.341233202471
+Longitude: 70.3012716025114</description>
+                <styleUrl>#1800</styleUrl>
+                <Point id="1815">
+                    <coordinates>70.3012716025114,23.341233202471,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="1818">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 6084472
+Location: 4
+Circuit: 1
+Feeder: BANDHADI_JGY
+Latitude: 23.3409623050827
+Longitude: 70.3013450279832</description>
+                <styleUrl>#1800</styleUrl>
+                <Point id="1817">
+                    <coordinates>70.3013450279832,23.3409623050827,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="1820">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6084473
+Location: 3
+Circuit: 1
+Feeder: BANDHADI_JGY
+Latitude: 23.3406255296042
+Longitude: 70.3014244884253</description>
+                <styleUrl>#1800</styleUrl>
+                <Point id="1819">
+                    <coordinates>70.3014244884253,23.3406255296042,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="1822">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6084474
+Location: 2
+Circuit: 1
+Feeder: BANDHADI_JGY
+Latitude: 23.3402262617741
+Longitude: 70.3015317767859</description>
+                <styleUrl>#1800</styleUrl>
+                <Point id="1821">
+                    <coordinates>70.3015317767859,23.3402262617741,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="1810">
+            <Style id="1806">
+                <LineStyle id="1807">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="1804">
+                <LineStyle id="1805">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="1824">
+                <name>1 → TC-11831518</name>
+                <description>Pole to TC Connection
+From: 6084475 (Loc: 1)
+To: TC-11831518 (Loc: 40|17)
+Span Length: 31.11</description>
+                <styleUrl>#1806</styleUrl>
+                <LineString id="1823">
+                    <coordinates>70.3016109019518,23.3398934863584,0.0 70.3013131767511,23.3398337652428,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="1826">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 6084471 (Loc: 5)
+To: 6084472 (Loc: 4)
+Span Length: 31.04</description>
+                <styleUrl>#1804</styleUrl>
+                <LineString id="1825">
+                    <coordinates>70.3012716025114,23.341233202471,0.0 70.3013450279832,23.3409623050827,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="1828">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 6084472 (Loc: 4)
+To: 6084473 (Loc: 3)
+Span Length: 38.32</description>
+                <styleUrl>#1804</styleUrl>
+                <LineString id="1827">
+                    <coordinates>70.3013450279832,23.3409623050827,0.0 70.3014244884253,23.3406255296042,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="1830">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6084473 (Loc: 3)
+To: 6084474 (Loc: 2)
+Span Length: 45.73</description>
+                <styleUrl>#1804</styleUrl>
+                <LineString id="1829">
+                    <coordinates>70.3014244884253,23.3406255296042,0.0 70.3015317767859,23.3402262617741,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="1832">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6084474 (Loc: 2)
+To: 6084475 (Loc: 1)
+Span Length: 37.87</description>
+                <styleUrl>#1804</styleUrl>
+                <LineString id="1831">
+                    <coordinates>70.3015317767859,23.3402262617741,0.0 70.3016109019518,23.3398934863584,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

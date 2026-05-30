@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="37835">
+        <name>TC 8211218 - SATANSHA_JGY</name>
+        <Folder id="37848">
+            <Style id="37836">
+                <IconStyle id="37837">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="37838">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="37839">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8211218</name>
+            <Placemark id="37852">
+                <name>TC-8211218 (Loc: 145|3|5)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8211218
+Location: 145|3|5
+Feeder: SATANSHA_JGY
+Latitude: 23.3319555758208
+Longitude: 70.2063810825348</description>
+                <styleUrl>#37836</styleUrl>
+                <Point id="37851">
+                    <coordinates>70.2063810825348,23.3319555758208,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="37849">
+            <Style id="37840">
+                <IconStyle id="37841">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="37842">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="37843">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="37854">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4791577
+Location: 1
+Circuit: 1
+Feeder: SATANSHA_JGY
+Latitude: 23.3323508663596
+Longitude: 70.2064119279385</description>
+                <styleUrl>#37840</styleUrl>
+                <Point id="37853">
+                    <coordinates>70.2064119279385,23.3323508663596,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="37856">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4791573
+Location: 4
+Circuit: 1
+Feeder: SATANSHA_JGY
+Latitude: 23.3332448836131
+Longitude: 70.2064833417535</description>
+                <styleUrl>#37840</styleUrl>
+                <Point id="37855">
+                    <coordinates>70.2064833417535,23.3332448836131,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="37858">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4791574
+Location: 3
+Circuit: 1
+Feeder: SATANSHA_JGY
+Latitude: 23.3330706369208
+Longitude: 70.2064652368426</description>
+                <styleUrl>#37840</styleUrl>
+                <Point id="37857">
+                    <coordinates>70.2064652368426,23.3330706369208,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="37860">
+                <name>2|1</name>
+                <description>Pole Location
+LT Ref ID: 4791575
+Location: 2|1
+Circuit: 1
+Feeder: SATANSHA_JGY
+Latitude: 23.3330644797897
+Longitude: 70.206313021481</description>
+                <styleUrl>#37840</styleUrl>
+                <Point id="37859">
+                    <coordinates>70.206313021481,23.3330644797897,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="37862">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4791576
+Location: 2
+Circuit: 1
+Feeder: SATANSHA_JGY
+Latitude: 23.3327815593069
+Longitude: 70.2064578607679</description>
+                <styleUrl>#37840</styleUrl>
+                <Point id="37861">
+                    <coordinates>70.2064578607679,23.3327815593069,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="37850">
+            <Style id="37846">
+                <LineStyle id="37847">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="37844">
+                <LineStyle id="37845">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="37864">
+                <name>1 → TC-8211218</name>
+                <description>Pole to TC Connection
+From: 4791577 (Loc: 1)
+To: TC-8211218 (Loc: 145|3|5)
+Span Length: 44.07</description>
+                <styleUrl>#37846</styleUrl>
+                <LineString id="37863">
+                    <coordinates>70.2064119279385,23.3323508663596,0.0 70.2063810825348,23.3319555758208,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="37866">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4791573 (Loc: 4)
+To: 4791574 (Loc: 3)
+Span Length: 19.46</description>
+                <styleUrl>#37844</styleUrl>
+                <LineString id="37865">
+                    <coordinates>70.2064833417535,23.3332448836131,0.0 70.2064652368426,23.3330706369208,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="37868">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4791574 (Loc: 3)
+To: 4791576 (Loc: 2)
+Span Length: 32.15</description>
+                <styleUrl>#37844</styleUrl>
+                <LineString id="37867">
+                    <coordinates>70.2064652368426,23.3330706369208,0.0 70.2064578607679,23.3327815593069,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="37870">
+                <name>2|1 → 2</name>
+                <description>Pole Connection
+From: 4791575 (Loc: 2|1)
+To: 4791576 (Loc: 2)
+Span Length: 34.76</description>
+                <styleUrl>#37844</styleUrl>
+                <LineString id="37869">
+                    <coordinates>70.206313021481,23.3330644797897,0.0 70.2064578607679,23.3327815593069,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="37872">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4791576 (Loc: 2)
+To: 4791577 (Loc: 1)
+Span Length: 48.12</description>
+                <styleUrl>#37844</styleUrl>
+                <LineString id="37871">
+                    <coordinates>70.2064578607679,23.3327815593069,0.0 70.2064119279385,23.3323508663596,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

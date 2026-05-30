@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="8938">
+        <name>TC 8230136 - CHOPADVA JGY</name>
+        <Folder id="8951">
+            <Style id="8939">
+                <IconStyle id="8940">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="8941">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="8942">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8230136</name>
+            <Placemark id="8955">
+                <name>TC-8230136 (Loc: 184|12)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8230136
+Location: 184|12
+Feeder: CHOPADVA JGY
+Latitude: 23.2744288893532
+Longitude: 70.289464853704</description>
+                <styleUrl>#8939</styleUrl>
+                <Point id="8954">
+                    <coordinates>70.289464853704,23.2744288893532,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="8952">
+            <Style id="8943">
+                <IconStyle id="8944">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="8945">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="8946">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="8957">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4796097
+Location: 2
+Circuit: 1
+Feeder: CHOPADVA JGY
+Latitude: 23.2745357626391
+Longitude: 70.2901427820325</description>
+                <styleUrl>#8943</styleUrl>
+                <Point id="8956">
+                    <coordinates>70.2901427820325,23.2745357626391,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8959">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796098
+Location: 1
+Circuit: 1
+Feeder: CHOPADVA JGY
+Latitude: 23.2744664644087
+Longitude: 70.2896978706121</description>
+                <styleUrl>#8943</styleUrl>
+                <Point id="8958">
+                    <coordinates>70.2896978706121,23.2744664644087,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="8953">
+            <Style id="8947">
+                <LineStyle id="8948">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="8949">
+                <LineStyle id="8950">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="8961">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4796097 (Loc: 2)
+To: 4796098 (Loc: 1)
+Span Length: 46.09</description>
+                <styleUrl>#8947</styleUrl>
+                <LineString id="8960">
+                    <coordinates>70.2901427820325,23.2745357626391,0.0 70.2896978706121,23.2744664644087,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="8963">
+                <name>1 → TC-8230136</name>
+                <description>Pole to TC Connection
+From: 4796098 (Loc: 1)
+To: TC-8230136 (Loc: 184|12)
+Span Length: 24.17</description>
+                <styleUrl>#8949</styleUrl>
+                <LineString id="8962">
+                    <coordinates>70.2896978706121,23.2744664644087,0.0 70.289464853704,23.2744288893532,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

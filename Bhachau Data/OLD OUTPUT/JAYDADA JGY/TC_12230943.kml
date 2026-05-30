@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="23067">
+        <name>TC 12230943 - JAYDADA JGY</name>
+        <Folder id="23080">
+            <Style id="23068">
+                <IconStyle id="23069">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="23070">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="23071">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 12230943</name>
+            <Placemark id="23084">
+                <name>TC-12230943 (Loc: 34|144|53)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 12230943
+Location: 34|144|53
+Feeder: JAYDADA JGY
+Latitude: 23.4610832862254
+Longitude: 70.4129423573613</description>
+                <styleUrl>#23068</styleUrl>
+                <Point id="23083">
+                    <coordinates>70.4129423573613,23.4610832862254,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="23081">
+            <Style id="23072">
+                <IconStyle id="23073">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="23074">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="23075">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="23086">
+                <name>4|2</name>
+                <description>Pole Location
+LT Ref ID: 8548399
+Location: 4|2
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.46093781069795
+Longitude: 70.41377887129784</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23085">
+                    <coordinates>70.41377887129784,23.46093781069795,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23088">
+                <name>4|1</name>
+                <description>Pole Location
+LT Ref ID: 8548398
+Location: 4|1
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.46088706338323
+Longitude: 70.41350327432156</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23087">
+                    <coordinates>70.41350327432156,23.46088706338323,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23090">
+                <name>1|1</name>
+                <description>Pole Location
+LT Ref ID: 6189178
+Location: 1|1
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4610196214794
+Longitude: 70.4130593687296</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23089">
+                    <coordinates>70.4130593687296,23.4610196214794,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23092">
+                <name>1|2</name>
+                <description>Pole Location
+LT Ref ID: 6189177
+Location: 1|2
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4606776151688
+Longitude: 70.4129078239202</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23091">
+                    <coordinates>70.4129078239202,23.4606776151688,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23094">
+                <name>1|3</name>
+                <description>Pole Location
+LT Ref ID: 6189176
+Location: 1|3
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4604487903079
+Longitude: 70.4129138588905</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23093">
+                    <coordinates>70.4129138588905,23.4604487903079,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23096">
+                <name>1|3|1</name>
+                <description>Pole Location
+LT Ref ID: 6189175
+Location: 1|3|1
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4601849030809
+Longitude: 70.4129225760698</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23095">
+                    <coordinates>70.4129225760698,23.4601849030809,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23098">
+                <name>1|3|2</name>
+                <description>Pole Location
+LT Ref ID: 6189174
+Location: 1|3|2
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.460000366245
+Longitude: 70.412925593555</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23097">
+                    <coordinates>70.412925593555,23.460000366245,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23100">
+                <name>1|3|3</name>
+                <description>Pole Location
+LT Ref ID: 6189173
+Location: 1|3|3
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4599130187195
+Longitude: 70.4129272699356</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23099">
+                    <coordinates>70.4129272699356,23.4599130187195,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23102">
+                <name>1|3|4</name>
+                <description>Pole Location
+LT Ref ID: 6189172
+Location: 1|3|4
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4599213228881
+Longitude: 70.4131747037172</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23101">
+                    <coordinates>70.4131747037172,23.4599213228881,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23104">
+                <name>1|3|5</name>
+                <description>Pole Location
+LT Ref ID: 6189171
+Location: 1|3|5
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4599259363149
+Longitude: 70.4134432598948</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23103">
+                    <coordinates>70.4134432598948,23.4599259363149,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23106">
+                <name>1|3|6</name>
+                <description>Pole Location
+LT Ref ID: 6189170
+Location: 1|3|6
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4599474656378
+Longitude: 70.4136665537953</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23105">
+                    <coordinates>70.4136665537953,23.4599474656378,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23108">
+                <name>1|4</name>
+                <description>Pole Location
+LT Ref ID: 6189169
+Location: 1|4
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.460429413991
+Longitude: 70.4131455346942</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23107">
+                    <coordinates>70.4131455346942,23.460429413991,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23110">
+                <name>1|5</name>
+                <description>Pole Location
+LT Ref ID: 6189168
+Location: 1|5
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4604164964448
+Longitude: 70.4132997617126</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23109">
+                    <coordinates>70.4132997617126,23.4604164964448,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23112">
+                <name>1|6</name>
+                <description>Pole Location
+LT Ref ID: 6189167
+Location: 1|6
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4602817848164
+Longitude: 70.4134459421039</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23111">
+                    <coordinates>70.4134459421039,23.4602817848164,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23114">
+                <name>1|7</name>
+                <description>Pole Location
+LT Ref ID: 6189166
+Location: 1|7
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4601842879585
+Longitude: 70.4133943095803</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23113">
+                    <coordinates>70.4133943095803,23.4601842879585,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23116">
+                <name>1|8</name>
+                <description>Pole Location
+LT Ref ID: 6189165
+Location: 1|8
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4600889439584
+Longitude: 70.4133339598775</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23115">
+                    <coordinates>70.4133339598775,23.4600889439584,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23118">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6189164
+Location: 2
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4611810899783
+Longitude: 70.4132380709052</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23117">
+                    <coordinates>70.4132380709052,23.4611810899783,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23120">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6189163
+Location: 3
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4610789803981
+Longitude: 70.4132595285773</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23119">
+                    <coordinates>70.4132595285773,23.4610789803981,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23122">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 6189162
+Location: 4
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4609316595093
+Longitude: 70.4132166132331</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23121">
+                    <coordinates>70.4132166132331,23.4609316595093,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23124">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 6189161
+Location: 5
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.460700374609
+Longitude: 70.4131998494267</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23123">
+                    <coordinates>70.4131998494267,23.460700374609,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23126">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 6189160
+Location: 6
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.4605573591422
+Longitude: 70.4132028669119</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23125">
+                    <coordinates>70.4132028669119,23.4605573591422,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="23128">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6189179
+Location: 1
+Circuit: 1
+Feeder: JAYDADA JGY
+Latitude: 23.461230606945
+Longitude: 70.4131029546261</description>
+                <styleUrl>#23072</styleUrl>
+                <Point id="23127">
+                    <coordinates>70.4131029546261,23.461230606945,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="23082">
+            <Style id="23076">
+                <LineStyle id="23077">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="23078">
+                <LineStyle id="23079">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="23130">
+                <name>4|2 → 4|1</name>
+                <description>Pole Connection
+From: 8548399 (Loc: 4|2)
+To: 8548398 (Loc: 4|1)
+Span Length: 28.67</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23129">
+                    <coordinates>70.41377887129784,23.46093781069795,0.0 70.41350327432156,23.46088706338323,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23132">
+                <name>4|1 → 4</name>
+                <description>Pole Connection
+From: 8548398 (Loc: 4|1)
+To: 6189162 (Loc: 4)
+Span Length: 29.66</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23131">
+                    <coordinates>70.41350327432156,23.46088706338323,0.0 70.4132166132331,23.4609316595093,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23134">
+                <name>1|1 → 1</name>
+                <description>Pole Connection
+From: 6189178 (Loc: 1|1)
+To: 6189179 (Loc: 1)
+Span Length: 23.88</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23133">
+                    <coordinates>70.4130593687296,23.4610196214794,0.0 70.4131029546261,23.461230606945,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23136">
+                <name>1|2 → 1|1</name>
+                <description>Pole Connection
+From: 6189177 (Loc: 1|2)
+To: 6189178 (Loc: 1|1)
+Span Length: 41.05</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23135">
+                    <coordinates>70.4129078239202,23.4606776151688,0.0 70.4130593687296,23.4610196214794,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23138">
+                <name>1|3 → 1|2</name>
+                <description>Pole Connection
+From: 6189176 (Loc: 1|3)
+To: 6189177 (Loc: 1|2)
+Span Length: 25.45</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23137">
+                    <coordinates>70.4129138588905,23.4604487903079,0.0 70.4129078239202,23.4606776151688,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23140">
+                <name>1|3|1 → 1|3</name>
+                <description>Pole Connection
+From: 6189175 (Loc: 1|3|1)
+To: 6189176 (Loc: 1|3)
+Span Length: 29.36</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23139">
+                    <coordinates>70.4129225760698,23.4601849030809,0.0 70.4129138588905,23.4604487903079,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23142">
+                <name>1|3|2 → 1|3|1</name>
+                <description>Pole Connection
+From: 6189174 (Loc: 1|3|2)
+To: 6189175 (Loc: 1|3|1)
+Span Length: 20.52</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23141">
+                    <coordinates>70.412925593555,23.460000366245,0.0 70.4129225760698,23.4601849030809,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23144">
+                <name>1|3|3 → 1|3|2</name>
+                <description>Pole Connection
+From: 6189173 (Loc: 1|3|3)
+To: 6189174 (Loc: 1|3|2)
+Span Length: 9.71</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23143">
+                    <coordinates>70.4129272699356,23.4599130187195,0.0 70.412925593555,23.460000366245,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23146">
+                <name>1|3|4 → 1|3|3</name>
+                <description>Pole Connection
+From: 6189172 (Loc: 1|3|4)
+To: 6189173 (Loc: 1|3|3)
+Span Length: 25.26</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23145">
+                    <coordinates>70.4131747037172,23.4599213228881,0.0 70.4129272699356,23.4599130187195,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23148">
+                <name>1|3|5 → 1|3|4</name>
+                <description>Pole Connection
+From: 6189171 (Loc: 1|3|5)
+To: 6189172 (Loc: 1|3|4)
+Span Length: 27.4</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23147">
+                    <coordinates>70.4134432598948,23.4599259363149,0.0 70.4131747037172,23.4599213228881,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23150">
+                <name>1|3|6 → 1|3|5</name>
+                <description>Pole Connection
+From: 6189170 (Loc: 1|3|6)
+To: 6189171 (Loc: 1|3|5)
+Span Length: 22.9</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23149">
+                    <coordinates>70.4136665537953,23.4599474656378,0.0 70.4134432598948,23.4599259363149,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23152">
+                <name>1|4 → 1|3</name>
+                <description>Pole Connection
+From: 6189169 (Loc: 1|4)
+To: 6189176 (Loc: 1|3)
+Span Length: 23.73</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23151">
+                    <coordinates>70.4131455346942,23.460429413991,0.0 70.4129138588905,23.4604487903079,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23154">
+                <name>1|5 → 1|4</name>
+                <description>Pole Connection
+From: 6189168 (Loc: 1|5)
+To: 6189169 (Loc: 1|4)
+Span Length: 15.8</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23153">
+                    <coordinates>70.4132997617126,23.4604164964448,0.0 70.4131455346942,23.460429413991,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23156">
+                <name>1|6 → 1|5</name>
+                <description>Pole Connection
+From: 6189167 (Loc: 1|6)
+To: 6189168 (Loc: 1|5)
+Span Length: 21.14</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23155">
+                    <coordinates>70.4134459421039,23.4602817848164,0.0 70.4132997617126,23.4604164964448,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23158">
+                <name>1|7 → 1|6</name>
+                <description>Pole Connection
+From: 6189166 (Loc: 1|7)
+To: 6189167 (Loc: 1|6)
+Span Length: 12.05</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23157">
+                    <coordinates>70.4133943095803,23.4601842879585,0.0 70.4134459421039,23.4602817848164,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23160">
+                <name>1|8 → 1|7</name>
+                <description>Pole Connection
+From: 6189165 (Loc: 1|8)
+To: 6189166 (Loc: 1|7)
+Span Length: 12.26</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23159">
+                    <coordinates>70.4133339598775,23.4600889439584,0.0 70.4133943095803,23.4601842879585,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23162">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6189164 (Loc: 2)
+To: 6189179 (Loc: 1)
+Span Length: 14.84</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23161">
+                    <coordinates>70.4132380709052,23.4611810899783,0.0 70.4131029546261,23.461230606945,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23164">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6189163 (Loc: 3)
+To: 6189164 (Loc: 2)
+Span Length: 11.56</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23163">
+                    <coordinates>70.4132595285773,23.4610789803981,0.0 70.4132380709052,23.4611810899783,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23166">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 6189162 (Loc: 4)
+To: 6189163 (Loc: 3)
+Span Length: 16.96</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23165">
+                    <coordinates>70.4132166132331,23.4609316595093,0.0 70.4132595285773,23.4610789803981,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23168">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 6189161 (Loc: 5)
+To: 6189162 (Loc: 4)
+Span Length: 25.77</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23167">
+                    <coordinates>70.4131998494267,23.460700374609,0.0 70.4132166132331,23.4609316595093,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23170">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 6189160 (Loc: 6)
+To: 6189161 (Loc: 5)
+Span Length: 15.91</description>
+                <styleUrl>#23076</styleUrl>
+                <LineString id="23169">
+                    <coordinates>70.4132028669119,23.4605573591422,0.0 70.4131998494267,23.460700374609,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="23172">
+                <name>1 → TC-12230943</name>
+                <description>Pole to TC Connection
+From: 6189179 (Loc: 1)
+To: TC-12230943 (Loc: 34|144|53)
+Span Length: 23.17</description>
+                <styleUrl>#23078</styleUrl>
+                <LineString id="23171">
+                    <coordinates>70.4131029546261,23.461230606945,0.0 70.4129423573613,23.4610832862254,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

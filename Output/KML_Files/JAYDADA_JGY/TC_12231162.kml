@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="25333">
+        <name>TC 12231162 - JAYDADA_JGY</name>
+        <Folder id="25346">
+            <Style id="25334">
+                <IconStyle id="25335">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="25336">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="25337">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 12231162</name>
+            <Placemark id="25350">
+                <name>TC-12231162 (Loc: 33|4)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 12231162
+Location: 33|4
+Feeder: JAYDADA_JGY
+Latitude: 23.4550503769385
+Longitude: 70.3533889353275</description>
+                <styleUrl>#25334</styleUrl>
+                <Point id="25349">
+                    <coordinates>70.3533889353275,23.4550503769385,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="25347">
+            <Style id="25338">
+                <IconStyle id="25339">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="25340">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="25341">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="25352">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6189447
+Location: 1
+Circuit: 1
+Feeder: JAYDADA_JGY
+Latitude: 23.4549138143945
+Longitude: 70.3533396497369</description>
+                <styleUrl>#25338</styleUrl>
+                <Point id="25351">
+                    <coordinates>70.3533396497369,23.4549138143945,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="25348">
+            <Style id="25344">
+                <LineStyle id="25345">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="25354">
+                <name>1 → TC-12231162</name>
+                <description>Pole to TC Connection
+From: 6189447 (Loc: 1)
+To: TC-12231162 (Loc: 33|4)
+Span Length: 16</description>
+                <styleUrl>#25344</styleUrl>
+                <LineString id="25353">
+                    <coordinates>70.3533396497369,23.4549138143945,0.0 70.3533889353275,23.4550503769385,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

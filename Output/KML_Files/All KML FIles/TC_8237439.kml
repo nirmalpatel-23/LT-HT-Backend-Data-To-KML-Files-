@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="38482">
+        <name>TC 8237439 - SATLUJ_URBN</name>
+        <Folder id="38495">
+            <Style id="38483">
+                <IconStyle id="38484">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="38485">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="38486">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8237439</name>
+            <Placemark id="38499">
+                <name>TC-8237439 (Loc: 149|8|3)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8237439
+Location: 149|8|3
+Feeder: SATLUJ_URBN
+Latitude: 23.2797416505991
+Longitude: 70.3286381810904</description>
+                <styleUrl>#38483</styleUrl>
+                <Point id="38498">
+                    <coordinates>70.3286381810904,23.2797416505991,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="38496">
+            <Style id="38487">
+                <IconStyle id="38488">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="38489">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="38490">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="38501">
+                <name>1|1</name>
+                <description>Pole Location
+LT Ref ID: 4796457
+Location: 1|1
+Circuit: 3
+Feeder: SATLUJ_URBN
+Latitude: 23.2797176281557
+Longitude: 70.3280393779278</description>
+                <styleUrl>#38487</styleUrl>
+                <Point id="38500">
+                    <coordinates>70.3280393779278,23.2797176281557,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="38503">
+                <name>1|2</name>
+                <description>Pole Location
+LT Ref ID: 4796456
+Location: 1|2
+Circuit: 3
+Feeder: SATLUJ_URBN
+Latitude: 23.2795319160429
+Longitude: 70.3279330953956</description>
+                <styleUrl>#38487</styleUrl>
+                <Point id="38502">
+                    <coordinates>70.3279330953956,23.2795319160429,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="38505">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4796455
+Location: 2
+Circuit: 3
+Feeder: SATLUJ_URBN
+Latitude: 23.2801518793489
+Longitude: 70.3279646113515</description>
+                <styleUrl>#38487</styleUrl>
+                <Point id="38504">
+                    <coordinates>70.3279646113515,23.2801518793489,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="38507">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4796454
+Location: 3
+Circuit: 3
+Feeder: SATLUJ_URBN
+Latitude: 23.2803662326074
+Longitude: 70.3280873224139</description>
+                <styleUrl>#38487</styleUrl>
+                <Point id="38506">
+                    <coordinates>70.3280873224139,23.2803662326074,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="38509">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796669
+Location: 1
+Circuit: 1
+Feeder: SATLUJ_URBN
+Latitude: 23.2796994573302
+Longitude: 70.3286515921354</description>
+                <styleUrl>#38487</styleUrl>
+                <Point id="38508">
+                    <coordinates>70.3286515921354,23.2796994573302,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="38511">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796486
+Location: 1
+Circuit: 2
+Feeder: SATLUJ_URBN
+Latitude: 23.2796199984371
+Longitude: 70.3287173062563</description>
+                <styleUrl>#38487</styleUrl>
+                <Point id="38510">
+                    <coordinates>70.3287173062563,23.2796199984371,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="38513">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796458
+Location: 1
+Circuit: 3
+Feeder: SATLUJ_URBN
+Latitude: 23.2799587763336
+Longitude: 70.3281577304006</description>
+                <styleUrl>#38487</styleUrl>
+                <Point id="38512">
+                    <coordinates>70.3281577304006,23.2799587763336,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="38497">
+            <Style id="38491">
+                <LineStyle id="38492">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="38493">
+                <LineStyle id="38494">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="38515">
+                <name>1|1 → 1</name>
+                <description>Pole Connection
+From: 4796457 (Loc: 1|1)
+To: 4796458 (Loc: 1)
+Span Length: 29.41</description>
+                <styleUrl>#38491</styleUrl>
+                <LineString id="38514">
+                    <coordinates>70.3280393779278,23.2797176281557,0.0 70.3281577304006,23.2799587763336,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="38517">
+                <name>1|2 → 1|1</name>
+                <description>Pole Connection
+From: 4796456 (Loc: 1|2)
+To: 4796457 (Loc: 1|1)
+Span Length: 23.33</description>
+                <styleUrl>#38491</styleUrl>
+                <LineString id="38516">
+                    <coordinates>70.3279330953956,23.2795319160429,0.0 70.3280393779278,23.2797176281557,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="38519">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4796455 (Loc: 2)
+To: 4796458 (Loc: 1)
+Span Length: 29.16</description>
+                <styleUrl>#38491</styleUrl>
+                <LineString id="38518">
+                    <coordinates>70.3279646113515,23.2801518793489,0.0 70.3281577304006,23.2799587763336,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="38521">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4796454 (Loc: 3)
+To: 4796455 (Loc: 2)
+Span Length: 26.93</description>
+                <styleUrl>#38491</styleUrl>
+                <LineString id="38520">
+                    <coordinates>70.3280873224139,23.2803662326074,0.0 70.3279646113515,23.2801518793489,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="38523">
+                <name>1 → TC-8237439</name>
+                <description>Pole to TC Connection
+From: 4796669 (Loc: 1)
+To: TC-8237439 (Loc: 149|8|3)
+Span Length: 4.89</description>
+                <styleUrl>#38493</styleUrl>
+                <LineString id="38522">
+                    <coordinates>70.3286515921354,23.2796994573302,0.0 70.3286381810904,23.2797416505991,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="38525">
+                <name>1 → TC-8237439</name>
+                <description>Pole to TC Connection
+From: 4796486 (Loc: 1)
+To: TC-8237439 (Loc: 149|8|3)
+Span Length: 15.76</description>
+                <styleUrl>#38493</styleUrl>
+                <LineString id="38524">
+                    <coordinates>70.3287173062563,23.2796199984371,0.0 70.3286381810904,23.2797416505991,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="38527">
+                <name>1 → TC-8237439</name>
+                <description>Pole to TC Connection
+From: 4796458 (Loc: 1)
+To: TC-8237439 (Loc: 149|8|3)
+Span Length: 54.69</description>
+                <styleUrl>#38493</styleUrl>
+                <LineString id="38526">
+                    <coordinates>70.3281577304006,23.2799587763336,0.0 70.3286381810904,23.2797416505991,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

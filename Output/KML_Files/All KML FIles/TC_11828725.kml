@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="15653">
+        <name>TC 11828725 - CIRCUIT_HOUSE</name>
+        <Folder id="15666">
+            <Style id="15654">
+                <IconStyle id="15655">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="15656">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="15657">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 11828725</name>
+            <Placemark id="15670">
+                <name>TC-11828725 (Loc: 82|11|3|2)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 11828725
+Location: 82|11|3|2
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3072866889107
+Longitude: 70.343373902142</description>
+                <styleUrl>#15654</styleUrl>
+                <Point id="15669">
+                    <coordinates>70.343373902142,23.3072866889107,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="15667">
+            <Style id="15658">
+                <IconStyle id="15659">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="15660">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="15661">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="15672">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6082028
+Location: 1
+Circuit: 2
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.307545338332
+Longitude: 70.3433695435524</description>
+                <styleUrl>#15658</styleUrl>
+                <Point id="15671">
+                    <coordinates>70.3433695435524,23.307545338332,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="15674">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6082030
+Location: 1
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3069855464507
+Longitude: 70.343344733119</description>
+                <styleUrl>#15658</styleUrl>
+                <Point id="15673">
+                    <coordinates>70.343344733119,23.3069855464507,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="15676">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6082029
+Location: 2
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3066625411523
+Longitude: 70.3432947769761</description>
+                <styleUrl>#15658</styleUrl>
+                <Point id="15675">
+                    <coordinates>70.3432947769761,23.3066625411523,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="15678">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6082026
+Location: 3
+Circuit: 2
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.308308659108
+Longitude: 70.3433383628726</description>
+                <styleUrl>#15658</styleUrl>
+                <Point id="15677">
+                    <coordinates>70.3433383628726,23.308308659108,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="15680">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6082027
+Location: 2
+Circuit: 2
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3079644109099
+Longitude: 70.3434010595083</description>
+                <styleUrl>#15658</styleUrl>
+                <Point id="15679">
+                    <coordinates>70.3434010595083,23.3079644109099,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="15682">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8530474
+Location: 1
+Circuit: navagam
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.30738152709026
+Longitude: 70.34362804144621</description>
+                <styleUrl>#15658</styleUrl>
+                <Point id="15681">
+                    <coordinates>70.34362804144621,23.30738152709026,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="15684">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 8530475
+Location: 2
+Circuit: navagam
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.30755519163336
+Longitude: 70.34361362457275</description>
+                <styleUrl>#15658</styleUrl>
+                <Point id="15683">
+                    <coordinates>70.34361362457275,23.30755519163336,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="15668">
+            <Style id="15664">
+                <LineStyle id="15665">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="15662">
+                <LineStyle id="15663">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="15686">
+                <name>1 → TC-11828725</name>
+                <description>Pole to TC Connection
+From: 6082028 (Loc: 1)
+To: TC-11828725 (Loc: 82|11|3|2)
+Span Length: 28.76</description>
+                <styleUrl>#15664</styleUrl>
+                <LineString id="15685">
+                    <coordinates>70.3433695435524,23.307545338332,0.0 70.343373902142,23.3072866889107,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="15688">
+                <name>1 → TC-11828725</name>
+                <description>Pole to TC Connection
+From: 6082030 (Loc: 1)
+To: TC-11828725 (Loc: 82|11|3|2)
+Span Length: 33.62</description>
+                <styleUrl>#15664</styleUrl>
+                <LineString id="15687">
+                    <coordinates>70.343344733119,23.3069855464507,0.0 70.343373902142,23.3072866889107,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="15690">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6082029 (Loc: 2)
+To: 6082030 (Loc: 1)
+Span Length: 36.28</description>
+                <styleUrl>#15662</styleUrl>
+                <LineString id="15689">
+                    <coordinates>70.3432947769761,23.3066625411523,0.0 70.343344733119,23.3069855464507,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="15692">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6082026 (Loc: 3)
+To: 6082027 (Loc: 2)
+Span Length: 38.81</description>
+                <styleUrl>#15662</styleUrl>
+                <LineString id="15691">
+                    <coordinates>70.3433383628726,23.308308659108,0.0 70.3434010595083,23.3079644109099,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="15694">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6082027 (Loc: 2)
+To: 6082028 (Loc: 1)
+Span Length: 46.71</description>
+                <styleUrl>#15662</styleUrl>
+                <LineString id="15693">
+                    <coordinates>70.3434010595083,23.3079644109099,0.0 70.3433695435524,23.307545338332,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="15696">
+                <name>1 → TC-11828725</name>
+                <description>Pole to TC Connection
+From: 8530474 (Loc: 1)
+To: TC-11828725 (Loc: 82|11|3|2)
+Span Length: 28.01</description>
+                <styleUrl>#15664</styleUrl>
+                <LineString id="15695">
+                    <coordinates>70.34362804144621,23.30738152709026,0.0 70.343373902142,23.3072866889107,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="15698">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 8530475 (Loc: 2)
+To: 8530474 (Loc: 1)
+Span Length: 19.37</description>
+                <styleUrl>#15662</styleUrl>
+                <LineString id="15697">
+                    <coordinates>70.34361362457275,23.30755519163336,0.0 70.34362804144621,23.30738152709026,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

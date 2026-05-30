@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="6988">
+        <name>TC 8258712 - BHAVANIPUR URBN</name>
+        <Folder id="7001">
+            <Style id="6989">
+                <IconStyle id="6990">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="6991">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="6992">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8258712</name>
+            <Placemark id="7005">
+                <name>TC-8258712 (Loc: 66|5|6)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8258712
+Location: 66|5|6
+Feeder: BHAVANIPUR URBN
+Latitude: 23.284395147331
+Longitude: 70.3393891453743</description>
+                <styleUrl>#6989</styleUrl>
+                <Point id="7004">
+                    <coordinates>70.3393891453743,23.284395147331,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="7002">
+            <Style id="6993">
+                <IconStyle id="6994">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="6995">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="6996">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="7007">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4799082
+Location: 1
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2843899118536
+Longitude: 70.3393891453743</description>
+                <styleUrl>#6993</styleUrl>
+                <Point id="7006">
+                    <coordinates>70.3393891453743,23.2843899118536,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="7003">
+            <Style id="6999">
+                <LineStyle id="7000">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="7009">
+                <name>1 → TC-8258712</name>
+                <description>Pole to TC Connection
+From: 4799082 (Loc: 1)
+To: TC-8258712 (Loc: 66|5|6)
+Span Length: 0.58</description>
+                <styleUrl>#6999</styleUrl>
+                <LineString id="7008">
+                    <coordinates>70.3393891453743,23.2843899118536,0.0 70.3393891453743,23.284395147331,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="8439">
+        <name>TC 16444484 - BHAVANIPUR_URBN</name>
+        <Folder id="8452">
+            <Style id="8440">
+                <IconStyle id="8441">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="8442">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="8443">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 16444484</name>
+            <Placemark id="8456">
+                <name>TC-16444484 (Loc: 53|2)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 16444484
+Location: 53|2
+Feeder: BHAVANIPUR_URBN
+Latitude: 23.28982669024376
+Longitude: 70.34329745918512</description>
+                <styleUrl>#8440</styleUrl>
+                <Point id="8455">
+                    <coordinates>70.34329745918512,23.28982669024376,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="8453">
+            <Style id="8444">
+                <IconStyle id="8445">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="8446">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="8447">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="8458">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8851372
+Location: 1
+Circuit: manek
+Feeder: BHAVANIPUR_URBN
+Latitude: 23.29009676798494
+Longitude: 70.34326627850533</description>
+                <styleUrl>#8444</styleUrl>
+                <Point id="8457">
+                    <coordinates>70.34326627850533,23.29009676798494,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8460">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 8851373
+Location: 2
+Circuit: manek
+Feeder: BHAVANIPUR_URBN
+Latitude: 23.29051989894282
+Longitude: 70.34321464598179</description>
+                <styleUrl>#8444</styleUrl>
+                <Point id="8459">
+                    <coordinates>70.34321464598179,23.29051989894282,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8462">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 8851374
+Location: 3
+Circuit: manek
+Feeder: BHAVANIPUR_URBN
+Latitude: 23.29055562172775
+Longitude: 70.34354455769062</description>
+                <styleUrl>#8444</styleUrl>
+                <Point id="8461">
+                    <coordinates>70.34354455769062,23.29055562172775,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="8454">
+            <Style id="8450">
+                <LineStyle id="8451">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="8448">
+                <LineStyle id="8449">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="8464">
+                <name>1 → TC-16444484</name>
+                <description>Pole to TC Connection
+From: 8851372 (Loc: 1)
+To: TC-16444484 (Loc: 53|2)
+Span Length: 30.2</description>
+                <styleUrl>#8450</styleUrl>
+                <LineString id="8463">
+                    <coordinates>70.34326627850533,23.29009676798494,0.0 70.34329745918512,23.28982669024376,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="8466">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 8851373 (Loc: 2)
+To: 8851372 (Loc: 1)
+Span Length: 47.34</description>
+                <styleUrl>#8448</styleUrl>
+                <LineString id="8465">
+                    <coordinates>70.34321464598179,23.29051989894282,0.0 70.34326627850533,23.29009676798494,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="8468">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 8851374 (Loc: 3)
+To: 8851373 (Loc: 2)
+Span Length: 33.93</description>
+                <styleUrl>#8448</styleUrl>
+                <LineString id="8467">
+                    <coordinates>70.34354455769062,23.29055562172775,0.0 70.34321464598179,23.29051989894282,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="20096">
+        <name>TC 8237844 - GURU KRUPA URBN</name>
+        <Folder id="20109">
+            <Style id="20097">
+                <IconStyle id="20098">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="20099">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="20100">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8237844</name>
+            <Placemark id="20113">
+                <name>TC-8237844 (Loc: 147|23)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8237844
+Location: 147|23
+Feeder: GURU KRUPA URBN
+Latitude: 23.2746469477244
+Longitude: 70.3251395747066</description>
+                <styleUrl>#20097</styleUrl>
+                <Point id="20112">
+                    <coordinates>70.3251395747066,23.2746469477244,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="20110">
+            <Style id="20101">
+                <IconStyle id="20102">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="20103">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="20104">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="20115">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796490
+Location: 1
+Circuit: 1
+Feeder: GURU KRUPA URBN
+Latitude: 23.2749798864415
+Longitude: 70.3253373876214</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20114">
+                    <coordinates>70.3253373876214,23.2749798864415,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20117">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796453
+Location: 1
+Circuit: 2
+Feeder: GURU KRUPA URBN
+Latitude: 23.2745289868137
+Longitude: 70.3250524029136</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20116">
+                    <coordinates>70.3250524029136,23.2745289868137,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20119">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4796489
+Location: 2
+Circuit: 1
+Feeder: GURU KRUPA URBN
+Latitude: 23.275247838366
+Longitude: 70.3256180137396</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20118">
+                    <coordinates>70.3256180137396,23.275247838366,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20121">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4796488
+Location: 3
+Circuit: 1
+Feeder: GURU KRUPA URBN
+Latitude: 23.2756405255576
+Longitude: 70.3258959576488</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20120">
+                    <coordinates>70.3258959576488,23.2756405255576,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20123">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4796487
+Location: 4
+Circuit: 1
+Feeder: GURU KRUPA URBN
+Latitude: 23.2760171961837
+Longitude: 70.3261041641235</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20122">
+                    <coordinates>70.3261041641235,23.2760171961837,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20125">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4796452
+Location: 2
+Circuit: 2
+Feeder: GURU KRUPA URBN
+Latitude: 23.2743374156082
+Longitude: 70.3249243274331</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20124">
+                    <coordinates>70.3249243274331,23.2743374156082,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20127">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4796451
+Location: 3
+Circuit: 2
+Feeder: GURU KRUPA URBN
+Latitude: 23.2740124831104
+Longitude: 70.3246876224875</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20126">
+                    <coordinates>70.3246876224875,23.2740124831104,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20129">
+                <name>3|1</name>
+                <description>Pole Location
+LT Ref ID: 4796450
+Location: 3|1
+Circuit: 2
+Feeder: GURU KRUPA URBN
+Latitude: 23.2736447386449
+Longitude: 70.324448235333</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20128">
+                    <coordinates>70.324448235333,23.2736447386449,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20131">
+                <name>3|2</name>
+                <description>Pole Location
+LT Ref ID: 4796449
+Location: 3|2
+Circuit: 2
+Feeder: GURU KRUPA URBN
+Latitude: 23.2734543981459
+Longitude: 70.3243124485016</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20130">
+                    <coordinates>70.3243124485016,23.2734543981459,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20133">
+                <name>3|3</name>
+                <description>Pole Location
+LT Ref ID: 4796448
+Location: 3|3
+Circuit: 2
+Feeder: GURU KRUPA URBN
+Latitude: 23.2732927009064
+Longitude: 70.3241883963346</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20132">
+                    <coordinates>70.3241883963346,23.2732927009064,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20135">
+                <name>3|4</name>
+                <description>Pole Location
+LT Ref ID: 4796447
+Location: 3|4
+Circuit: 2
+Feeder: GURU KRUPA URBN
+Latitude: 23.2730746403184
+Longitude: 70.3239959478378</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20134">
+                    <coordinates>70.3239959478378,23.2730746403184,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20137">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4796446
+Location: 4
+Circuit: 2
+Feeder: GURU KRUPA URBN
+Latitude: 23.2738581783955
+Longitude: 70.3248623013496</description>
+                <styleUrl>#20101</styleUrl>
+                <Point id="20136">
+                    <coordinates>70.3248623013496,23.2738581783955,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="20111">
+            <Style id="20107">
+                <LineStyle id="20108">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="20105">
+                <LineStyle id="20106">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="20139">
+                <name>1 → TC-8237844</name>
+                <description>Pole to TC Connection
+From: 4796490 (Loc: 1)
+To: TC-8237844 (Loc: 147|23)
+Span Length: 42.18</description>
+                <styleUrl>#20107</styleUrl>
+                <LineString id="20138">
+                    <coordinates>70.3253373876214,23.2749798864415,0.0 70.3251395747066,23.2746469477244,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20141">
+                <name>1 → TC-8237844</name>
+                <description>Pole to TC Connection
+From: 4796453 (Loc: 1)
+To: TC-8237844 (Loc: 147|23)
+Span Length: 15.85</description>
+                <styleUrl>#20107</styleUrl>
+                <LineString id="20140">
+                    <coordinates>70.3250524029136,23.2745289868137,0.0 70.3251395747066,23.2746469477244,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20143">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4796489 (Loc: 2)
+To: 4796490 (Loc: 1)
+Span Length: 41.34</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20142">
+                    <coordinates>70.3256180137396,23.275247838366,0.0 70.3253373876214,23.2749798864415,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20145">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4796488 (Loc: 3)
+To: 4796489 (Loc: 2)
+Span Length: 52.08</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20144">
+                    <coordinates>70.3258959576488,23.2756405255576,0.0 70.3256180137396,23.275247838366,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20147">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4796487 (Loc: 4)
+To: 4796488 (Loc: 3)
+Span Length: 46.97</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20146">
+                    <coordinates>70.3261041641235,23.2760171961837,0.0 70.3258959576488,23.2756405255576,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20149">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4796452 (Loc: 2)
+To: 4796453 (Loc: 1)
+Span Length: 25</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20148">
+                    <coordinates>70.3249243274331,23.2743374156082,0.0 70.3250524029136,23.2745289868137,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20151">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4796451 (Loc: 3)
+To: 4796452 (Loc: 2)
+Span Length: 43.47</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20150">
+                    <coordinates>70.3246876224875,23.2740124831104,0.0 70.3249243274331,23.2743374156082,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20153">
+                <name>3|1 → 3</name>
+                <description>Pole Connection
+From: 4796450 (Loc: 3|1)
+To: 4796451 (Loc: 3)
+Span Length: 47.64</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20152">
+                    <coordinates>70.324448235333,23.2736447386449,0.0 70.3246876224875,23.2740124831104,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20155">
+                <name>3|2 → 3|1</name>
+                <description>Pole Connection
+From: 4796449 (Loc: 3|2)
+To: 4796450 (Loc: 3|1)
+Span Length: 25.3</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20154">
+                    <coordinates>70.3243124485016,23.2734543981459,0.0 70.324448235333,23.2736447386449,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20157">
+                <name>3|3 → 3|2</name>
+                <description>Pole Connection
+From: 4796448 (Loc: 3|3)
+To: 4796449 (Loc: 3|2)
+Span Length: 22</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20156">
+                    <coordinates>70.3241883963346,23.2732927009064,0.0 70.3243124485016,23.2734543981459,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20159">
+                <name>3|4 → 3|3</name>
+                <description>Pole Connection
+From: 4796447 (Loc: 3|4)
+To: 4796448 (Loc: 3|3)
+Span Length: 31.21</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20158">
+                    <coordinates>70.3239959478378,23.2730746403184,0.0 70.3241883963346,23.2732927009064,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20161">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4796446 (Loc: 4)
+To: 4796451 (Loc: 3)
+Span Length: 24.75</description>
+                <styleUrl>#20105</styleUrl>
+                <LineString id="20160">
+                    <coordinates>70.3248623013496,23.2738581783955,0.0 70.3246876224875,23.2740124831104,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="7194">
+        <name>TC 8258716 - BHAVANIPUR URBN</name>
+        <Folder id="7207">
+            <Style id="7195">
+                <IconStyle id="7196">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="7197">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="7198">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8258716</name>
+            <Placemark id="7211">
+                <name>TC-8258716 (Loc: 95|1)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8258716
+Location: 95|1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.292497879749
+Longitude: 70.3335824981332</description>
+                <styleUrl>#7195</styleUrl>
+                <Point id="7210">
+                    <coordinates>70.3335824981332,23.292497879749,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="7208">
+            <Style id="7199">
+                <IconStyle id="7200">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="7201">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="7202">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="7213">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4799316
+Location: 2
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2923331261257
+Longitude: 70.3339083865285</description>
+                <styleUrl>#7199</styleUrl>
+                <Point id="7212">
+                    <coordinates>70.3339083865285,23.2923331261257,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7215">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4799315
+Location: 3
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2921372692165
+Longitude: 70.3337866812944</description>
+                <styleUrl>#7199</styleUrl>
+                <Point id="7214">
+                    <coordinates>70.3337866812944,23.2921372692165,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7217">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4799314
+Location: 4
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2919013782797
+Longitude: 70.3336220607162</description>
+                <styleUrl>#7199</styleUrl>
+                <Point id="7216">
+                    <coordinates>70.3336220607162,23.2919013782797,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7219">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 4799313
+Location: 5
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2921582099061
+Longitude: 70.3333166241646</description>
+                <styleUrl>#7199</styleUrl>
+                <Point id="7218">
+                    <coordinates>70.3333166241646,23.2921582099061,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7221">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 4799312
+Location: 6
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2921569781009
+Longitude: 70.3329632431269</description>
+                <styleUrl>#7199</styleUrl>
+                <Point id="7220">
+                    <coordinates>70.3329632431269,23.2921569781009,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7223">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4799317
+Location: 1
+Circuit: 1
+Feeder: BHAVANIPUR URBN
+Latitude: 23.2924079581705
+Longitude: 70.3337605297565</description>
+                <styleUrl>#7199</styleUrl>
+                <Point id="7222">
+                    <coordinates>70.3337605297565,23.2924079581705,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="7209">
+            <Style id="7203">
+                <LineStyle id="7204">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="7205">
+                <LineStyle id="7206">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="7225">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4799316 (Loc: 2)
+To: 4799317 (Loc: 1)
+Span Length: 17.24</description>
+                <styleUrl>#7203</styleUrl>
+                <LineString id="7224">
+                    <coordinates>70.3339083865285,23.2923331261257,0.0 70.3337605297565,23.2924079581705,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7227">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4799315 (Loc: 3)
+To: 4799316 (Loc: 2)
+Span Length: 25.08</description>
+                <styleUrl>#7203</styleUrl>
+                <LineString id="7226">
+                    <coordinates>70.3337866812944,23.2921372692165,0.0 70.3339083865285,23.2923331261257,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7229">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4799314 (Loc: 4)
+To: 4799315 (Loc: 3)
+Span Length: 31.16</description>
+                <styleUrl>#7203</styleUrl>
+                <LineString id="7228">
+                    <coordinates>70.3336220607162,23.2919013782797,0.0 70.3337866812944,23.2921372692165,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7231">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 4799313 (Loc: 5)
+To: 4799314 (Loc: 4)
+Span Length: 42.29</description>
+                <styleUrl>#7203</styleUrl>
+                <LineString id="7230">
+                    <coordinates>70.3333166241646,23.2921582099061,0.0 70.3336220607162,23.2919013782797,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7233">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 4799312 (Loc: 6)
+To: 4799313 (Loc: 5)
+Span Length: 36.09</description>
+                <styleUrl>#7203</styleUrl>
+                <LineString id="7232">
+                    <coordinates>70.3329632431269,23.2921569781009,0.0 70.3333166241646,23.2921582099061,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7235">
+                <name>1 → TC-8258716</name>
+                <description>Pole to TC Connection
+From: 4799317 (Loc: 1)
+To: TC-8258716 (Loc: 95|1)
+Span Length: 20.75</description>
+                <styleUrl>#7205</styleUrl>
+                <LineString id="7234">
+                    <coordinates>70.3337605297565,23.2924079581705,0.0 70.3335824981332,23.292497879749,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

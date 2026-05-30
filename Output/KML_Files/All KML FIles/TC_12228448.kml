@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="28692">
+        <name>TC 12228448 - MEGHA_JGY</name>
+        <Folder id="28705">
+            <Style id="28693">
+                <IconStyle id="28694">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="28695">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="28696">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 12228448</name>
+            <Placemark id="28709">
+                <name>TC-12228448 (Loc: 121|4|4)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 12228448
+Location: 121|4|4
+Feeder: MEGHA_JGY
+Latitude: 23.3292500822086
+Longitude: 70.1654317975044</description>
+                <styleUrl>#28693</styleUrl>
+                <Point id="28708">
+                    <coordinates>70.1654317975044,23.3292500822086,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="28706">
+            <Style id="28697">
+                <IconStyle id="28698">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="28699">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="28700">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="28711">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6188873
+Location: 1
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3292700934583
+Longitude: 70.1654549315572</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28710">
+                    <coordinates>70.1654549315572,23.3292700934583,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28713">
+                <name>2|2</name>
+                <description>Pole Location
+LT Ref ID: 6188865
+Location: 2|2
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3294468080555
+Longitude: 70.1659551635385</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28712">
+                    <coordinates>70.1659551635385,23.3294468080555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28715">
+                <name>2|1|3</name>
+                <description>Pole Location
+LT Ref ID: 6188866
+Location: 2|1|3
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3300551477982
+Longitude: 70.165554843843</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28714">
+                    <coordinates>70.165554843843,23.3300551477982,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28717">
+                <name>2|1|2</name>
+                <description>Pole Location
+LT Ref ID: 6188867
+Location: 2|1|2
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3298999844848
+Longitude: 70.1657566800714</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28716">
+                    <coordinates>70.1657566800714,23.3298999844848,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28719">
+                <name>2|1|1</name>
+                <description>Pole Location
+LT Ref ID: 6188868
+Location: 2|1|1
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3296499987652
+Longitude: 70.1656882837415</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28718">
+                    <coordinates>70.1656882837415,23.3296499987652,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28721">
+                <name>2|1</name>
+                <description>Pole Location
+LT Ref ID: 6188869
+Location: 2|1
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3294267968324
+Longitude: 70.1657650619745</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28720">
+                    <coordinates>70.1657650619745,23.3294267968324,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28723">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 6188870
+Location: 4
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3299550921109
+Longitude: 70.165108256042</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28722">
+                    <coordinates>70.165108256042,23.3299550921109,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28725">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6188871
+Location: 3
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.329596122471
+Longitude: 70.1652145385742</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28724">
+                    <coordinates>70.1652145385742,23.329596122471,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="28727">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6188872
+Location: 2
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3292734799772
+Longitude: 70.1653033867478</description>
+                <styleUrl>#28697</styleUrl>
+                <Point id="28726">
+                    <coordinates>70.1653033867478,23.3292734799772,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="28707">
+            <Style id="28703">
+                <LineStyle id="28704">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="28701">
+                <LineStyle id="28702">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="28729">
+                <name>1 → TC-12228448</name>
+                <description>Pole to TC Connection
+From: 6188873 (Loc: 1)
+To: TC-12228448 (Loc: 121|4|4)
+Span Length: 3.25</description>
+                <styleUrl>#28703</styleUrl>
+                <LineString id="28728">
+                    <coordinates>70.1654549315572,23.3292700934583,0.0 70.1654317975044,23.3292500822086,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28731">
+                <name>2|2 → 2|1</name>
+                <description>Pole Connection
+From: 6188865 (Loc: 2|2)
+To: 6188869 (Loc: 2|1)
+Span Length: 19.54</description>
+                <styleUrl>#28701</styleUrl>
+                <LineString id="28730">
+                    <coordinates>70.1659551635385,23.3294468080555,0.0 70.1657650619745,23.3294267968324,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28733">
+                <name>2|1|3 → 2|1|2</name>
+                <description>Pole Connection
+From: 6188866 (Loc: 2|1|3)
+To: 6188867 (Loc: 2|1|2)
+Span Length: 26.88</description>
+                <styleUrl>#28701</styleUrl>
+                <LineString id="28732">
+                    <coordinates>70.165554843843,23.3300551477982,0.0 70.1657566800714,23.3298999844848,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28735">
+                <name>2|1|2 → 2|1|1</name>
+                <description>Pole Connection
+From: 6188867 (Loc: 2|1|2)
+To: 6188868 (Loc: 2|1|1)
+Span Length: 28.66</description>
+                <styleUrl>#28701</styleUrl>
+                <LineString id="28734">
+                    <coordinates>70.1657566800714,23.3298999844848,0.0 70.1656882837415,23.3296499987652,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28737">
+                <name>2|1|1 → 2|1</name>
+                <description>Pole Connection
+From: 6188868 (Loc: 2|1|1)
+To: 6188869 (Loc: 2|1)
+Span Length: 26.03</description>
+                <styleUrl>#28701</styleUrl>
+                <LineString id="28736">
+                    <coordinates>70.1656882837415,23.3296499987652,0.0 70.1657650619745,23.3294267968324,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28739">
+                <name>2|1 → 2</name>
+                <description>Pole Connection
+From: 6188869 (Loc: 2|1)
+To: 6188872 (Loc: 2)
+Span Length: 50.13</description>
+                <styleUrl>#28701</styleUrl>
+                <LineString id="28738">
+                    <coordinates>70.1657650619745,23.3294267968324,0.0 70.1653033867478,23.3292734799772,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28741">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 6188870 (Loc: 4)
+To: 6188871 (Loc: 3)
+Span Length: 41.36</description>
+                <styleUrl>#28701</styleUrl>
+                <LineString id="28740">
+                    <coordinates>70.165108256042,23.3299550921109,0.0 70.1652145385742,23.329596122471,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28743">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6188871 (Loc: 3)
+To: 6188872 (Loc: 2)
+Span Length: 37.01</description>
+                <styleUrl>#28701</styleUrl>
+                <LineString id="28742">
+                    <coordinates>70.1652145385742,23.329596122471,0.0 70.1653033867478,23.3292734799772,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="28745">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6188872 (Loc: 2)
+To: 6188873 (Loc: 1)
+Span Length: 15.48</description>
+                <styleUrl>#28701</styleUrl>
+                <LineString id="28744">
+                    <coordinates>70.1653033867478,23.3292734799772,0.0 70.1654549315572,23.3292700934583,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

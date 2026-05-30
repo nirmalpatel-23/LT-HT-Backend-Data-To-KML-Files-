@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="4412">
+        <name>TC 8211483 - BHACHAU CITY - URBAN</name>
+        <Folder id="4425">
+            <Style id="4413">
+                <IconStyle id="4414">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="4415">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="4416">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8211483</name>
+            <Placemark id="4429">
+                <name>TC-8211483 (Loc: 50|1)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8211483
+Location: 50|1
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2940798121028
+Longitude: 70.3444786369801</description>
+                <styleUrl>#4413</styleUrl>
+                <Point id="4428">
+                    <coordinates>70.3444786369801,23.2940798121028,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="4426">
+            <Style id="4417">
+                <IconStyle id="4418">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="4419">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="4420">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="4431">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4791928
+Location: 2
+Circuit: 3
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2942267026676
+Longitude: 70.3448809683323</description>
+                <styleUrl>#4417</styleUrl>
+                <Point id="4430">
+                    <coordinates>70.3448809683323,23.2942267026676,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="4433">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4791927
+Location: 3
+Circuit: 3
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2942288582931
+Longitude: 70.34488029778</description>
+                <styleUrl>#4417</styleUrl>
+                <Point id="4432">
+                    <coordinates>70.34488029778,23.2942288582931,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="4435">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4791926
+Location: 4
+Circuit: 3
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2941842060428
+Longitude: 70.3450952097774</description>
+                <styleUrl>#4417</styleUrl>
+                <Point id="4434">
+                    <coordinates>70.3450952097774,23.2941842060428,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="4437">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4791837
+Location: 2
+Circuit: 1
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2940243816588
+Longitude: 70.3445567563176</description>
+                <styleUrl>#4417</styleUrl>
+                <Point id="4436">
+                    <coordinates>70.3445567563176,23.2940243816588,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="4439">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4791930
+Location: 1
+Circuit: 2
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2940942856038
+Longitude: 70.3445168584585</description>
+                <styleUrl>#4417</styleUrl>
+                <Point id="4438">
+                    <coordinates>70.3445168584585,23.2940942856038,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="4441">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4791929
+Location: 1
+Circuit: 3
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2942596529397
+Longitude: 70.3446150943637</description>
+                <styleUrl>#4417</styleUrl>
+                <Point id="4440">
+                    <coordinates>70.3446150943637,23.2942596529397,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="4443">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4792308
+Location: 1
+Circuit: 1
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2942263947211
+Longitude: 70.3445899486542</description>
+                <styleUrl>#4417</styleUrl>
+                <Point id="4442">
+                    <coordinates>70.3445899486542,23.2942263947211,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="4427">
+            <Style id="4421">
+                <LineStyle id="4422">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="4423">
+                <LineStyle id="4424">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="4445">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4791928 (Loc: 2)
+To: 4791929 (Loc: 1)
+Span Length: 27.4</description>
+                <styleUrl>#4421</styleUrl>
+                <LineString id="4444">
+                    <coordinates>70.3448809683323,23.2942267026676,0.0 70.3446150943637,23.2942596529397,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="4447">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4791927 (Loc: 3)
+To: 4791928 (Loc: 2)
+Span Length: 0.25</description>
+                <styleUrl>#4421</styleUrl>
+                <LineString id="4446">
+                    <coordinates>70.34488029778,23.2942288582931,0.0 70.3448809683323,23.2942267026676,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="4449">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4791926 (Loc: 4)
+To: 4791927 (Loc: 3)
+Span Length: 22.5</description>
+                <styleUrl>#4421</styleUrl>
+                <LineString id="4448">
+                    <coordinates>70.3450952097774,23.2941842060428,0.0 70.34488029778,23.2942288582931,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="4451">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4791837 (Loc: 2)
+To: 4792308 (Loc: 1)
+Span Length: 22.72</description>
+                <styleUrl>#4421</styleUrl>
+                <LineString id="4450">
+                    <coordinates>70.3445567563176,23.2940243816588,0.0 70.3445899486542,23.2942263947211,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="4453">
+                <name>1 → TC-8211483</name>
+                <description>Pole to TC Connection
+From: 4791930 (Loc: 1)
+To: TC-8211483 (Loc: 50|1)
+Span Length: 4.22</description>
+                <styleUrl>#4423</styleUrl>
+                <LineString id="4452">
+                    <coordinates>70.3445168584585,23.2940942856038,0.0 70.3444786369801,23.2940798121028,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="4455">
+                <name>1 → TC-8211483</name>
+                <description>Pole to TC Connection
+From: 4791929 (Loc: 1)
+To: TC-8211483 (Loc: 50|1)
+Span Length: 24.37</description>
+                <styleUrl>#4423</styleUrl>
+                <LineString id="4454">
+                    <coordinates>70.3446150943637,23.2942596529397,0.0 70.3444786369801,23.2940798121028,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="4457">
+                <name>1 → TC-8211483</name>
+                <description>Pole to TC Connection
+From: 4792308 (Loc: 1)
+To: TC-8211483 (Loc: 50|1)
+Span Length: 19.87</description>
+                <styleUrl>#4423</styleUrl>
+                <LineString id="4456">
+                    <coordinates>70.3445899486542,23.2942263947211,0.0 70.3444786369801,23.2940798121028,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

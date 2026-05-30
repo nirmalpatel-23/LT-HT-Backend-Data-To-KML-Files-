@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="3433">
+        <name>TC 16564087 - BANDHADI_JGY</name>
+        <Folder id="3446">
+            <Style id="3434">
+                <IconStyle id="3435">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="3436">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="3437">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 16564087</name>
+            <Placemark id="3450">
+                <name>TC-16564087 (Loc: 362|16)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 16564087
+Location: 362|16
+Feeder: BANDHADI_JGY
+Latitude: 23.45777144845741
+Longitude: 70.27699660509825</description>
+                <styleUrl>#3434</styleUrl>
+                <Point id="3449">
+                    <coordinates>70.27699660509825,23.45777144845741,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="3447">
+            <Style id="3438">
+                <IconStyle id="3439">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="3440">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="3441">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="3452">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8902887
+Location: 1
+Circuit: LT line
+Feeder: BANDHADI_JGY
+Latitude: 23.4578458796021
+Longitude: 70.2772168815136</description>
+                <styleUrl>#3438</styleUrl>
+                <Point id="3451">
+                    <coordinates>70.2772168815136,23.4578458796021,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="3448">
+            <Style id="3444">
+                <LineStyle id="3445">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="3454">
+                <name>1 → TC-16564087</name>
+                <description>Pole to TC Connection
+From: 8902887 (Loc: 1)
+To: TC-16564087 (Loc: 362|16)
+Span Length: 23.95</description>
+                <styleUrl>#3444</styleUrl>
+                <LineString id="3453">
+                    <coordinates>70.2772168815136,23.4578458796021,0.0 70.27699660509825,23.45777144845741,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

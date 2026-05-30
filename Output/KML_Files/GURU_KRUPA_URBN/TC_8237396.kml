@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="20918">
+        <name>TC 8237396 - GURU_KRUPA_URBN</name>
+        <Folder id="20931">
+            <Style id="20919">
+                <IconStyle id="20920">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="20921">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="20922">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8237396</name>
+            <Placemark id="20935">
+                <name>TC-8237396 (Loc: 29|2)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8237396
+Location: 29|2
+Feeder: GURU_KRUPA_URBN
+Latitude: 23.2946960123164
+Longitude: 70.3533128276467</description>
+                <styleUrl>#20919</styleUrl>
+                <Point id="20934">
+                    <coordinates>70.3533128276467,23.2946960123164,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="20932">
+            <Style id="20923">
+                <IconStyle id="20924">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="20925">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="20926">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="20937">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796444
+Location: 1
+Circuit: 1
+Feeder: GURU_KRUPA_URBN
+Latitude: 23.2954538638389
+Longitude: 70.3530422598124</description>
+                <styleUrl>#20923</styleUrl>
+                <Point id="20936">
+                    <coordinates>70.3530422598124,23.2954538638389,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20939">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4796443
+Location: 2
+Circuit: 1
+Feeder: GURU_KRUPA_URBN
+Latitude: 23.2961975457165
+Longitude: 70.3530006855726</description>
+                <styleUrl>#20923</styleUrl>
+                <Point id="20938">
+                    <coordinates>70.3530006855726,23.2961975457165,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="20941">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8913984
+Location: 1
+Circuit: JAY AMB
+Feeder: GURU_KRUPA_URBN
+Latitude: 23.29515084692555
+Longitude: 70.35308551043272</description>
+                <styleUrl>#20923</styleUrl>
+                <Point id="20940">
+                    <coordinates>70.35308551043272,23.29515084692555,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="20933">
+            <Style id="20929">
+                <LineStyle id="20930">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="20927">
+                <LineStyle id="20928">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="20943">
+                <name>1 → TC-8237396</name>
+                <description>Pole to TC Connection
+From: 4796444 (Loc: 1)
+To: TC-8237396 (Loc: 29|2)
+Span Length: 88.68</description>
+                <styleUrl>#20929</styleUrl>
+                <LineString id="20942">
+                    <coordinates>70.3530422598124,23.2954538638389,0.0 70.3533128276467,23.2946960123164,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20945">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4796443 (Loc: 2)
+To: 4796444 (Loc: 1)
+Span Length: 82.8</description>
+                <styleUrl>#20927</styleUrl>
+                <LineString id="20944">
+                    <coordinates>70.3530006855726,23.2961975457165,0.0 70.3530422598124,23.2954538638389,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="20947">
+                <name>1 → TC-8237396</name>
+                <description>Pole to TC Connection
+From: 8913984 (Loc: 1)
+To: TC-8237396 (Loc: 29|2)
+Span Length: 55.65</description>
+                <styleUrl>#20929</styleUrl>
+                <LineString id="20946">
+                    <coordinates>70.35308551043272,23.29515084692555,0.0 70.3533128276467,23.2946960123164,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

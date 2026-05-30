@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="36675">
+        <name>TC 16531019 - RADHEY_JGY</name>
+        <Folder id="36688">
+            <Style id="36676">
+                <IconStyle id="36677">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="36678">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="36679">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 16531019</name>
+            <Placemark id="36692">
+                <name>TC-16531019 (Loc: 136|1)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 16531019
+Location: 136|1
+Feeder: RADHEY_JGY
+Latitude: 23.51975220158102
+Longitude: 70.35691738128662</description>
+                <styleUrl>#36676</styleUrl>
+                <Point id="36691">
+                    <coordinates>70.35691738128662,23.51975220158102,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="36689">
+            <Style id="36680">
+                <IconStyle id="36681">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="36682">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="36683">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="36694">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8888368
+Location: 1
+Circuit: g
+Feeder: RADHEY_JGY
+Latitude: 23.51962615840114
+Longitude: 70.35694889724255</description>
+                <styleUrl>#36680</styleUrl>
+                <Point id="36693">
+                    <coordinates>70.35694889724255,23.51962615840114,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="36696">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 8888369
+Location: 2
+Circuit: g
+Feeder: RADHEY_JGY
+Latitude: 23.51949058499246
+Longitude: 70.35664279013872</description>
+                <styleUrl>#36680</styleUrl>
+                <Point id="36695">
+                    <coordinates>70.35664279013872,23.51949058499246,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="36698">
+                <name>1|1</name>
+                <description>Pole Location
+LT Ref ID: 8888370
+Location: 1|1
+Circuit: g
+Feeder: RADHEY_JGY
+Latitude: 23.51926616611797
+Longitude: 70.35695493221283</description>
+                <styleUrl>#36680</styleUrl>
+                <Point id="36697">
+                    <coordinates>70.35695493221283,23.51926616611797,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="36690">
+            <Style id="36686">
+                <LineStyle id="36687">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="36684">
+                <LineStyle id="36685">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="36700">
+                <name>1 → TC-16531019</name>
+                <description>Pole to TC Connection
+From: 8888368 (Loc: 1)
+To: TC-16531019 (Loc: 136|1)
+Span Length: 14.38</description>
+                <styleUrl>#36686</styleUrl>
+                <LineString id="36699">
+                    <coordinates>70.35694889724255,23.51962615840114,0.0 70.35691738128662,23.51975220158102,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="36702">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 8888369 (Loc: 2)
+To: 8888368 (Loc: 1)
+Span Length: 34.66</description>
+                <styleUrl>#36684</styleUrl>
+                <LineString id="36701">
+                    <coordinates>70.35664279013872,23.51949058499246,0.0 70.35694889724255,23.51962615840114,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="36704">
+                <name>1|1 → 1</name>
+                <description>Pole Connection
+From: 8888370 (Loc: 1|1)
+To: 8888368 (Loc: 1)
+Span Length: 40.03</description>
+                <styleUrl>#36684</styleUrl>
+                <LineString id="36703">
+                    <coordinates>70.35695493221283,23.51926616611797,0.0 70.35694889724255,23.51962615840114,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

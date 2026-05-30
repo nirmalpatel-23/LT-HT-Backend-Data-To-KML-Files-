@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="33340">
+        <name>TC 8211181 - SATANSHA JGY</name>
+        <Folder id="33353">
+            <Style id="33341">
+                <IconStyle id="33342">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="33343">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="33344">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8211181</name>
+            <Placemark id="33357">
+                <name>TC-8211181 (Loc: 145|5|7|3)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8211181
+Location: 145|5|7|3
+Feeder: SATANSHA JGY
+Latitude: 23.3373799429825
+Longitude: 70.2078546211123</description>
+                <styleUrl>#33341</styleUrl>
+                <Point id="33356">
+                    <coordinates>70.2078546211123,23.3373799429825,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="33354">
+            <Style id="33345">
+                <IconStyle id="33346">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="33347">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="33348">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="33359">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4791614
+Location: 2
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.337838633565
+Longitude: 70.207867026329</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33358">
+                    <coordinates>70.207867026329,23.337838633565,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33361">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4791613
+Location: 3
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3380208779742
+Longitude: 70.2077825367451</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33360">
+                    <coordinates>70.2077825367451,23.3380208779742,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33363">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4791612
+Location: 4
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3382095868707
+Longitude: 70.2077359333634</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33362">
+                    <coordinates>70.2077359333634,23.3382095868707,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33365">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 4791611
+Location: 5
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3384964977624
+Longitude: 70.2075703069568</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33364">
+                    <coordinates>70.2075703069568,23.3384964977624,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33367">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 4791610
+Location: 6
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3387978766689
+Longitude: 70.2074804529548</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33366">
+                    <coordinates>70.2074804529548,23.3387978766689,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33369">
+                <name>7</name>
+                <description>Pole Location
+LT Ref ID: 4791609
+Location: 7
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.338908392358
+Longitude: 70.2074630185962</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33368">
+                    <coordinates>70.2074630185962,23.338908392358,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33371">
+                <name>8</name>
+                <description>Pole Location
+LT Ref ID: 4791608
+Location: 8
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3389798119187
+Longitude: 70.2074190974236</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33370">
+                    <coordinates>70.2074190974236,23.3389798119187,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33373">
+                <name>8|1</name>
+                <description>Pole Location
+LT Ref ID: 4791607
+Location: 8|1
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3394009402717
+Longitude: 70.2074325084686</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33372">
+                    <coordinates>70.2074325084686,23.3394009402717,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33375">
+                <name>8|1|1</name>
+                <description>Pole Location
+LT Ref ID: 4791606
+Location: 8|1|1
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3394936006438
+Longitude: 70.2073996514082</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33374">
+                    <coordinates>70.2073996514082,23.3394936006438,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33377">
+                <name>8|1|2</name>
+                <description>Pole Location
+LT Ref ID: 4791605
+Location: 8|1|2
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3397568050025
+Longitude: 70.2073808759451</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33376">
+                    <coordinates>70.2073808759451,23.3397568050025,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33379">
+                <name>8|1|3</name>
+                <description>Pole Location
+LT Ref ID: 4791604
+Location: 8|1|3
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3400027697738
+Longitude: 70.2073533833027</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33378">
+                    <coordinates>70.2073533833027,23.3400027697738,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33381">
+                <name>8|1|3|1</name>
+                <description>Pole Location
+LT Ref ID: 4791603
+Location: 8|1|3|1
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3402576614465
+Longitude: 70.2073124796152</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33380">
+                    <coordinates>70.2073124796152,23.3402576614465,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33383">
+                <name>8|1|3|2</name>
+                <description>Pole Location
+LT Ref ID: 4791602
+Location: 8|1|3|2
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3404392868568
+Longitude: 70.2072937041521</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33382">
+                    <coordinates>70.2072937041521,23.3404392868568,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33385">
+                <name>8|1|3|3</name>
+                <description>Pole Location
+LT Ref ID: 4791601
+Location: 8|1|3|3
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3407880685158
+Longitude: 70.2072135731578</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33384">
+                    <coordinates>70.2072135731578,23.3407880685158,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33387">
+                <name>8|1|3|4</name>
+                <description>Pole Location
+LT Ref ID: 4791600
+Location: 8|1|3|4
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3410823619479
+Longitude: 70.2073101326823</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33386">
+                    <coordinates>70.2073101326823,23.3410823619479,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33389">
+                <name>8|1|3|5</name>
+                <description>Pole Location
+LT Ref ID: 4791599
+Location: 8|1|3|5
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3413375593856
+Longitude: 70.2072806283832</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33388">
+                    <coordinates>70.2072806283832,23.3413375593856,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33391">
+                <name>8|1|3|6</name>
+                <description>Pole Location
+LT Ref ID: 4791598
+Location: 8|1|3|6
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3417217398867
+Longitude: 70.2072125673294</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33390">
+                    <coordinates>70.2072125673294,23.3417217398867,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33393">
+                <name>8|1|3|7</name>
+                <description>Pole Location
+LT Ref ID: 4791597
+Location: 8|1|3|7
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3421625610151
+Longitude: 70.2072551473975</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33392">
+                    <coordinates>70.2072551473975,23.3421625610151,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33395">
+                <name>8|1|3|8</name>
+                <description>Pole Location
+LT Ref ID: 4791596
+Location: 8|1|3|8
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3425254985412
+Longitude: 70.2074472606182</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33394">
+                    <coordinates>70.2074472606182,23.3425254985412,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33397">
+                <name>8|1|3|9</name>
+                <description>Pole Location
+LT Ref ID: 4791595
+Location: 8|1|3|9
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3426667945616
+Longitude: 70.2076675370336</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33396">
+                    <coordinates>70.2076675370336,23.3426667945616,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33399">
+                <name>8|1|3|10</name>
+                <description>Pole Location
+LT Ref ID: 4791594
+Location: 8|1|3|10
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3426951153145
+Longitude: 70.2079186588526</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33398">
+                    <coordinates>70.2079186588526,23.3426951153145,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33401">
+                <name>8|1|3|11</name>
+                <description>Pole Location
+LT Ref ID: 4791593
+Location: 8|1|3|11
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3426951153145
+Longitude: 70.2083468064666</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33400">
+                    <coordinates>70.2083468064666,23.3426951153145,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33403">
+                <name>8|1|3|12</name>
+                <description>Pole Location
+LT Ref ID: 4791592
+Location: 8|1|3|12
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3427111226939
+Longitude: 70.2088242396712</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33402">
+                    <coordinates>70.2088242396712,23.3427111226939,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33405">
+                <name>8|1|4</name>
+                <description>Pole Location
+LT Ref ID: 4791591
+Location: 8|1|4
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3402068678551
+Longitude: 70.2075669541955</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33404">
+                    <coordinates>70.2075669541955,23.3402068678551,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33407">
+                <name>8|1|4|1</name>
+                <description>Pole Location
+LT Ref ID: 4791590
+Location: 8|1|4|1
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3403743327132
+Longitude: 70.2078006416559</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33406">
+                    <coordinates>70.2078006416559,23.3403743327132,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33409">
+                <name>8|1|4|2</name>
+                <description>Pole Location
+LT Ref ID: 4791589
+Location: 8|1|4|2
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3404759197484
+Longitude: 70.2079716324806</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33408">
+                    <coordinates>70.2079716324806,23.3404759197484,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33411">
+                <name>8|1|4|3</name>
+                <description>Pole Location
+LT Ref ID: 4791588
+Location: 8|1|4|3
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3404811530178
+Longitude: 70.2082002907991</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33410">
+                    <coordinates>70.2082002907991,23.3404811530178,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33413">
+                <name>8|1|4|4</name>
+                <description>Pole Location
+LT Ref ID: 4791587
+Location: 8|1|4|4
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3404959293068
+Longitude: 70.208517126739</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33412">
+                    <coordinates>70.208517126739,23.3404959293068,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33415">
+                <name>8|1|4|5</name>
+                <description>Pole Location
+LT Ref ID: 4791586
+Location: 8|1|4|5
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3405030096113
+Longitude: 70.2088403329253</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33414">
+                    <coordinates>70.2088403329253,23.3405030096113,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33417">
+                <name>8|1|4|6</name>
+                <description>Pole Location
+LT Ref ID: 4791585
+Location: 8|1|4|6
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3405799694191
+Longitude: 70.2091303467751</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33416">
+                    <coordinates>70.2091303467751,23.3405799694191,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33419">
+                <name>8|1|5</name>
+                <description>Pole Location
+LT Ref ID: 4791584
+Location: 8|1|5
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.34052117213
+Longitude: 70.207589417696</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33418">
+                    <coordinates>70.207589417696,23.34052117213,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33421">
+                <name>8|1|6</name>
+                <description>Pole Location
+LT Ref ID: 4791583
+Location: 8|1|6
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.340702489341
+Longitude: 70.2077423036098</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33420">
+                    <coordinates>70.2077423036098,23.340702489341,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33423">
+                <name>8|2</name>
+                <description>Pole Location
+LT Ref ID: 4791582
+Location: 8|2
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3393209013601
+Longitude: 70.2074908465147</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33422">
+                    <coordinates>70.2074908465147,23.3393209013601,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33425">
+                <name>9</name>
+                <description>Pole Location
+LT Ref ID: 4791581
+Location: 9
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3390777059094
+Longitude: 70.2074559777975</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33424">
+                    <coordinates>70.2074559777975,23.3390777059094,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33427">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4791615
+Location: 1
+Circuit: 1
+Feeder: SATANSHA JGY
+Latitude: 23.3376880970317
+Longitude: 70.2078492566943</description>
+                <styleUrl>#33345</styleUrl>
+                <Point id="33426">
+                    <coordinates>70.2078492566943,23.3376880970317,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="33355">
+            <Style id="33349">
+                <LineStyle id="33350">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="33351">
+                <LineStyle id="33352">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="33429">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4791614 (Loc: 2)
+To: 4791615 (Loc: 1)
+Span Length: 16.84</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33428">
+                    <coordinates>70.207867026329,23.337838633565,0.0 70.2078492566943,23.3376880970317,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33431">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4791613 (Loc: 3)
+To: 4791614 (Loc: 2)
+Span Length: 22.02</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33430">
+                    <coordinates>70.2077825367451,23.3380208779742,0.0 70.207867026329,23.337838633565,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33433">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4791612 (Loc: 4)
+To: 4791613 (Loc: 3)
+Span Length: 21.52</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33432">
+                    <coordinates>70.2077359333634,23.3382095868707,0.0 70.2077825367451,23.3380208779742,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33435">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 4791611 (Loc: 5)
+To: 4791612 (Loc: 4)
+Span Length: 36.11</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33434">
+                    <coordinates>70.2075703069568,23.3384964977624,0.0 70.2077359333634,23.3382095868707,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33437">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 4791610 (Loc: 6)
+To: 4791611 (Loc: 5)
+Span Length: 34.74</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33436">
+                    <coordinates>70.2074804529548,23.3387978766689,0.0 70.2075703069568,23.3384964977624,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33439">
+                <name>7 → 6</name>
+                <description>Pole Connection
+From: 4791609 (Loc: 7)
+To: 4791610 (Loc: 6)
+Span Length: 12.42</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33438">
+                    <coordinates>70.2074630185962,23.338908392358,0.0 70.2074804529548,23.3387978766689,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33441">
+                <name>8 → 7</name>
+                <description>Pole Connection
+From: 4791608 (Loc: 8)
+To: 4791609 (Loc: 7)
+Span Length: 9.12</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33440">
+                    <coordinates>70.2074190974236,23.3389798119187,0.0 70.2074630185962,23.338908392358,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33443">
+                <name>8|1 → 8</name>
+                <description>Pole Connection
+From: 4791607 (Loc: 8|1)
+To: 4791608 (Loc: 8)
+Span Length: 46.85</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33442">
+                    <coordinates>70.2074325084686,23.3394009402717,0.0 70.2074190974236,23.3389798119187,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33445">
+                <name>8|1|1 → 8|1</name>
+                <description>Pole Connection
+From: 4791606 (Loc: 8|1|1)
+To: 4791607 (Loc: 8|1)
+Span Length: 10.84</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33444">
+                    <coordinates>70.2073996514082,23.3394936006438,0.0 70.2074325084686,23.3394009402717,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33447">
+                <name>8|1|2 → 8|1|1</name>
+                <description>Pole Connection
+From: 4791605 (Loc: 8|1|2)
+To: 4791606 (Loc: 8|1|1)
+Span Length: 29.33</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33446">
+                    <coordinates>70.2073808759451,23.3397568050025,0.0 70.2073996514082,23.3394936006438,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33449">
+                <name>8|1|3 → 8|1|2</name>
+                <description>Pole Connection
+From: 4791604 (Loc: 8|1|3)
+To: 4791605 (Loc: 8|1|2)
+Span Length: 27.49</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33448">
+                    <coordinates>70.2073533833027,23.3400027697738,0.0 70.2073808759451,23.3397568050025,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33451">
+                <name>8|1|3|1 → 8|1|3</name>
+                <description>Pole Connection
+From: 4791603 (Loc: 8|1|3|1)
+To: 4791604 (Loc: 8|1|3)
+Span Length: 28.65</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33450">
+                    <coordinates>70.2073124796152,23.3402576614465,0.0 70.2073533833027,23.3400027697738,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33453">
+                <name>8|1|3|2 → 8|1|3|1</name>
+                <description>Pole Connection
+From: 4791602 (Loc: 8|1|3|2)
+To: 4791603 (Loc: 8|1|3|1)
+Span Length: 20.29</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33452">
+                    <coordinates>70.2072937041521,23.3404392868568,0.0 70.2073124796152,23.3402576614465,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33455">
+                <name>8|1|3|3 → 8|1|3|2</name>
+                <description>Pole Connection
+From: 4791601 (Loc: 8|1|3|3)
+To: 4791602 (Loc: 8|1|3|2)
+Span Length: 39.64</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33454">
+                    <coordinates>70.2072135731578,23.3407880685158,0.0 70.2072937041521,23.3404392868568,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33457">
+                <name>8|1|3|4 → 8|1|3|3</name>
+                <description>Pole Connection
+From: 4791600 (Loc: 8|1|3|4)
+To: 4791601 (Loc: 8|1|3|3)
+Span Length: 34.18</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33456">
+                    <coordinates>70.2073101326823,23.3410823619479,0.0 70.2072135731578,23.3407880685158,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33459">
+                <name>8|1|3|5 → 8|1|3|4</name>
+                <description>Pole Connection
+From: 4791599 (Loc: 8|1|3|5)
+To: 4791600 (Loc: 8|1|3|4)
+Span Length: 28.54</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33458">
+                    <coordinates>70.2072806283832,23.3413375593856,0.0 70.2073101326823,23.3410823619479,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33461">
+                <name>8|1|3|6 → 8|1|3|5</name>
+                <description>Pole Connection
+From: 4791598 (Loc: 8|1|3|6)
+To: 4791599 (Loc: 8|1|3|5)
+Span Length: 43.28</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33460">
+                    <coordinates>70.2072125673294,23.3417217398867,0.0 70.2072806283832,23.3413375593856,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33463">
+                <name>8|1|3|7 → 8|1|3|6</name>
+                <description>Pole Connection
+From: 4791597 (Loc: 8|1|3|7)
+To: 4791598 (Loc: 8|1|3|6)
+Span Length: 49.21</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33462">
+                    <coordinates>70.2072551473975,23.3421625610151,0.0 70.2072125673294,23.3417217398867,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33465">
+                <name>8|1|3|8 → 8|1|3|7</name>
+                <description>Pole Connection
+From: 4791596 (Loc: 8|1|3|8)
+To: 4791597 (Loc: 8|1|3|7)
+Span Length: 44.87</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33464">
+                    <coordinates>70.2074472606182,23.3425254985412,0.0 70.2072551473975,23.3421625610151,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33467">
+                <name>8|1|3|9 → 8|1|3|8</name>
+                <description>Pole Connection
+From: 4791595 (Loc: 8|1|3|9)
+To: 4791596 (Loc: 8|1|3|8)
+Span Length: 27.43</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33466">
+                    <coordinates>70.2076675370336,23.3426667945616,0.0 70.2074472606182,23.3425254985412,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33469">
+                <name>8|1|3|10 → 8|1|3|9</name>
+                <description>Pole Connection
+From: 4791594 (Loc: 8|1|3|10)
+To: 4791595 (Loc: 8|1|3|9)
+Span Length: 25.83</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33468">
+                    <coordinates>70.2079186588526,23.3426951153145,0.0 70.2076675370336,23.3426667945616,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33471">
+                <name>8|1|3|11 → 8|1|3|10</name>
+                <description>Pole Connection
+From: 4791593 (Loc: 8|1|3|11)
+To: 4791594 (Loc: 8|1|3|10)
+Span Length: 43.71</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33470">
+                    <coordinates>70.2083468064666,23.3426951153145,0.0 70.2079186588526,23.3426951153145,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33473">
+                <name>8|1|3|12 → 8|1|3|11</name>
+                <description>Pole Connection
+From: 4791592 (Loc: 8|1|3|12)
+To: 4791593 (Loc: 8|1|3|11)
+Span Length: 48.78</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33472">
+                    <coordinates>70.2088242396712,23.3427111226939,0.0 70.2083468064666,23.3426951153145,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33475">
+                <name>8|1|4 → 8|1|3</name>
+                <description>Pole Connection
+From: 4791591 (Loc: 8|1|4)
+To: 4791604 (Loc: 8|1|3)
+Span Length: 31.47</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33474">
+                    <coordinates>70.2075669541955,23.3402068678551,0.0 70.2073533833027,23.3400027697738,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33477">
+                <name>8|1|4|1 → 8|1|4</name>
+                <description>Pole Connection
+From: 4791590 (Loc: 8|1|4|1)
+To: 4791591 (Loc: 8|1|4)
+Span Length: 30.27</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33476">
+                    <coordinates>70.2078006416559,23.3403743327132,0.0 70.2075669541955,23.3402068678551,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33479">
+                <name>8|1|4|2 → 8|1|4|1</name>
+                <description>Pole Connection
+From: 4791589 (Loc: 8|1|4|2)
+To: 4791590 (Loc: 8|1|4|1)
+Span Length: 20.79</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33478">
+                    <coordinates>70.2079716324806,23.3404759197484,0.0 70.2078006416559,23.3403743327132,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33481">
+                <name>8|1|4|3 → 8|1|4|2</name>
+                <description>Pole Connection
+From: 4791588 (Loc: 8|1|4|3)
+To: 4791589 (Loc: 8|1|4|2)
+Span Length: 23.35</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33480">
+                    <coordinates>70.2082002907991,23.3404811530178,0.0 70.2079716324806,23.3404759197484,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33483">
+                <name>8|1|4|4 → 8|1|4|3</name>
+                <description>Pole Connection
+From: 4791587 (Loc: 8|1|4|4)
+To: 4791588 (Loc: 8|1|4|3)
+Span Length: 32.39</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33482">
+                    <coordinates>70.208517126739,23.3404959293068,0.0 70.2082002907991,23.3404811530178,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33485">
+                <name>8|1|4|5 → 8|1|4|4</name>
+                <description>Pole Connection
+From: 4791586 (Loc: 8|1|4|5)
+To: 4791587 (Loc: 8|1|4|4)
+Span Length: 33.01</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33484">
+                    <coordinates>70.2088403329253,23.3405030096113,0.0 70.208517126739,23.3404959293068,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33487">
+                <name>8|1|4|6 → 8|1|4|5</name>
+                <description>Pole Connection
+From: 4791585 (Loc: 8|1|4|6)
+To: 4791586 (Loc: 8|1|4|5)
+Span Length: 30.82</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33486">
+                    <coordinates>70.2091303467751,23.3405799694191,0.0 70.2088403329253,23.3405030096113,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33489">
+                <name>8|1|5 → 8|1|4</name>
+                <description>Pole Connection
+From: 4791584 (Loc: 8|1|5)
+To: 4791591 (Loc: 8|1|4)
+Span Length: 35.02</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33488">
+                    <coordinates>70.207589417696,23.34052117213,0.0 70.2075669541955,23.3402068678551,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33491">
+                <name>8|1|6 → 8|1|5</name>
+                <description>Pole Connection
+From: 4791583 (Loc: 8|1|6)
+To: 4791584 (Loc: 8|1|5)
+Span Length: 25.5</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33490">
+                    <coordinates>70.2077423036098,23.340702489341,0.0 70.207589417696,23.34052117213,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33493">
+                <name>8|2 → 8|1</name>
+                <description>Pole Connection
+From: 4791582 (Loc: 8|2)
+To: 4791607 (Loc: 8|1)
+Span Length: 10.71</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33492">
+                    <coordinates>70.2074908465147,23.3393209013601,0.0 70.2074325084686,23.3394009402717,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33495">
+                <name>9 → 8</name>
+                <description>Pole Connection
+From: 4791581 (Loc: 9)
+To: 4791608 (Loc: 8)
+Span Length: 11.52</description>
+                <styleUrl>#33349</styleUrl>
+                <LineString id="33494">
+                    <coordinates>70.2074559777975,23.3390777059094,0.0 70.2074190974236,23.3389798119187,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33497">
+                <name>1 → TC-8211181</name>
+                <description>Pole to TC Connection
+From: 4791615 (Loc: 1)
+To: TC-8211181 (Loc: 145|5|7|3)
+Span Length: 34.27</description>
+                <styleUrl>#33351</styleUrl>
+                <LineString id="33496">
+                    <coordinates>70.2078492566943,23.3376880970317,0.0 70.2078546211123,23.3373799429825,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

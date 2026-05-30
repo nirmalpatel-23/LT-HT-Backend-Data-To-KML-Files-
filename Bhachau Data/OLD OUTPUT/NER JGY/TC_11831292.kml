@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="30097">
+        <name>TC 11831292 - NER JGY</name>
+        <Folder id="30110">
+            <Style id="30098">
+                <IconStyle id="30099">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="30100">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="30101">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 11831292</name>
+            <Placemark id="30114">
+                <name>TC-11831292 (Loc: 163|10)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 11831292
+Location: 163|10
+Feeder: NER JGY
+Latitude: 23.342506104958
+Longitude: 70.2617458999157</description>
+                <styleUrl>#30098</styleUrl>
+                <Point id="30113">
+                    <coordinates>70.2617458999157,23.342506104958,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="30111">
+            <Style id="30102">
+                <IconStyle id="30103">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="30104">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="30105">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="30116">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6084356
+Location: 2
+Circuit: 1
+Feeder: NER JGY
+Latitude: 23.3426249290897
+Longitude: 70.2613459154963</description>
+                <styleUrl>#30102</styleUrl>
+                <Point id="30115">
+                    <coordinates>70.2613459154963,23.3426249290897,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="30118">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6084355
+Location: 3
+Circuit: 1
+Feeder: NER JGY
+Latitude: 23.3427797697029
+Longitude: 70.2611806243658</description>
+                <styleUrl>#30102</styleUrl>
+                <Point id="30117">
+                    <coordinates>70.2611806243658,23.3427797697029,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="30120">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6084357
+Location: 1
+Circuit: 1
+Feeder: NER JGY
+Latitude: 23.342519649683
+Longitude: 70.2614988014102</description>
+                <styleUrl>#30102</styleUrl>
+                <Point id="30119">
+                    <coordinates>70.2614988014102,23.342519649683,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="30112">
+            <Style id="30106">
+                <LineStyle id="30107">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="30108">
+                <LineStyle id="30109">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="30122">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6084356 (Loc: 2)
+To: 6084357 (Loc: 1)
+Span Length: 19.51</description>
+                <styleUrl>#30106</styleUrl>
+                <LineString id="30121">
+                    <coordinates>70.2613459154963,23.3426249290897,0.0 70.2614988014102,23.342519649683,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="30124">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6084355 (Loc: 3)
+To: 6084356 (Loc: 2)
+Span Length: 24.11</description>
+                <styleUrl>#30106</styleUrl>
+                <LineString id="30123">
+                    <coordinates>70.2611806243658,23.3427797697029,0.0 70.2613459154963,23.3426249290897,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="30126">
+                <name>1 → TC-11831292</name>
+                <description>Pole to TC Connection
+From: 6084357 (Loc: 1)
+To: TC-11831292 (Loc: 163|10)
+Span Length: 25.27</description>
+                <styleUrl>#30108</styleUrl>
+                <LineString id="30125">
+                    <coordinates>70.2614988014102,23.342519649683,0.0 70.2617458999157,23.342506104958,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="27955">
+        <name>TC 8194447 - MANFARA_JGY</name>
+        <Folder id="27968">
+            <Style id="27956">
+                <IconStyle id="27957">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="27958">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="27959">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8194447</name>
+            <Placemark id="27972">
+                <name>TC-8194447 (Loc: 30)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8194447
+Location: 30
+Feeder: MANFARA_JGY
+Latitude: 23.4813175849891
+Longitude: 70.352639593184</description>
+                <styleUrl>#27956</styleUrl>
+                <Point id="27971">
+                    <coordinates>70.352639593184,23.4813175849891,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="27969">
+            <Style id="27960">
+                <IconStyle id="27961">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="27962">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="27963">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="27974">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4789348
+Location: 1
+Circuit: 1
+Feeder: MANFARA_JGY
+Latitude: 23.4817354930345
+Longitude: 70.352541692555</description>
+                <styleUrl>#27960</styleUrl>
+                <Point id="27973">
+                    <coordinates>70.352541692555,23.4817354930345,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="27976">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4789346
+Location: 3
+Circuit: 1
+Feeder: MANFARA_JGY
+Latitude: 23.4827198319175
+Longitude: 70.3524022176862</description>
+                <styleUrl>#27960</styleUrl>
+                <Point id="27975">
+                    <coordinates>70.3524022176862,23.4827198319175,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="27978">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4789347
+Location: 2
+Circuit: 1
+Feeder: MANFARA_JGY
+Latitude: 23.4821712353332
+Longitude: 70.3524454683065</description>
+                <styleUrl>#27960</styleUrl>
+                <Point id="27977">
+                    <coordinates>70.3524454683065,23.4821712353332,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="27970">
+            <Style id="27966">
+                <LineStyle id="27967">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="27964">
+                <LineStyle id="27965">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="27980">
+                <name>1 → TC-8194447</name>
+                <description>Pole to TC Connection
+From: 4789348 (Loc: 1)
+To: TC-8194447 (Loc: 30)
+Span Length: 47.53</description>
+                <styleUrl>#27966</styleUrl>
+                <LineString id="27979">
+                    <coordinates>70.352541692555,23.4817354930345,0.0 70.352639593184,23.4813175849891,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="27982">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4789346 (Loc: 3)
+To: 4789347 (Loc: 2)
+Span Length: 61.16</description>
+                <styleUrl>#27964</styleUrl>
+                <LineString id="27981">
+                    <coordinates>70.3524022176862,23.4827198319175,0.0 70.3524454683065,23.4821712353332,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="27984">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4789347 (Loc: 2)
+To: 4789348 (Loc: 1)
+Span Length: 49.44</description>
+                <styleUrl>#27964</styleUrl>
+                <LineString id="27983">
+                    <coordinates>70.3524454683065,23.4821712353332,0.0 70.352541692555,23.4817354930345,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

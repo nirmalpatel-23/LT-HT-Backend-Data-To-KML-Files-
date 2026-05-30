@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="8965">
+        <name>TC 8230230 - CHOPADVA JGY</name>
+        <Folder id="8978">
+            <Style id="8966">
+                <IconStyle id="8967">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="8968">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="8969">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8230230</name>
+            <Placemark id="8982">
+                <name>TC-8230230 (Loc: 48|10|2)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8230230
+Location: 48|10|2
+Feeder: CHOPADVA JGY
+Latitude: 23.2403008210411
+Longitude: 70.2730879560113</description>
+                <styleUrl>#8966</styleUrl>
+                <Point id="8981">
+                    <coordinates>70.2730879560113,23.2403008210411,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="8979">
+            <Style id="8970">
+                <IconStyle id="8971">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="8972">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="8973">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="8984">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4796247
+Location: 2
+Circuit: 1
+Feeder: CHOPADVA JGY
+Latitude: 23.2408960131911
+Longitude: 70.2728763967752</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8983">
+                    <coordinates>70.2728763967752,23.2408960131911,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8986">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4796245
+Location: 3
+Circuit: 1
+Feeder: CHOPADVA JGY
+Latitude: 23.2411966889614
+Longitude: 70.2727731317282</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8985">
+                    <coordinates>70.2727731317282,23.2411966889614,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8988">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4796243
+Location: 4
+Circuit: 1
+Feeder: CHOPADVA JGY
+Latitude: 23.2414992124643
+Longitude: 70.2726685255766</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8987">
+                    <coordinates>70.2726685255766,23.2414992124643,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8990">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 4796241
+Location: 5
+Circuit: 1
+Feeder: CHOPADVA JGY
+Latitude: 23.2417650752209
+Longitude: 70.2725518494844</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8989">
+                    <coordinates>70.2725518494844,23.2417650752209,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8992">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4796238
+Location: 2
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.240283260984
+Longitude: 70.2725075930357</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8991">
+                    <coordinates>70.2725075930357,23.240283260984,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8994">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4796236
+Location: 3
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2405657619741
+Longitude: 70.27239728719</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8993">
+                    <coordinates>70.27239728719,23.2405657619741,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8996">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4796234
+Location: 4
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2409289766539
+Longitude: 70.2722427248955</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8995">
+                    <coordinates>70.2722427248955,23.2409289766539,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="8998">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 4796233
+Location: 5
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2412740142804
+Longitude: 70.2721180021763</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8997">
+                    <coordinates>70.2721180021763,23.2412740142804,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9000">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 4796232
+Location: 6
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.241597794313
+Longitude: 70.2720033377409</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="8999">
+                    <coordinates>70.2720033377409,23.241597794313,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9002">
+                <name>7</name>
+                <description>Pole Location
+LT Ref ID: 4796231
+Location: 7
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2415149239514
+Longitude: 70.2717562392354</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9001">
+                    <coordinates>70.2717562392354,23.2415149239514,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9004">
+                <name>8</name>
+                <description>Pole Location
+LT Ref ID: 4796230
+Location: 8
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2414243518243
+Longitude: 70.2714383974672</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9003">
+                    <coordinates>70.2714383974672,23.2414243518243,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9006">
+                <name>8|1</name>
+                <description>Pole Location
+LT Ref ID: 4796229
+Location: 8|1
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2413233052971
+Longitude: 70.271028354764</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9005">
+                    <coordinates>70.271028354764,23.2413233052971,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9008">
+                <name>8|1|1</name>
+                <description>Pole Location
+LT Ref ID: 4796228
+Location: 8|1|1
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2416104251071
+Longitude: 70.2709230780602</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9007">
+                    <coordinates>70.2709230780602,23.2416104251071,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9010">
+                <name>8|1|2</name>
+                <description>Pole Location
+LT Ref ID: 4796227
+Location: 8|1|2
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2419110992673
+Longitude: 70.2708007022738</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9009">
+                    <coordinates>70.2708007022738,23.2419110992673,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9012">
+                <name>8|1|1A</name>
+                <description>Pole Location
+LT Ref ID: 4796226
+Location: 8|1|1A
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2412789433829
+Longitude: 70.2707913145423</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9011">
+                    <coordinates>70.2707913145423,23.2412789433829,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9014">
+                <name>8|1|1A|1</name>
+                <description>Pole Location
+LT Ref ID: 4796225
+Location: 8|1|1A|1
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2410029133633
+Longitude: 70.2708922326565</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9013">
+                    <coordinates>70.2708922326565,23.2410029133633,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9016">
+                <name>8|1|2A</name>
+                <description>Pole Location
+LT Ref ID: 4796224
+Location: 8|1|2A
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2415528163536
+Longitude: 70.2707028016448</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9015">
+                    <coordinates>70.2707028016448,23.2415528163536,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9018">
+                <name>8|2</name>
+                <description>Pole Location
+LT Ref ID: 4796223
+Location: 8|2
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2410451188832
+Longitude: 70.2711192145944</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9017">
+                    <coordinates>70.2711192145944,23.2410451188832,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9020">
+                <name>9</name>
+                <description>Pole Location
+LT Ref ID: 4796222
+Location: 9
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2411646497722
+Longitude: 70.2715356275439</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9019">
+                    <coordinates>70.2715356275439,23.2411646497722,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9022">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4796220
+Location: 2
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2405321822803
+Longitude: 70.2734577655792</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9021">
+                    <coordinates>70.2734577655792,23.2405321822803,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9024">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4796219
+Location: 3
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2406258357171
+Longitude: 70.2736311033368</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9023">
+                    <coordinates>70.2736311033368,23.2406258357171,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9026">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4796218
+Location: 4
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2407656996089
+Longitude: 70.273570753634</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9025">
+                    <coordinates>70.273570753634,23.2407656996089,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9028">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 4796217
+Location: 5
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2409748790325
+Longitude: 70.2734772115946</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9027">
+                    <coordinates>70.2734772115946,23.2409748790325,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9030">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 4796216
+Location: 6
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2411775886764
+Longitude: 70.2733987569809</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9029">
+                    <coordinates>70.2733987569809,23.2411775886764,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9032">
+                <name>7</name>
+                <description>Pole Location
+LT Ref ID: 4796215
+Location: 7
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2413636623034
+Longitude: 70.2733179554343</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9031">
+                    <coordinates>70.2733179554343,23.2413636623034,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9034">
+                <name>8</name>
+                <description>Pole Location
+LT Ref ID: 4796214
+Location: 8
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2415297112315
+Longitude: 70.2732622995973</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9033">
+                    <coordinates>70.2732622995973,23.2415297112315,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9036">
+                <name>9</name>
+                <description>Pole Location
+LT Ref ID: 4796213
+Location: 9
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2417462830851
+Longitude: 70.2731727808714</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9035">
+                    <coordinates>70.2731727808714,23.2417462830851,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9038">
+                <name>10</name>
+                <description>Pole Location
+LT Ref ID: 4796212
+Location: 10
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2419468350855
+Longitude: 70.2730849385262</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9037">
+                    <coordinates>70.2730849385262,23.2419468350855,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9040">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796249
+Location: 1
+Circuit: 1
+Feeder: CHOPADVA JGY
+Latitude: 23.2405981093776
+Longitude: 70.2729954198003</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9039">
+                    <coordinates>70.2729954198003,23.2405981093776,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9042">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796240
+Location: 1
+Circuit: 2
+Feeder: CHOPADVA JGY
+Latitude: 23.2402496812191
+Longitude: 70.272785872221</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9041">
+                    <coordinates>70.272785872221,23.2402496812191,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9044">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4796221
+Location: 1
+Circuit: 3
+Feeder: CHOPADVA JGY
+Latitude: 23.2404634825135
+Longitude: 70.2732736989856</description>
+                <styleUrl>#8970</styleUrl>
+                <Point id="9043">
+                    <coordinates>70.2732736989856,23.2404634825135,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="8980">
+            <Style id="8974">
+                <LineStyle id="8975">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="8976">
+                <LineStyle id="8977">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="9046">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4796247 (Loc: 2)
+To: 4796249 (Loc: 1)
+Span Length: 35.29</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9045">
+                    <coordinates>70.2728763967752,23.2408960131911,0.0 70.2729954198003,23.2405981093776,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9048">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4796245 (Loc: 3)
+To: 4796247 (Loc: 2)
+Span Length: 35.06</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9047">
+                    <coordinates>70.2727731317282,23.2411966889614,0.0 70.2728763967752,23.2408960131911,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9050">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4796243 (Loc: 4)
+To: 4796245 (Loc: 3)
+Span Length: 35.3</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9049">
+                    <coordinates>70.2726685255766,23.2414992124643,0.0 70.2727731317282,23.2411966889614,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9052">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 4796241 (Loc: 5)
+To: 4796243 (Loc: 4)
+Span Length: 31.88</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9051">
+                    <coordinates>70.2725518494844,23.2417650752209,0.0 70.2726685255766,23.2414992124643,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9054">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4796238 (Loc: 2)
+To: 4796240 (Loc: 1)
+Span Length: 28.68</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9053">
+                    <coordinates>70.2725075930357,23.240283260984,0.0 70.272785872221,23.2402496812191,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9056">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4796236 (Loc: 3)
+To: 4796238 (Loc: 2)
+Span Length: 33.37</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9055">
+                    <coordinates>70.27239728719,23.2405657619741,0.0 70.2725075930357,23.240283260984,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9058">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4796234 (Loc: 4)
+To: 4796236 (Loc: 3)
+Span Length: 43.37</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9057">
+                    <coordinates>70.2722427248955,23.2409289766539,0.0 70.27239728719,23.2405657619741,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9060">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 4796233 (Loc: 5)
+To: 4796234 (Loc: 4)
+Span Length: 40.43</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9059">
+                    <coordinates>70.2721180021763,23.2412740142804,0.0 70.2722427248955,23.2409289766539,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9062">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 4796232 (Loc: 6)
+To: 4796233 (Loc: 5)
+Span Length: 37.86</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9061">
+                    <coordinates>70.2720033377409,23.241597794313,0.0 70.2721180021763,23.2412740142804,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9064">
+                <name>7 → 6</name>
+                <description>Pole Connection
+From: 4796231 (Loc: 7)
+To: 4796232 (Loc: 6)
+Span Length: 26.88</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9063">
+                    <coordinates>70.2717562392354,23.2415149239514,0.0 70.2720033377409,23.241597794313,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9066">
+                <name>8 → 7</name>
+                <description>Pole Connection
+From: 4796230 (Loc: 8)
+To: 4796231 (Loc: 7)
+Span Length: 34</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9065">
+                    <coordinates>70.2714383974672,23.2414243518243,0.0 70.2717562392354,23.2415149239514,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9068">
+                <name>8|1 → 8</name>
+                <description>Pole Connection
+From: 4796229 (Loc: 8|1)
+To: 4796230 (Loc: 8)
+Span Length: 43.38</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9067">
+                    <coordinates>70.271028354764,23.2413233052971,0.0 70.2714383974672,23.2414243518243,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9070">
+                <name>8|1|1 → 8|1</name>
+                <description>Pole Connection
+From: 4796228 (Loc: 8|1|1)
+To: 4796229 (Loc: 8|1)
+Span Length: 33.69</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9069">
+                    <coordinates>70.2709230780602,23.2416104251071,0.0 70.271028354764,23.2413233052971,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9072">
+                <name>8|1|2 → 8|1|1</name>
+                <description>Pole Connection
+From: 4796227 (Loc: 8|1|2)
+To: 4796228 (Loc: 8|1|1)
+Span Length: 35.69</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9071">
+                    <coordinates>70.2708007022738,23.2419110992673,0.0 70.2709230780602,23.2416104251071,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9074">
+                <name>8|1|1A → 8|1</name>
+                <description>Pole Connection
+From: 4796226 (Loc: 8|1|1A)
+To: 4796229 (Loc: 8|1)
+Span Length: 24.72</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9073">
+                    <coordinates>70.2707913145423,23.2412789433829,0.0 70.271028354764,23.2413233052971,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9076">
+                <name>8|1|1A|1 → 8|1|1A</name>
+                <description>Pole Connection
+From: 4796225 (Loc: 8|1|1A|1)
+To: 4796226 (Loc: 8|1|1A)
+Span Length: 32.38</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9075">
+                    <coordinates>70.2708922326565,23.2410029133633,0.0 70.2707913145423,23.2412789433829,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9078">
+                <name>8|1|2A → 8|1|1A</name>
+                <description>Pole Connection
+From: 4796224 (Loc: 8|1|2A)
+To: 4796226 (Loc: 8|1|1A)
+Span Length: 31.77</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9077">
+                    <coordinates>70.2707028016448,23.2415528163536,0.0 70.2707913145423,23.2412789433829,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9080">
+                <name>8|2 → 8|1</name>
+                <description>Pole Connection
+From: 4796223 (Loc: 8|2)
+To: 4796229 (Loc: 8|1)
+Span Length: 32.3</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9079">
+                    <coordinates>70.2711192145944,23.2410451188832,0.0 70.271028354764,23.2413233052971,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9082">
+                <name>9 → 8</name>
+                <description>Pole Connection
+From: 4796222 (Loc: 9)
+To: 4796230 (Loc: 8)
+Span Length: 30.54</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9081">
+                    <coordinates>70.2715356275439,23.2411646497722,0.0 70.2714383974672,23.2414243518243,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9084">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4796220 (Loc: 2)
+To: 4796221 (Loc: 1)
+Span Length: 20.3</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9083">
+                    <coordinates>70.2734577655792,23.2405321822803,0.0 70.2732736989856,23.2404634825135,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9086">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4796219 (Loc: 3)
+To: 4796220 (Loc: 2)
+Span Length: 20.55</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9085">
+                    <coordinates>70.2736311033368,23.2406258357171,0.0 70.2734577655792,23.2405321822803,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9088">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4796218 (Loc: 4)
+To: 4796219 (Loc: 3)
+Span Length: 16.73</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9087">
+                    <coordinates>70.273570753634,23.2407656996089,0.0 70.2736311033368,23.2406258357171,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9090">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 4796217 (Loc: 5)
+To: 4796218 (Loc: 4)
+Span Length: 25.15</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9089">
+                    <coordinates>70.2734772115946,23.2409748790325,0.0 70.273570753634,23.2407656996089,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9092">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 4796216 (Loc: 6)
+To: 4796217 (Loc: 5)
+Span Length: 23.92</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9091">
+                    <coordinates>70.2733987569809,23.2411775886764,0.0 70.2734772115946,23.2409748790325,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9094">
+                <name>7 → 6</name>
+                <description>Pole Connection
+From: 4796215 (Loc: 7)
+To: 4796216 (Loc: 6)
+Span Length: 22.28</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9093">
+                    <coordinates>70.2733179554343,23.2413636623034,0.0 70.2733987569809,23.2411775886764,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9096">
+                <name>8 → 7</name>
+                <description>Pole Connection
+From: 4796214 (Loc: 8)
+To: 4796215 (Loc: 7)
+Span Length: 19.32</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9095">
+                    <coordinates>70.2732622995973,23.2415297112315,0.0 70.2733179554343,23.2413636623034,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9098">
+                <name>9 → 8</name>
+                <description>Pole Connection
+From: 4796213 (Loc: 9)
+To: 4796214 (Loc: 8)
+Span Length: 25.76</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9097">
+                    <coordinates>70.2731727808714,23.2417462830851,0.0 70.2732622995973,23.2415297112315,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9100">
+                <name>10 → 9</name>
+                <description>Pole Connection
+From: 4796212 (Loc: 10)
+To: 4796213 (Loc: 9)
+Span Length: 24.04</description>
+                <styleUrl>#8974</styleUrl>
+                <LineString id="9099">
+                    <coordinates>70.2730849385262,23.2419468350855,0.0 70.2731727808714,23.2417462830851,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9102">
+                <name>1 → TC-8230230</name>
+                <description>Pole to TC Connection
+From: 4796249 (Loc: 1)
+To: TC-8230230 (Loc: 48|10|2)
+Span Length: 34.38</description>
+                <styleUrl>#8976</styleUrl>
+                <LineString id="9101">
+                    <coordinates>70.2729954198003,23.2405981093776,0.0 70.2730879560113,23.2403008210411,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9104">
+                <name>1 → TC-8230230</name>
+                <description>Pole to TC Connection
+From: 4796240 (Loc: 1)
+To: TC-8230230 (Loc: 48|10|2)
+Span Length: 31.38</description>
+                <styleUrl>#8976</styleUrl>
+                <LineString id="9103">
+                    <coordinates>70.272785872221,23.2402496812191,0.0 70.2730879560113,23.2403008210411,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9106">
+                <name>1 → TC-8230230</name>
+                <description>Pole to TC Connection
+From: 4796221 (Loc: 1)
+To: TC-8230230 (Loc: 48|10|2)
+Span Length: 26.22</description>
+                <styleUrl>#8976</styleUrl>
+                <LineString id="9105">
+                    <coordinates>70.2732736989856,23.2404634825135,0.0 70.2730879560113,23.2403008210411,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="19382">
+        <name>TC 12044856 - GOKULDHAM_JGY</name>
+        <Folder id="19395">
+            <Style id="19383">
+                <IconStyle id="19384">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="19385">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="19386">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 12044856</name>
+            <Placemark id="19399">
+                <name>TC-12044856 (Loc: 233|3|8)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 12044856
+Location: 233|3|8
+Feeder: GOKULDHAM_JGY
+Latitude: 23.1921014756249
+Longitude: 70.2177637070417</description>
+                <styleUrl>#19383</styleUrl>
+                <Point id="19398">
+                    <coordinates>70.2177637070417,23.1921014756249,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="19396">
+            <Style id="19387">
+                <IconStyle id="19388">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="19389">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="19390">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="19401">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6141955
+Location: 1
+Circuit: 1
+Feeder: GOKULDHAM_JGY
+Latitude: 23.1919936117619
+Longitude: 70.2175856754184</description>
+                <styleUrl>#19387</styleUrl>
+                <Point id="19400">
+                    <coordinates>70.2175856754184,23.1919936117619,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="19403">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6141953
+Location: 3
+Circuit: 1
+Feeder: GOKULDHAM_JGY
+Latitude: 23.1920959283427
+Longitude: 70.21718300879</description>
+                <styleUrl>#19387</styleUrl>
+                <Point id="19402">
+                    <coordinates>70.21718300879,23.1920959283427,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="19405">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6141954
+Location: 2
+Circuit: 1
+Feeder: GOKULDHAM_JGY
+Latitude: 23.1919288934023
+Longitude: 70.2172162011266</description>
+                <styleUrl>#19387</styleUrl>
+                <Point id="19404">
+                    <coordinates>70.2172162011266,23.1919288934023,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="19397">
+            <Style id="19393">
+                <LineStyle id="19394">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="19391">
+                <LineStyle id="19392">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="19407">
+                <name>1 → TC-12044856</name>
+                <description>Pole to TC Connection
+From: 6141955 (Loc: 1)
+To: TC-12044856 (Loc: 233|3|8)
+Span Length: 21.79</description>
+                <styleUrl>#19393</styleUrl>
+                <LineString id="19406">
+                    <coordinates>70.2175856754184,23.1919936117619,0.0 70.2177637070417,23.1921014756249,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="19409">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6141953 (Loc: 3)
+To: 6141954 (Loc: 2)
+Span Length: 18.88</description>
+                <styleUrl>#19391</styleUrl>
+                <LineString id="19408">
+                    <coordinates>70.21718300879,23.1920959283427,0.0 70.2172162011266,23.1919288934023,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="19411">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6141954 (Loc: 2)
+To: 6141955 (Loc: 1)
+Span Length: 38.44</description>
+                <styleUrl>#19391</styleUrl>
+                <LineString id="19410">
+                    <coordinates>70.2172162011266,23.1919288934023,0.0 70.2175856754184,23.1919936117619,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

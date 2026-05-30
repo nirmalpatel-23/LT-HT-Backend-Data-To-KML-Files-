@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="23575">
+        <name>TC 8258712 - HONEST</name>
+        <Folder id="23588">
+            <Style id="23576">
+                <IconStyle id="23577">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="23578">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="23579">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8258712</name>
+            <Placemark id="23592">
+                <name>TC-8258712 (Loc: 86|6)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8258712
+Location: 86|6
+Feeder: HONEST
+Latitude: 23.284395147331
+Longitude: 70.3393891453743</description>
+                <styleUrl>#23576</styleUrl>
+                <Point id="23591">
+                    <coordinates>70.3393891453743,23.284395147331,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="23589">
+            <Style id="23580">
+                <IconStyle id="23581">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="23582">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="23583">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="23594">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4799082
+Location: 1
+Circuit: 1
+Feeder: HONEST
+Latitude: 23.2843899118536
+Longitude: 70.3393891453743</description>
+                <styleUrl>#23580</styleUrl>
+                <Point id="23593">
+                    <coordinates>70.3393891453743,23.2843899118536,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="23590">
+            <Style id="23586">
+                <LineStyle id="23587">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="23596">
+                <name>1 → TC-8258712</name>
+                <description>Pole to TC Connection
+From: 4799082 (Loc: 1)
+To: TC-8258712 (Loc: 86|6)
+Span Length: 0.58</description>
+                <styleUrl>#23586</styleUrl>
+                <LineString id="23595">
+                    <coordinates>70.3393891453743,23.2843899118536,0.0 70.3393891453743,23.284395147331,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

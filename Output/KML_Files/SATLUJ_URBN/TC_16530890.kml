@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="38188">
+        <name>TC 16530890 - SATLUJ_URBN</name>
+        <Folder id="38201">
+            <Style id="38189">
+                <IconStyle id="38190">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="38191">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="38192">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 16530890</name>
+            <Placemark id="38205">
+                <name>TC-16530890 (Loc: 58|4A)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 16530890
+Location: 58|4A
+Feeder: SATLUJ_URBN
+Latitude: 23.29141388954905
+Longitude: 70.34968748688698</description>
+                <styleUrl>#38189</styleUrl>
+                <Point id="38204">
+                    <coordinates>70.34968748688698,23.29141388954905,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="38202">
+            <Style id="38193">
+                <IconStyle id="38194">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="38195">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="38196">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="38207">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8888293
+Location: 1
+Circuit: LT pole
+Feeder: SATLUJ_URBN
+Latitude: 23.29189706695323
+Longitude: 70.34995302557945</description>
+                <styleUrl>#38193</styleUrl>
+                <Point id="38206">
+                    <coordinates>70.34995302557945,23.29189706695323,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="38203">
+            <Style id="38199">
+                <LineStyle id="38200">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="38209">
+                <name>1 → TC-16530890</name>
+                <description>Pole to TC Connection
+From: 8888293 (Loc: 1)
+To: TC-16530890 (Loc: 58|4A)
+Span Length: 60.18</description>
+                <styleUrl>#38199</styleUrl>
+                <LineString id="38208">
+                    <coordinates>70.34995302557945,23.29189706695323,0.0 70.34968748688698,23.29141388954905,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

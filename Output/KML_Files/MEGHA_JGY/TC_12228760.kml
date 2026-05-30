@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="28794">
+        <name>TC 12228760 - MEGHA_JGY</name>
+        <Folder id="28807">
+            <Style id="28795">
+                <IconStyle id="28796">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="28797">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="28798">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 12228760</name>
+            <Placemark id="28811">
+                <name>TC-12228760 (Loc: 63|7)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 12228760
+Location: 63|7
+Feeder: MEGHA_JGY
+Latitude: 23.3347856946815
+Longitude: 70.1906174048781</description>
+                <styleUrl>#28795</styleUrl>
+                <Point id="28810">
+                    <coordinates>70.1906174048781,23.3347856946815,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="28808">
+            <Style id="28799">
+                <IconStyle id="28800">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="28801">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="28802">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="28813">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6189004
+Location: 1
+Circuit: 1
+Feeder: MEGHA_JGY
+Latitude: 23.3351449581491
+Longitude: 70.1903766766191</description>
+                <styleUrl>#28799</styleUrl>
+                <Point id="28812">
+                    <coordinates>70.1903766766191,23.3351449581491,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="28809">
+            <Style id="28805">
+                <LineStyle id="28806">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="28815">
+                <name>1 → TC-12228760</name>
+                <description>Pole to TC Connection
+From: 6189004 (Loc: 1)
+To: TC-12228760 (Loc: 63|7)
+Span Length: 46.9</description>
+                <styleUrl>#28805</styleUrl>
+                <LineString id="28814">
+                    <coordinates>70.1903766766191,23.3351449581491,0.0 70.1906174048781,23.3347856946815,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

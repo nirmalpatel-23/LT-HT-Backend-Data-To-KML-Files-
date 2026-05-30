@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="3737">
+        <name>TC 8211439 - BHACHAU CITY - URBAN</name>
+        <Folder id="3750">
+            <Style id="3738">
+                <IconStyle id="3739">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="3740">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="3741">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8211439</name>
+            <Placemark id="3754">
+                <name>TC-8211439 (Loc: 67|3|1)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8211439
+Location: 67|3|1
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2954637180359
+Longitude: 70.3419912233949</description>
+                <styleUrl>#3738</styleUrl>
+                <Point id="3753">
+                    <coordinates>70.3419912233949,23.2954637180359,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="3751">
+            <Style id="3742">
+                <IconStyle id="3743">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="3744">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="3745">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="3756">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4792206
+Location: 2
+Circuit: 1
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2956506396966
+Longitude: 70.3417518362403</description>
+                <styleUrl>#3742</styleUrl>
+                <Point id="3755">
+                    <coordinates>70.3417518362403,23.2956506396966,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3758">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4792207
+Location: 1
+Circuit: 1
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2954538638389
+Longitude: 70.3417491540313</description>
+                <styleUrl>#3742</styleUrl>
+                <Point id="3757">
+                    <coordinates>70.3417491540313,23.2954538638389,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="3752">
+            <Style id="3746">
+                <LineStyle id="3747">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="3748">
+                <LineStyle id="3749">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="3760">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4792206 (Loc: 2)
+To: 4792207 (Loc: 1)
+Span Length: 21.88</description>
+                <styleUrl>#3746</styleUrl>
+                <LineString id="3759">
+                    <coordinates>70.3417518362403,23.2956506396966,0.0 70.3417491540313,23.2954538638389,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3762">
+                <name>1 → TC-8211439</name>
+                <description>Pole to TC Connection
+From: 4792207 (Loc: 1)
+To: TC-8211439 (Loc: 67|3|1)
+Span Length: 24.75</description>
+                <styleUrl>#3748</styleUrl>
+                <LineString id="3761">
+                    <coordinates>70.3417491540313,23.2954538638389,0.0 70.3419912233949,23.2954637180359,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

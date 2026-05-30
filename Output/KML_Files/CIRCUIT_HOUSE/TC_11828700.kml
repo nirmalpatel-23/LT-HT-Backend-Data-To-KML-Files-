@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="14886">
+        <name>TC 11828700 - CIRCUIT_HOUSE</name>
+        <Folder id="14899">
+            <Style id="14887">
+                <IconStyle id="14888">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="14889">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="14890">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 11828700</name>
+            <Placemark id="14903">
+                <name>TC-11828700 (Loc: 82|12|12)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 11828700
+Location: 82|12|12
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3037508392994
+Longitude: 70.3453630954027</description>
+                <styleUrl>#14887</styleUrl>
+                <Point id="14902">
+                    <coordinates>70.3453630954027,23.3037508392994,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="14900">
+            <Style id="14891">
+                <IconStyle id="14892">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="14893">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="14894">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="14905">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6081946
+Location: 1
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3037782445738
+Longitude: 70.3453607484698</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14904">
+                    <coordinates>70.3453607484698,23.3037782445738,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14907">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 6081922
+Location: 6
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3032193606143
+Longitude: 70.3459474816918</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14906">
+                    <coordinates>70.3459474816918,23.3032193606143,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14909">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 6081923
+Location: 5
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3034466095819
+Longitude: 70.3458039835095</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14908">
+                    <coordinates>70.3458039835095,23.3034466095819,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14911">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 6081924
+Location: 4
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3036027275502
+Longitude: 70.3457094356418</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14910">
+                    <coordinates>70.3457094356418,23.3036027275502,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14913">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6081925
+Location: 3
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3037994913557
+Longitude: 70.3456098586321</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14912">
+                    <coordinates>70.3456098586321,23.3037994913557,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14915">
+                <name>2|11</name>
+                <description>Pole Location
+LT Ref ID: 6081926
+Location: 2|11
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3061061326643
+Longitude: 70.345184057951</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14914">
+                    <coordinates>70.345184057951,23.3061061326643,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14917">
+                <name>2|10|4</name>
+                <description>Pole Location
+LT Ref ID: 6081927
+Location: 2|10|4
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.305518006054
+Longitude: 70.3460758924484</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14916">
+                    <coordinates>70.3460758924484,23.305518006054,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14919">
+                <name>2|10|3</name>
+                <description>Pole Location
+LT Ref ID: 6081928
+Location: 2|10|3
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3054490318728
+Longitude: 70.3458737209439</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14918">
+                    <coordinates>70.3458737209439,23.3054490318728,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14921">
+                <name>2|10|2|2</name>
+                <description>Pole Location
+LT Ref ID: 6081929
+Location: 2|10|2|2
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3062459278216
+Longitude: 70.3460789099336</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14920">
+                    <coordinates>70.3460789099336,23.3062459278216,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14923">
+                <name>2|10|2|1|2</name>
+                <description>Pole Location
+LT Ref ID: 6081930
+Location: 2|10|2|1|2
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.306533215646
+Longitude: 70.3454915061593</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14922">
+                    <coordinates>70.3454915061593,23.306533215646,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14925">
+                <name>2|10|2|1|1</name>
+                <description>Pole Location
+LT Ref ID: 6081931
+Location: 2|10|2|1|1
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3064510015088
+Longitude: 70.3455873951316</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14924">
+                    <coordinates>70.3455873951316,23.3064510015088,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14927">
+                <name>2|10|2|1</name>
+                <description>Pole Location
+LT Ref ID: 6081932
+Location: 2|10|2|1
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.306203435036
+Longitude: 70.3456789255142</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14926">
+                    <coordinates>70.3456789255142,23.306203435036,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14929">
+                <name>2|10|2</name>
+                <description>Pole Location
+LT Ref ID: 6081933
+Location: 2|10|2
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3059469384406
+Longitude: 70.345678254962</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14928">
+                    <coordinates>70.345678254962,23.3059469384406,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14931">
+                <name>2|10|1</name>
+                <description>Pole Location
+LT Ref ID: 6081934
+Location: 2|10|1
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3058985950893
+Longitude: 70.3455186635256</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14930">
+                    <coordinates>70.3455186635256,23.3058985950893,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14933">
+                <name>2|10</name>
+                <description>Pole Location
+LT Ref ID: 6081935
+Location: 2|10
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3058345478198
+Longitude: 70.3452869877219</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14932">
+                    <coordinates>70.3452869877219,23.3058345478198,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14935">
+                <name>2|9</name>
+                <description>Pole Location
+LT Ref ID: 6081936
+Location: 2|9
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3058243864713
+Longitude: 70.3452812880278</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14934">
+                    <coordinates>70.3452812880278,23.3058243864713,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14937">
+                <name>2|8</name>
+                <description>Pole Location
+LT Ref ID: 6081937
+Location: 2|8
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3056568780693
+Longitude: 70.3453309088945</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14936">
+                    <coordinates>70.3453309088945,23.3056568780693,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14939">
+                <name>2|7</name>
+                <description>Pole Location
+LT Ref ID: 6081938
+Location: 2|7
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3054139289275
+Longitude: 70.3453966230154</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14938">
+                    <coordinates>70.3453966230154,23.3054139289275,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14941">
+                <name>2|6</name>
+                <description>Pole Location
+LT Ref ID: 6081939
+Location: 2|6
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3052719774492
+Longitude: 70.3454495966435</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14940">
+                    <coordinates>70.3454495966435,23.3052719774492,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14943">
+                <name>2|5</name>
+                <description>Pole Location
+LT Ref ID: 6081940
+Location: 2|5
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3052042348248
+Longitude: 70.3452541306615</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14942">
+                    <coordinates>70.3452541306615,23.3052042348248,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14945">
+                <name>2|4</name>
+                <description>Pole Location
+LT Ref ID: 6081941
+Location: 2|4
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3049415778684
+Longitude: 70.3452876582742</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14944">
+                    <coordinates>70.3452876582742,23.3049415778684,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14947">
+                <name>2|3</name>
+                <description>Pole Location
+LT Ref ID: 6081942
+Location: 2|3
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3046336558055
+Longitude: 70.3453362733126</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14946">
+                    <coordinates>70.3453362733126,23.3046336558055,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14949">
+                <name>2|2</name>
+                <description>Pole Location
+LT Ref ID: 6081943
+Location: 2|2
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3044895480351
+Longitude: 70.3453634306788</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14948">
+                    <coordinates>70.3453634306788,23.3044895480351,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14951">
+                <name>2|1</name>
+                <description>Pole Location
+LT Ref ID: 6081944
+Location: 2|1
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3042444412979
+Longitude: 70.3453925997019</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14950">
+                    <coordinates>70.3453925997019,23.3042444412979,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14953">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6081945
+Location: 2
+Circuit: 1
+Feeder: CIRCUIT_HOUSE
+Latitude: 23.3037921011711
+Longitude: 70.3454995527864</description>
+                <styleUrl>#14891</styleUrl>
+                <Point id="14952">
+                    <coordinates>70.3454995527864,23.3037921011711,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="14901">
+            <Style id="14897">
+                <LineStyle id="14898">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="14895">
+                <LineStyle id="14896">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="14955">
+                <name>1 → TC-11828700</name>
+                <description>Pole to TC Connection
+From: 6081946 (Loc: 1)
+To: TC-11828700 (Loc: 82|12|12)
+Span Length: 3.06</description>
+                <styleUrl>#14897</styleUrl>
+                <LineString id="14954">
+                    <coordinates>70.3453607484698,23.3037782445738,0.0 70.3453630954027,23.3037508392994,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14957">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 6081922 (Loc: 6)
+To: 6081923 (Loc: 5)
+Span Length: 29.21</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14956">
+                    <coordinates>70.3459474816918,23.3032193606143,0.0 70.3458039835095,23.3034466095819,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14959">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 6081923 (Loc: 5)
+To: 6081924 (Loc: 4)
+Span Length: 19.86</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14958">
+                    <coordinates>70.3458039835095,23.3034466095819,0.0 70.3457094356418,23.3036027275502,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14961">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 6081924 (Loc: 4)
+To: 6081925 (Loc: 3)
+Span Length: 24.13</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14960">
+                    <coordinates>70.3457094356418,23.3036027275502,0.0 70.3456098586321,23.3037994913557,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14963">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6081925 (Loc: 3)
+To: 6081945 (Loc: 2)
+Span Length: 11.29</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14962">
+                    <coordinates>70.3456098586321,23.3037994913557,0.0 70.3454995527864,23.3037921011711,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14965">
+                <name>2|11 → 2|10</name>
+                <description>Pole Connection
+From: 6081926 (Loc: 2|11)
+To: 6081935 (Loc: 2|10)
+Span Length: 31.98</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14964">
+                    <coordinates>70.345184057951,23.3061061326643,0.0 70.3452869877219,23.3058345478198,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14967">
+                <name>2|10|4 → 2|10|3</name>
+                <description>Pole Connection
+From: 6081927 (Loc: 2|10|4)
+To: 6081928 (Loc: 2|10|3)
+Span Length: 22.02</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14966">
+                    <coordinates>70.3460758924484,23.305518006054,0.0 70.3458737209439,23.3054490318728,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14969">
+                <name>2|10|3 → 2|10|2</name>
+                <description>Pole Connection
+From: 6081928 (Loc: 2|10|3)
+To: 6081933 (Loc: 2|10|2)
+Span Length: 58.85</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14968">
+                    <coordinates>70.3458737209439,23.3054490318728,0.0 70.345678254962,23.3059469384406,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14971">
+                <name>2|10|2|2 → 2|10|2|1</name>
+                <description>Pole Connection
+From: 6081929 (Loc: 2|10|2|2)
+To: 6081932 (Loc: 2|10|2|1)
+Span Length: 41.12</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14970">
+                    <coordinates>70.3460789099336,23.3062459278216,0.0 70.3456789255142,23.306203435036,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14973">
+                <name>2|10|2|1|2 → 2|10|2|1|1</name>
+                <description>Pole Connection
+From: 6081930 (Loc: 2|10|2|1|2)
+To: 6081931 (Loc: 2|10|2|1|1)
+Span Length: 13.4</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14972">
+                    <coordinates>70.3454915061593,23.306533215646,0.0 70.3455873951316,23.3064510015088,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14975">
+                <name>2|10|2|1|1 → 2|10|2|1</name>
+                <description>Pole Connection
+From: 6081931 (Loc: 2|10|2|1|1)
+To: 6081932 (Loc: 2|10|2|1)
+Span Length: 29.07</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14974">
+                    <coordinates>70.3455873951316,23.3064510015088,0.0 70.3456789255142,23.306203435036,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14977">
+                <name>2|10|2|1 → 2|10|2</name>
+                <description>Pole Connection
+From: 6081932 (Loc: 2|10|2|1)
+To: 6081933 (Loc: 2|10|2)
+Span Length: 28.52</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14976">
+                    <coordinates>70.3456789255142,23.306203435036,0.0 70.345678254962,23.3059469384406,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14979">
+                <name>2|10|2 → 2|10|1</name>
+                <description>Pole Connection
+From: 6081933 (Loc: 2|10|2)
+To: 6081934 (Loc: 2|10|1)
+Span Length: 17.16</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14978">
+                    <coordinates>70.345678254962,23.3059469384406,0.0 70.3455186635256,23.3058985950893,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14981">
+                <name>2|10|1 → 2|10</name>
+                <description>Pole Connection
+From: 6081934 (Loc: 2|10|1)
+To: 6081935 (Loc: 2|10)
+Span Length: 24.71</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14980">
+                    <coordinates>70.3455186635256,23.3058985950893,0.0 70.3452869877219,23.3058345478198,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14983">
+                <name>2|10 → 2|9</name>
+                <description>Pole Connection
+From: 6081935 (Loc: 2|10)
+To: 6081936 (Loc: 2|9)
+Span Length: 1.27</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14982">
+                    <coordinates>70.3452869877219,23.3058345478198,0.0 70.3452812880278,23.3058243864713,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14985">
+                <name>2|9 → 2|8</name>
+                <description>Pole Connection
+From: 6081936 (Loc: 2|9)
+To: 6081937 (Loc: 2|8)
+Span Length: 19.3</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14984">
+                    <coordinates>70.3452812880278,23.3058243864713,0.0 70.3453309088945,23.3056568780693,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14987">
+                <name>2|8 → 2|7</name>
+                <description>Pole Connection
+From: 6081937 (Loc: 2|8)
+To: 6081938 (Loc: 2|7)
+Span Length: 27.84</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14986">
+                    <coordinates>70.3453309088945,23.3056568780693,0.0 70.3453966230154,23.3054139289275,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14989">
+                <name>2|7 → 2|6</name>
+                <description>Pole Connection
+From: 6081938 (Loc: 2|7)
+To: 6081939 (Loc: 2|6)
+Span Length: 16.69</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14988">
+                    <coordinates>70.3453966230154,23.3054139289275,0.0 70.3454495966435,23.3052719774492,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14991">
+                <name>2|6 → 2|5</name>
+                <description>Pole Connection
+From: 6081939 (Loc: 2|6)
+To: 6081940 (Loc: 2|5)
+Span Length: 21.34</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14990">
+                    <coordinates>70.3454495966435,23.3052719774492,0.0 70.3452541306615,23.3052042348248,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14993">
+                <name>2|5 → 2|4</name>
+                <description>Pole Connection
+From: 6081940 (Loc: 2|5)
+To: 6081941 (Loc: 2|4)
+Span Length: 29.41</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14992">
+                    <coordinates>70.3452541306615,23.3052042348248,0.0 70.3452876582742,23.3049415778684,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14995">
+                <name>2|4 → 2|3</name>
+                <description>Pole Connection
+From: 6081941 (Loc: 2|4)
+To: 6081942 (Loc: 2|3)
+Span Length: 34.6</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14994">
+                    <coordinates>70.3452876582742,23.3049415778684,0.0 70.3453362733126,23.3046336558055,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14997">
+                <name>2|3 → 2|2</name>
+                <description>Pole Connection
+From: 6081942 (Loc: 2|3)
+To: 6081943 (Loc: 2|2)
+Span Length: 16.26</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14996">
+                    <coordinates>70.3453362733126,23.3046336558055,0.0 70.3453634306788,23.3044895480351,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="14999">
+                <name>2|2 → 2|1</name>
+                <description>Pole Connection
+From: 6081943 (Loc: 2|2)
+To: 6081944 (Loc: 2|1)
+Span Length: 27.42</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="14998">
+                    <coordinates>70.3453634306788,23.3044895480351,0.0 70.3453925997019,23.3042444412979,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="15001">
+                <name>2|1 → 2</name>
+                <description>Pole Connection
+From: 6081944 (Loc: 2|1)
+To: 6081945 (Loc: 2)
+Span Length: 51.47</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="15000">
+                    <coordinates>70.3453925997019,23.3042444412979,0.0 70.3454995527864,23.3037921011711,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="15003">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6081945 (Loc: 2)
+To: 6081946 (Loc: 1)
+Span Length: 14.26</description>
+                <styleUrl>#14895</styleUrl>
+                <LineString id="15002">
+                    <coordinates>70.3454995527864,23.3037921011711,0.0 70.3453607484698,23.3037782445738,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

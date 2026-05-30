@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="4334">
+        <name>TC 8211463 - BHACHAU CITY - URBAN</name>
+        <Folder id="4347">
+            <Style id="4335">
+                <IconStyle id="4336">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="4337">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="4338">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8211463</name>
+            <Placemark id="4351">
+                <name>TC-8211463 (Loc: 54|3|2)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8211463
+Location: 54|3|2
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2954033610679
+Longitude: 70.3446489572525</description>
+                <styleUrl>#4335</styleUrl>
+                <Point id="4350">
+                    <coordinates>70.3446489572525,23.2954033610679,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="4348">
+            <Style id="4339">
+                <IconStyle id="4340">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="4341">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="4342">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="4353">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4791842
+Location: 1
+Circuit: 1
+Feeder: BHACHAU CITY - URBAN
+Latitude: 23.2953931989227
+Longitude: 70.3445436805487</description>
+                <styleUrl>#4339</styleUrl>
+                <Point id="4352">
+                    <coordinates>70.3445436805487,23.2953931989227,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="4349">
+            <Style id="4345">
+                <LineStyle id="4346">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="4355">
+                <name>1 → TC-8211463</name>
+                <description>Pole to TC Connection
+From: 4791842 (Loc: 1)
+To: TC-8211463 (Loc: 54|3|2)
+Span Length: 10.81</description>
+                <styleUrl>#4345</styleUrl>
+                <LineString id="4354">
+                    <coordinates>70.3445436805487,23.2953931989227,0.0 70.3446489572525,23.2954033610679,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

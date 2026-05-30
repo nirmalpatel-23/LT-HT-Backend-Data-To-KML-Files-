@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="3456">
+        <name>TC 11829438 - BANIYARI_JGY</name>
+        <Folder id="3469">
+            <Style id="3457">
+                <IconStyle id="3458">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="3459">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="3460">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 11829438</name>
+            <Placemark id="3473">
+                <name>TC-11829438 (Loc: 193)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 11829438
+Location: 193
+Feeder: BANIYARI_JGY
+Latitude: 23.3755923604917
+Longitude: 70.2249282225966</description>
+                <styleUrl>#3457</styleUrl>
+                <Point id="3472">
+                    <coordinates>70.2249282225966,23.3755923604917,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="3470">
+            <Style id="3461">
+                <IconStyle id="3462">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="3463">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="3464">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="3475">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6083772
+Location: 1
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3758234864816
+Longitude: 70.2247327566147</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3474">
+                    <coordinates>70.2247327566147,23.3758234864816,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3477">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 6083755
+Location: 5
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3767919954013
+Longitude: 70.2247927710414</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3476">
+                    <coordinates>70.2247927710414,23.3767919954013,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3479">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 6083756
+Location: 4
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3766042646415
+Longitude: 70.2248467504978</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3478">
+                    <coordinates>70.2248467504978,23.3766042646415,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3481">
+                <name>3|9</name>
+                <description>Pole Location
+LT Ref ID: 6083757
+Location: 3|9
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3775078318914
+Longitude: 70.2227740734816</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3480">
+                    <coordinates>70.2227740734816,23.3775078318914,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3483">
+                <name>3|8</name>
+                <description>Pole Location
+LT Ref ID: 6083758
+Location: 3|8
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3773241029461
+Longitude: 70.2229346707463</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3482">
+                    <coordinates>70.2229346707463,23.3773241029461,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3485">
+                <name>3|7</name>
+                <description>Pole Location
+LT Ref ID: 6083759
+Location: 3|7
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3770745143059
+Longitude: 70.223169028759</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3484">
+                    <coordinates>70.223169028759,23.3770745143059,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3487">
+                <name>3|6</name>
+                <description>Pole Location
+LT Ref ID: 6083760
+Location: 3|6
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3767156721081
+Longitude: 70.2234741300344</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3486">
+                    <coordinates>70.2234741300344,23.3767156721081,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3489">
+                <name>3|5</name>
+                <description>Pole Location
+LT Ref ID: 6083761
+Location: 3|5
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3763469807421
+Longitude: 70.2237638086081</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3488">
+                    <coordinates>70.2237638086081,23.3763469807421,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3491">
+                <name>3|4</name>
+                <description>Pole Location
+LT Ref ID: 6083762
+Location: 3|4
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3760604594482
+Longitude: 70.2239820733666</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3490">
+                    <coordinates>70.2239820733666,23.3760604594482,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3493">
+                <name>3|3</name>
+                <description>Pole Location
+LT Ref ID: 6083763
+Location: 3|3
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3761574028125
+Longitude: 70.2242016792297</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3492">
+                    <coordinates>70.2242016792297,23.3761574028125,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3495">
+                <name>3|2</name>
+                <description>Pole Location
+LT Ref ID: 6083764
+Location: 3|2
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.376247267709
+Longitude: 70.2245339378715</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3494">
+                    <coordinates>70.2245339378715,23.376247267709,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3497">
+                <name>3|1</name>
+                <description>Pole Location
+LT Ref ID: 6083765
+Location: 3|1
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3762801976388
+Longitude: 70.2246908470988</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3496">
+                    <coordinates>70.2246908470988,23.3762801976388,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3499">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6083766
+Location: 3
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3762925078908
+Longitude: 70.2248175814748</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3498">
+                    <coordinates>70.2248175814748,23.3762925078908,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3501">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6083767
+Location: 2
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3759927529296
+Longitude: 70.2248152345419</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3500">
+                    <coordinates>70.2248152345419,23.3759927529296,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3503">
+                <name>1|4</name>
+                <description>Pole Location
+LT Ref ID: 6083768
+Location: 1|4
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3754132452664
+Longitude: 70.2237510681152</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3502">
+                    <coordinates>70.2237510681152,23.3754132452664,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3505">
+                <name>1|3</name>
+                <description>Pole Location
+LT Ref ID: 6083769
+Location: 1|3
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3754806443229
+Longitude: 70.2239850908518</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3504">
+                    <coordinates>70.2239850908518,23.3754806443229,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3507">
+                <name>1|2</name>
+                <description>Pole Location
+LT Ref ID: 6083770
+Location: 1|2
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3755421959427
+Longitude: 70.2242643758655</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3506">
+                    <coordinates>70.2242643758655,23.3755421959427,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="3509">
+                <name>1|1</name>
+                <description>Pole Location
+LT Ref ID: 6083771
+Location: 1|1
+Circuit: 1
+Feeder: BANIYARI_JGY
+Latitude: 23.3755717407101
+Longitude: 70.2245808765292</description>
+                <styleUrl>#3461</styleUrl>
+                <Point id="3508">
+                    <coordinates>70.2245808765292,23.3755717407101,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="3471">
+            <Style id="3467">
+                <LineStyle id="3468">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="3465">
+                <LineStyle id="3466">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="3511">
+                <name>1 → TC-11829438</name>
+                <description>Pole to TC Connection
+From: 6083772 (Loc: 1)
+To: TC-11829438 (Loc: 193)
+Span Length: 32.54</description>
+                <styleUrl>#3467</styleUrl>
+                <LineString id="3510">
+                    <coordinates>70.2247327566147,23.3758234864816,0.0 70.2249282225966,23.3755923604917,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3513">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 6083755 (Loc: 5)
+To: 6083756 (Loc: 4)
+Span Length: 21.59</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3512">
+                    <coordinates>70.2247927710414,23.3767919954013,0.0 70.2248467504978,23.3766042646415,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3515">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 6083756 (Loc: 4)
+To: 6083766 (Loc: 3)
+Span Length: 34.79</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3514">
+                    <coordinates>70.2248467504978,23.3766042646415,0.0 70.2248175814748,23.3762925078908,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3517">
+                <name>3|9 → 3|8</name>
+                <description>Pole Connection
+From: 6083757 (Loc: 3|9)
+To: 6083758 (Loc: 3|8)
+Span Length: 26.19</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3516">
+                    <coordinates>70.2227740734816,23.3775078318914,0.0 70.2229346707463,23.3773241029461,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3519">
+                <name>3|8 → 3|7</name>
+                <description>Pole Connection
+From: 6083758 (Loc: 3|8)
+To: 6083759 (Loc: 3|7)
+Span Length: 36.64</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3518">
+                    <coordinates>70.2229346707463,23.3773241029461,0.0 70.223169028759,23.3770745143059,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3521">
+                <name>3|7 → 3|6</name>
+                <description>Pole Connection
+From: 6083759 (Loc: 3|7)
+To: 6083760 (Loc: 3|6)
+Span Length: 50.62</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3520">
+                    <coordinates>70.223169028759,23.3770745143059,0.0 70.2234741300344,23.3767156721081,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3523">
+                <name>3|6 → 3|5</name>
+                <description>Pole Connection
+From: 6083760 (Loc: 3|6)
+To: 6083761 (Loc: 3|5)
+Span Length: 50.55</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3522">
+                    <coordinates>70.2234741300344,23.3767156721081,0.0 70.2237638086081,23.3763469807421,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3525">
+                <name>3|5 → 3|4</name>
+                <description>Pole Connection
+From: 6083761 (Loc: 3|5)
+To: 6083762 (Loc: 3|4)
+Span Length: 38.88</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3524">
+                    <coordinates>70.2237638086081,23.3763469807421,0.0 70.2239820733666,23.3760604594482,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3527">
+                <name>3|4 → 3|3</name>
+                <description>Pole Connection
+From: 6083762 (Loc: 3|4)
+To: 6083763 (Loc: 3|3)
+Span Length: 24.87</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3526">
+                    <coordinates>70.2239820733666,23.3760604594482,0.0 70.2242016792297,23.3761574028125,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3529">
+                <name>3|3 → 3|2</name>
+                <description>Pole Connection
+From: 6083763 (Loc: 3|3)
+To: 6083764 (Loc: 3|2)
+Span Length: 35.35</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3528">
+                    <coordinates>70.2242016792297,23.3761574028125,0.0 70.2245339378715,23.376247267709,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3531">
+                <name>3|2 → 3|1</name>
+                <description>Pole Connection
+From: 6083764 (Loc: 3|2)
+To: 6083765 (Loc: 3|1)
+Span Length: 16.43</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3530">
+                    <coordinates>70.2245339378715,23.376247267709,0.0 70.2246908470988,23.3762801976388,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3533">
+                <name>3|1 → 3</name>
+                <description>Pole Connection
+From: 6083765 (Loc: 3|1)
+To: 6083766 (Loc: 3)
+Span Length: 13.01</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3532">
+                    <coordinates>70.2246908470988,23.3762801976388,0.0 70.2248175814748,23.3762925078908,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3535">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6083766 (Loc: 3)
+To: 6083767 (Loc: 2)
+Span Length: 33.33</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3534">
+                    <coordinates>70.2248175814748,23.3762925078908,0.0 70.2248152345419,23.3759927529296,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3537">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6083767 (Loc: 2)
+To: 6083772 (Loc: 1)
+Span Length: 20.62</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3536">
+                    <coordinates>70.2248152345419,23.3759927529296,0.0 70.2247327566147,23.3758234864816,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3539">
+                <name>1|4 → 1|3</name>
+                <description>Pole Connection
+From: 6083768 (Loc: 1|4)
+To: 6083769 (Loc: 1|3)
+Span Length: 25.03</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3538">
+                    <coordinates>70.2237510681152,23.3754132452664,0.0 70.2239850908518,23.3754806443229,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3541">
+                <name>1|3 → 1|2</name>
+                <description>Pole Connection
+From: 6083769 (Loc: 1|3)
+To: 6083770 (Loc: 1|2)
+Span Length: 29.32</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3540">
+                    <coordinates>70.2239850908518,23.3754806443229,0.0 70.2242643758655,23.3755421959427,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3543">
+                <name>1|2 → 1|1</name>
+                <description>Pole Connection
+From: 6083770 (Loc: 1|2)
+To: 6083771 (Loc: 1|1)
+Span Length: 32.47</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3542">
+                    <coordinates>70.2242643758655,23.3755421959427,0.0 70.2245808765292,23.3755717407101,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="3545">
+                <name>1|1 → 1</name>
+                <description>Pole Connection
+From: 6083771 (Loc: 1|1)
+To: 6083772 (Loc: 1)
+Span Length: 32</description>
+                <styleUrl>#3465</styleUrl>
+                <LineString id="3544">
+                    <coordinates>70.2245808765292,23.3755717407101,0.0 70.2247327566147,23.3758234864816,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

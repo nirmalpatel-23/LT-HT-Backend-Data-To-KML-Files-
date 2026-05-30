@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="33641">
+        <name>TC 11829122 - RADHEY_JGY</name>
+        <Folder id="33654">
+            <Style id="33642">
+                <IconStyle id="33643">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="33644">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="33645">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 11829122</name>
+            <Placemark id="33658">
+                <name>TC-11829122 (Loc: 96|60)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 11829122
+Location: 96|60
+Feeder: RADHEY_JGY
+Latitude: 23.5276425717947
+Longitude: 70.3388989716768</description>
+                <styleUrl>#33642</styleUrl>
+                <Point id="33657">
+                    <coordinates>70.3388989716768,23.5276425717947,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="33655">
+            <Style id="33646">
+                <IconStyle id="33647">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="33648">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="33649">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="33660">
+                <name>3|1</name>
+                <description>Pole Location
+LT Ref ID: 8888003
+Location: 3|1
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.52784392113906
+Longitude: 70.33803731203079</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33659">
+                    <coordinates>70.33803731203079,23.52784392113906,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33662">
+                <name>2|1</name>
+                <description>Pole Location
+LT Ref ID: 8888033
+Location: 2|1
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.52794229017236
+Longitude: 70.33831290900707</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33661">
+                    <coordinates>70.33831290900707,23.52794229017236,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33664">
+                <name>3|1A</name>
+                <description>Pole Location
+LT Ref ID: 8888644
+Location: 3|1A
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.52779596620867
+Longitude: 70.33802390098572</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33663">
+                    <coordinates>70.33802390098572,23.52779596620867,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33666">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 6083296
+Location: 1
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5277556963498
+Longitude: 70.3387366980314</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33665">
+                    <coordinates>70.3387366980314,23.5277556963498,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33668">
+                <name>7</name>
+                <description>Pole Location
+LT Ref ID: 6083277
+Location: 7
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5276109091981
+Longitude: 70.3372078388929</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33667">
+                    <coordinates>70.3372078388929,23.5276109091981,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33670">
+                <name>6|12</name>
+                <description>Pole Location
+LT Ref ID: 6083278
+Location: 6|12
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5267049868212
+Longitude: 70.3356360644102</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33669">
+                    <coordinates>70.3356360644102,23.5267049868212,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33672">
+                <name>6|11</name>
+                <description>Pole Location
+LT Ref ID: 6083279
+Location: 6|11
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5264218655866
+Longitude: 70.3357450291514</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33671">
+                    <coordinates>70.3357450291514,23.5264218655866,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33674">
+                <name>6|10</name>
+                <description>Pole Location
+LT Ref ID: 6083280
+Location: 6|10
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5262736954903
+Longitude: 70.3361761942506</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33673">
+                    <coordinates>70.3361761942506,23.5262736954903,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33676">
+                <name>6|9</name>
+                <description>Pole Location
+LT Ref ID: 6083281
+Location: 6|9
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5261956140862
+Longitude: 70.3365225344896</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33675">
+                    <coordinates>70.3365225344896,23.5261956140862,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33678">
+                <name>6|8</name>
+                <description>Pole Location
+LT Ref ID: 6083282
+Location: 6|8
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5261418178162
+Longitude: 70.3369600698352</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33677">
+                    <coordinates>70.3369600698352,23.5261418178162,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33680">
+                <name>6|7</name>
+                <description>Pole Location
+LT Ref ID: 6083283
+Location: 6|7
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5262684695711
+Longitude: 70.3372410312295</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33679">
+                    <coordinates>70.3372410312295,23.5262684695711,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33682">
+                <name>6|6|1</name>
+                <description>Pole Location
+LT Ref ID: 6083284
+Location: 6|6|1
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5262850695493
+Longitude: 70.3376986831427</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33681">
+                    <coordinates>70.3376986831427,23.5262850695493,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33684">
+                <name>6|6</name>
+                <description>Pole Location
+LT Ref ID: 6083285
+Location: 6|6
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5264366211058
+Longitude: 70.3375253453851</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33683">
+                    <coordinates>70.3375253453851,23.5264366211058,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33686">
+                <name>6|5</name>
+                <description>Pole Location
+LT Ref ID: 6083286
+Location: 6|5
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5265749540171
+Longitude: 70.3377640619874</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33685">
+                    <coordinates>70.3377640619874,23.5265749540171,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33688">
+                <name>6|4</name>
+                <description>Pole Location
+LT Ref ID: 6083287
+Location: 6|4
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.526682546181
+Longitude: 70.337948128581</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33687">
+                    <coordinates>70.337948128581,23.526682546181,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33690">
+                <name>6|3</name>
+                <description>Pole Location
+LT Ref ID: 6083288
+Location: 6|3
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5267643161667
+Longitude: 70.3381506353617</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33689">
+                    <coordinates>70.3381506353617,23.5267643161667,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33692">
+                <name>6|2</name>
+                <description>Pole Location
+LT Ref ID: 6083289
+Location: 6|2
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5269238597143
+Longitude: 70.3379384055734</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33691">
+                    <coordinates>70.3379384055734,23.5269238597143,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33694">
+                <name>6|1</name>
+                <description>Pole Location
+LT Ref ID: 6083290
+Location: 6|1
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5271227509181
+Longitude: 70.337694324553</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33693">
+                    <coordinates>70.337694324553,23.5271227509181,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33696">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 6083291
+Location: 6
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5273634488354
+Longitude: 70.3374083340168</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33695">
+                    <coordinates>70.3374083340168,23.5273634488354,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33698">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 6083292
+Location: 5
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5271989873431
+Longitude: 70.3377231582999</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33697">
+                    <coordinates>70.3377231582999,23.5271989873431,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33700">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 6083293
+Location: 4
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5273566859369
+Longitude: 70.3378968313336</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33699">
+                    <coordinates>70.3378968313336,23.5273566859369,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33702">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 6083294
+Location: 3
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.5275079288552
+Longitude: 70.3382032737136</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33701">
+                    <coordinates>70.3382032737136,23.5275079288552,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33704">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 6083295
+Location: 2
+Circuit: 1
+Feeder: RADHEY_JGY
+Latitude: 23.52763334968
+Longitude: 70.3384835645556</description>
+                <styleUrl>#33646</styleUrl>
+                <Point id="33703">
+                    <coordinates>70.3384835645556,23.52763334968,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="33656">
+            <Style id="33650">
+                <LineStyle id="33651">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="33652">
+                <LineStyle id="33653">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="33706">
+                <name>3|1 → 3</name>
+                <description>Pole Connection
+From: 8888003 (Loc: 3|1)
+To: 6083294 (Loc: 3)
+Span Length: 41.01</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33705">
+                    <coordinates>70.33803731203079,23.52784392113906,0.0 70.3382032737136,23.5275079288552,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33708">
+                <name>2|1 → 2</name>
+                <description>Pole Connection
+From: 8888033 (Loc: 2|1)
+To: 6083295 (Loc: 2)
+Span Length: 38.51</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33707">
+                    <coordinates>70.33831290900707,23.52794229017236,0.0 70.3384835645556,23.52763334968,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33710">
+                <name>3|1A → 3</name>
+                <description>Pole Connection
+From: 8888644 (Loc: 3|1A)
+To: 6083294 (Loc: 3)
+Span Length: 36.88</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33709">
+                    <coordinates>70.33802390098572,23.52779596620867,0.0 70.3382032737136,23.5275079288552,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33712">
+                <name>1 → TC-11829122</name>
+                <description>Pole to TC Connection
+From: 6083296 (Loc: 1)
+To: TC-11829122 (Loc: 96|60)
+Span Length: 20.78</description>
+                <styleUrl>#33652</styleUrl>
+                <LineString id="33711">
+                    <coordinates>70.3387366980314,23.5277556963498,0.0 70.3388989716768,23.5276425717947,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33714">
+                <name>7 → 6</name>
+                <description>Pole Connection
+From: 6083277 (Loc: 7)
+To: 6083291 (Loc: 6)
+Span Length: 34.28</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33713">
+                    <coordinates>70.3372078388929,23.5276109091981,0.0 70.3374083340168,23.5273634488354,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33716">
+                <name>6|12 → 6|11</name>
+                <description>Pole Connection
+From: 6083278 (Loc: 6|12)
+To: 6083279 (Loc: 6|11)
+Span Length: 33.38</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33715">
+                    <coordinates>70.3356360644102,23.5267049868212,0.0 70.3357450291514,23.5264218655866,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33718">
+                <name>6|11 → 6|10</name>
+                <description>Pole Connection
+From: 6083279 (Loc: 6|11)
+To: 6083280 (Loc: 6|10)
+Span Length: 46.94</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33717">
+                    <coordinates>70.3357450291514,23.5264218655866,0.0 70.3361761942506,23.5262736954903,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33720">
+                <name>6|10 → 6|9</name>
+                <description>Pole Connection
+From: 6083280 (Loc: 6|10)
+To: 6083281 (Loc: 6|9)
+Span Length: 36.36</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33719">
+                    <coordinates>70.3361761942506,23.5262736954903,0.0 70.3365225344896,23.5261956140862,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33722">
+                <name>6|9 → 6|8</name>
+                <description>Pole Connection
+From: 6083281 (Loc: 6|9)
+To: 6083282 (Loc: 6|8)
+Span Length: 45.01</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33721">
+                    <coordinates>70.3365225344896,23.5261956140862,0.0 70.3369600698352,23.5261418178162,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33724">
+                <name>6|8 → 6|7</name>
+                <description>Pole Connection
+From: 6083282 (Loc: 6|8)
+To: 6083283 (Loc: 6|7)
+Span Length: 31.92</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33723">
+                    <coordinates>70.3369600698352,23.5261418178162,0.0 70.3372410312295,23.5262684695711,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33726">
+                <name>6|7 → 6|6</name>
+                <description>Pole Connection
+From: 6083283 (Loc: 6|7)
+To: 6083285 (Loc: 6|6)
+Span Length: 34.49</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33725">
+                    <coordinates>70.3372410312295,23.5262684695711,0.0 70.3375253453851,23.5264366211058,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33728">
+                <name>6|6|1 → 6|6</name>
+                <description>Pole Connection
+From: 6083284 (Loc: 6|6|1)
+To: 6083285 (Loc: 6|6)
+Span Length: 24.42</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33727">
+                    <coordinates>70.3376986831427,23.5262850695493,0.0 70.3375253453851,23.5264366211058,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33730">
+                <name>6|6 → 6|5</name>
+                <description>Pole Connection
+From: 6083285 (Loc: 6|6)
+To: 6083286 (Loc: 6|5)
+Span Length: 28.79</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33729">
+                    <coordinates>70.3375253453851,23.5264366211058,0.0 70.3377640619874,23.5265749540171,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33732">
+                <name>6|5 → 6|4</name>
+                <description>Pole Connection
+From: 6083286 (Loc: 6|5)
+To: 6083287 (Loc: 6|4)
+Span Length: 22.26</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33731">
+                    <coordinates>70.3377640619874,23.5265749540171,0.0 70.337948128581,23.526682546181,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33734">
+                <name>6|4 → 6|3</name>
+                <description>Pole Connection
+From: 6083287 (Loc: 6|4)
+To: 6083288 (Loc: 6|3)
+Span Length: 22.56</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33733">
+                    <coordinates>70.337948128581,23.526682546181,0.0 70.3381506353617,23.5267643161667,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33736">
+                <name>6|3 → 6|2</name>
+                <description>Pole Connection
+From: 6083288 (Loc: 6|3)
+To: 6083289 (Loc: 6|2)
+Span Length: 27.98</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33735">
+                    <coordinates>70.3381506353617,23.5267643161667,0.0 70.3379384055734,23.5269238597143,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33738">
+                <name>6|2 → 6|1</name>
+                <description>Pole Connection
+From: 6083289 (Loc: 6|2)
+To: 6083290 (Loc: 6|1)
+Span Length: 33.29</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33737">
+                    <coordinates>70.3379384055734,23.5269238597143,0.0 70.337694324553,23.5271227509181,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33740">
+                <name>6|1 → 6</name>
+                <description>Pole Connection
+From: 6083290 (Loc: 6|1)
+To: 6083291 (Loc: 6)
+Span Length: 39.58</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33739">
+                    <coordinates>70.337694324553,23.5271227509181,0.0 70.3374083340168,23.5273634488354,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33742">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 6083291 (Loc: 6)
+To: 6083292 (Loc: 5)
+Span Length: 36.94</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33741">
+                    <coordinates>70.3374083340168,23.5273634488354,0.0 70.3377231582999,23.5271989873431,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33744">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 6083292 (Loc: 5)
+To: 6083293 (Loc: 4)
+Span Length: 24.92</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33743">
+                    <coordinates>70.3377231582999,23.5271989873431,0.0 70.3378968313336,23.5273566859369,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33746">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 6083293 (Loc: 4)
+To: 6083294 (Loc: 3)
+Span Length: 35.48</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33745">
+                    <coordinates>70.3378968313336,23.5273566859369,0.0 70.3382032737136,23.5275079288552,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33748">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 6083294 (Loc: 3)
+To: 6083295 (Loc: 2)
+Span Length: 31.8</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33747">
+                    <coordinates>70.3382032737136,23.5275079288552,0.0 70.3384835645556,23.52763334968,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33750">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 6083295 (Loc: 2)
+To: 6083296 (Loc: 1)
+Span Length: 29.17</description>
+                <styleUrl>#33650</styleUrl>
+                <LineString id="33749">
+                    <coordinates>70.3384835645556,23.52763334968,0.0 70.3387366980314,23.5277556963498,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="34146">
+        <name>TC 8228822 - TRISHUN - URBAN</name>
+        <Folder id="34159">
+            <Style id="34147">
+                <IconStyle id="34148">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="34149">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="34150">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8228822</name>
+            <Placemark id="34163">
+                <name>TC-8228822 (Loc: 185|28|1)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8228822
+Location: 185|28|1
+Feeder: TRISHUN - URBAN
+Latitude: 23.3253025733683
+Longitude: 70.3328358381987</description>
+                <styleUrl>#34147</styleUrl>
+                <Point id="34162">
+                    <coordinates>70.3328358381987,23.3253025733683,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="34160">
+            <Style id="34151">
+                <IconStyle id="34152">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="34153">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="34154">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="34165">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4795955
+Location: 2
+Circuit: 2
+Feeder: TRISHUN - URBAN
+Latitude: 23.325750837957
+Longitude: 70.3328938409686</description>
+                <styleUrl>#34151</styleUrl>
+                <Point id="34164">
+                    <coordinates>70.3328938409686,23.325750837957,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="34167">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4795954
+Location: 3
+Circuit: 2
+Feeder: TRISHUN - URBAN
+Latitude: 23.3259604996529
+Longitude: 70.3329169750214</description>
+                <styleUrl>#34151</styleUrl>
+                <Point id="34166">
+                    <coordinates>70.3329169750214,23.3259604996529,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="34169">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4795957
+Location: 1
+Circuit: 1
+Feeder: TRISHUN - URBAN
+Latitude: 23.3253084229846
+Longitude: 70.3328743949533</description>
+                <styleUrl>#34151</styleUrl>
+                <Point id="34168">
+                    <coordinates>70.3328743949533,23.3253084229846,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="34171">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4795956
+Location: 1
+Circuit: 2
+Feeder: TRISHUN - URBAN
+Latitude: 23.3256393876991
+Longitude: 70.3328777477145</description>
+                <styleUrl>#34151</styleUrl>
+                <Point id="34170">
+                    <coordinates>70.3328777477145,23.3256393876991,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="34161">
+            <Style id="34155">
+                <LineStyle id="34156">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="34157">
+                <LineStyle id="34158">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="34173">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4795955 (Loc: 2)
+To: 4795956 (Loc: 1)
+Span Length: 12.5</description>
+                <styleUrl>#34155</styleUrl>
+                <LineString id="34172">
+                    <coordinates>70.3328938409686,23.325750837957,0.0 70.3328777477145,23.3256393876991,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="34175">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4795954 (Loc: 3)
+To: 4795955 (Loc: 2)
+Span Length: 23.43</description>
+                <styleUrl>#34155</styleUrl>
+                <LineString id="34174">
+                    <coordinates>70.3329169750214,23.3259604996529,0.0 70.3328938409686,23.325750837957,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="34177">
+                <name>1 → TC-8228822</name>
+                <description>Pole to TC Connection
+From: 4795957 (Loc: 1)
+To: TC-8228822 (Loc: 185|28|1)
+Span Length: 3.99</description>
+                <styleUrl>#34157</styleUrl>
+                <LineString id="34176">
+                    <coordinates>70.3328743949533,23.3253084229846,0.0 70.3328358381987,23.3253025733683,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="34179">
+                <name>1 → TC-8228822</name>
+                <description>Pole to TC Connection
+From: 4795956 (Loc: 1)
+To: TC-8228822 (Loc: 185|28|1)
+Span Length: 37.7</description>
+                <styleUrl>#34157</styleUrl>
+                <LineString id="34178">
+                    <coordinates>70.3328777477145,23.3256393876991,0.0 70.3328358381987,23.3253025733683,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="18201">
+        <name>TC 8210323 - GUNATITPUR JGY</name>
+        <Folder id="18214">
+            <Style id="18202">
+                <IconStyle id="18203">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="18204">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="18205">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8210323</name>
+            <Placemark id="18218">
+                <name>TC-8210323 (Loc: 40)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8210323
+Location: 40
+Feeder: GUNATITPUR JGY
+Latitude: 23.2989394325525
+Longitude: 70.2634655311704</description>
+                <styleUrl>#18202</styleUrl>
+                <Point id="18217">
+                    <coordinates>70.2634655311704,23.2989394325525,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="18215">
+            <Style id="18206">
+                <IconStyle id="18207">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="18208">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="18209">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="18220">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4791541
+Location: 2
+Circuit: 1
+Feeder: GUNATITPUR JGY
+Latitude: 23.2991060256079
+Longitude: 70.2634497731924</description>
+                <styleUrl>#18206</styleUrl>
+                <Point id="18219">
+                    <coordinates>70.2634497731924,23.2991060256079,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="18222">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4791540
+Location: 3
+Circuit: 1
+Feeder: GUNATITPUR JGY
+Latitude: 23.2993409799692
+Longitude: 70.2634289860725</description>
+                <styleUrl>#18206</styleUrl>
+                <Point id="18221">
+                    <coordinates>70.2634289860725,23.2993409799692,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="18224">
+                <name>3|1</name>
+                <description>Pole Location
+LT Ref ID: 4791539
+Location: 3|1
+Circuit: 1
+Feeder: GUNATITPUR JGY
+Latitude: 23.2993024881298
+Longitude: 70.2631198614836</description>
+                <styleUrl>#18206</styleUrl>
+                <Point id="18223">
+                    <coordinates>70.2631198614836,23.2993024881298,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="18226">
+                <name>3|2</name>
+                <description>Pole Location
+LT Ref ID: 4791538
+Location: 3|2
+Circuit: 1
+Feeder: GUNATITPUR JGY
+Latitude: 23.2996273589048
+Longitude: 70.2631423249841</description>
+                <styleUrl>#18206</styleUrl>
+                <Point id="18225">
+                    <coordinates>70.2631423249841,23.2996273589048,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="18228">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4791537
+Location: 4
+Circuit: 1
+Feeder: GUNATITPUR JGY
+Latitude: 23.2995217374982
+Longitude: 70.2634078636765</description>
+                <styleUrl>#18206</styleUrl>
+                <Point id="18227">
+                    <coordinates>70.2634078636765,23.2995217374982,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="18230">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 4791536
+Location: 5
+Circuit: 1
+Feeder: GUNATITPUR JGY
+Latitude: 23.2997385230353
+Longitude: 70.2633813768625</description>
+                <styleUrl>#18206</styleUrl>
+                <Point id="18229">
+                    <coordinates>70.2633813768625,23.2997385230353,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="18232">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4791542
+Location: 1
+Circuit: 1
+Feeder: GUNATITPUR JGY
+Latitude: 23.298987162562
+Longitude: 70.2634668722749</description>
+                <styleUrl>#18206</styleUrl>
+                <Point id="18231">
+                    <coordinates>70.2634668722749,23.298987162562,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="18216">
+            <Style id="18210">
+                <LineStyle id="18211">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="18212">
+                <LineStyle id="18213">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="18234">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4791541 (Loc: 2)
+To: 4791542 (Loc: 1)
+Span Length: 13.33</description>
+                <styleUrl>#18210</styleUrl>
+                <LineString id="18233">
+                    <coordinates>70.2634497731924,23.2991060256079,0.0 70.2634668722749,23.298987162562,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="18236">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4791540 (Loc: 3)
+To: 4791541 (Loc: 2)
+Span Length: 26.21</description>
+                <styleUrl>#18210</styleUrl>
+                <LineString id="18235">
+                    <coordinates>70.2634289860725,23.2993409799692,0.0 70.2634497731924,23.2991060256079,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="18238">
+                <name>3|1 → 3</name>
+                <description>Pole Connection
+From: 4791539 (Loc: 3|1)
+To: 4791540 (Loc: 3)
+Span Length: 31.86</description>
+                <styleUrl>#18210</styleUrl>
+                <LineString id="18237">
+                    <coordinates>70.2631198614836,23.2993024881298,0.0 70.2634289860725,23.2993409799692,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="18240">
+                <name>3|2 → 3|1</name>
+                <description>Pole Connection
+From: 4791538 (Loc: 3|2)
+To: 4791539 (Loc: 3|1)
+Span Length: 36.2</description>
+                <styleUrl>#18210</styleUrl>
+                <LineString id="18239">
+                    <coordinates>70.2631423249841,23.2996273589048,0.0 70.2631198614836,23.2993024881298,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="18242">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4791537 (Loc: 4)
+To: 4791540 (Loc: 3)
+Span Length: 20.21</description>
+                <styleUrl>#18210</styleUrl>
+                <LineString id="18241">
+                    <coordinates>70.2634078636765,23.2995217374982,0.0 70.2634289860725,23.2993409799692,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="18244">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 4791536 (Loc: 5)
+To: 4791537 (Loc: 4)
+Span Length: 24.26</description>
+                <styleUrl>#18210</styleUrl>
+                <LineString id="18243">
+                    <coordinates>70.2633813768625,23.2997385230353,0.0 70.2634078636765,23.2995217374982,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="18246">
+                <name>1 → TC-8210323</name>
+                <description>Pole to TC Connection
+From: 4791542 (Loc: 1)
+To: TC-8210323 (Loc: 40)
+Span Length: 5.31</description>
+                <styleUrl>#18212</styleUrl>
+                <LineString id="18245">
+                    <coordinates>70.2634668722749,23.298987162562,0.0 70.2634655311704,23.2989394325525,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="6995">
+        <name>TC 8211418 - BHACHAU_CITY</name>
+        <Folder id="7008">
+            <Style id="6996">
+                <IconStyle id="6997">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.5</scale>
+                    <heading>0</heading>
+                    <Icon id="6998">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/red-square.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="6999">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1.2</scale>
+                </LabelStyle>
+            </Style>
+            <name>TC - 8211418</name>
+            <Placemark id="7012">
+                <name>TC-8211418 (Loc: 67|17)</name>
+                <description>Transformer Center (TC)
+HT Ref ID: 8211418
+Location: 67|17
+Feeder: BHACHAU_CITY
+Latitude: 23.2977778943983
+Longitude: 70.342036485672</description>
+                <styleUrl>#6996</styleUrl>
+                <Point id="7011">
+                    <coordinates>70.342036485672,23.2977778943983,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="7009">
+            <Style id="7000">
+                <IconStyle id="7001">
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                    <heading>0</heading>
+                    <Icon id="7002">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+                    </Icon>
+                </IconStyle>
+                <LabelStyle id="7003">
+                    <color>ffffffff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>0.9</scale>
+                </LabelStyle>
+            </Style>
+            <name>Poles</name>
+            <Placemark id="7014">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 8888053
+Location: 1
+Circuit: ss
+Feeder: BHACHAU_CITY
+Latitude: 23.29787119966702
+Longitude: 70.3420053049922</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7013">
+                    <coordinates>70.3420053049922,23.29787119966702,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7016">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 8888054
+Location: 2
+Circuit: ss
+Feeder: BHACHAU_CITY
+Latitude: 23.29787581873802
+Longitude: 70.34164622426033</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7015">
+                    <coordinates>70.34164622426033,23.29787581873802,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7018">
+                <name>1</name>
+                <description>Pole Location
+LT Ref ID: 4792274
+Location: 1
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2976639571828
+Longitude: 70.3419486433268</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7017">
+                    <coordinates>70.3419486433268,23.2976639571828,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7020">
+                <name>4|1</name>
+                <description>Pole Location
+LT Ref ID: 4791827
+Location: 4|1
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2980818291419
+Longitude: 70.3424059599638</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7019">
+                    <coordinates>70.3424059599638,23.2980818291419,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7022">
+                <name>12|1</name>
+                <description>Pole Location
+LT Ref ID: 4792234
+Location: 12|1
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2990299655881
+Longitude: 70.3433541208506</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7021">
+                    <coordinates>70.3433541208506,23.2990299655881,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7024">
+                <name>8|1</name>
+                <description>Pole Location
+LT Ref ID: 4792235
+Location: 8|1
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2981498833308
+Longitude: 70.3433333337307</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7023">
+                    <coordinates>70.3433333337307,23.2981498833308,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7026">
+                <name>15</name>
+                <description>Pole Location
+LT Ref ID: 4792260
+Location: 15
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2997465293125
+Longitude: 70.3432190045715</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7025">
+                    <coordinates>70.3432190045715,23.2997465293125,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7028">
+                <name>14</name>
+                <description>Pole Location
+LT Ref ID: 4792261
+Location: 14
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.299515578813
+Longitude: 70.3431593254209</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7027">
+                    <coordinates>70.3431593254209,23.299515578813,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7030">
+                <name>13</name>
+                <description>Pole Location
+LT Ref ID: 4792262
+Location: 13
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.299262456605
+Longitude: 70.3431204333901</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7029">
+                    <coordinates>70.3431204333901,23.299262456605,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7032">
+                <name>12</name>
+                <description>Pole Location
+LT Ref ID: 4792263
+Location: 12
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2990718447947
+Longitude: 70.3431150689721</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7031">
+                    <coordinates>70.3431150689721,23.2990718447947,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7034">
+                <name>11</name>
+                <description>Pole Location
+LT Ref ID: 4792264
+Location: 11
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2988689152814
+Longitude: 70.3431140631437</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7033">
+                    <coordinates>70.3431140631437,23.2988689152814,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7036">
+                <name>10</name>
+                <description>Pole Location
+LT Ref ID: 4792265
+Location: 10
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2985948521696
+Longitude: 70.3431009873748</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7035">
+                    <coordinates>70.3431009873748,23.2985948521696,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7038">
+                <name>9</name>
+                <description>Pole Location
+LT Ref ID: 4792266
+Location: 9
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.29832941073
+Longitude: 70.3430262207985</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7037">
+                    <coordinates>70.3430262207985,23.29832941073,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7040">
+                <name>8</name>
+                <description>Pole Location
+LT Ref ID: 4792267
+Location: 8
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2980427210629
+Longitude: 70.342937707901</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7039">
+                    <coordinates>70.342937707901,23.2980427210629,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7042">
+                <name>7</name>
+                <description>Pole Location
+LT Ref ID: 4792268
+Location: 7
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.297781897596
+Longitude: 70.3428384661674</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7041">
+                    <coordinates>70.3428384661674,23.297781897596,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7044">
+                <name>6</name>
+                <description>Pole Location
+LT Ref ID: 4792269
+Location: 6
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2975216894956
+Longitude: 70.3427311778069</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7043">
+                    <coordinates>70.3427311778069,23.2975216894956,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7046">
+                <name>5</name>
+                <description>Pole Location
+LT Ref ID: 4792270
+Location: 5
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2975641850544
+Longitude: 70.3426299244165</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7045">
+                    <coordinates>70.3426299244165,23.2975641850544,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7048">
+                <name>4</name>
+                <description>Pole Location
+LT Ref ID: 4792271
+Location: 4
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2976310077536
+Longitude: 70.3424176946282</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7047">
+                    <coordinates>70.3424176946282,23.2976310077536,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7050">
+                <name>3</name>
+                <description>Pole Location
+LT Ref ID: 4792272
+Location: 3
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2975500198697
+Longitude: 70.3422540798783</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7049">
+                    <coordinates>70.3422540798783,23.2975500198697,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="7052">
+                <name>2</name>
+                <description>Pole Location
+LT Ref ID: 4792273
+Location: 2
+Circuit: 2
+Feeder: BHACHAU_CITY
+Latitude: 23.2974493238388
+Longitude: 70.3420653194189</description>
+                <styleUrl>#7000</styleUrl>
+                <Point id="7051">
+                    <coordinates>70.3420653194189,23.2974493238388,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="7010">
+            <Style id="7006">
+                <LineStyle id="7007">
+                    <color>ff00ffff</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <Style id="7004">
+                <LineStyle id="7005">
+                    <color>ff008000</color>
+                    <colorMode>normal</colorMode>
+                    <width>3</width>
+                </LineStyle>
+            </Style>
+            <name>Connections</name>
+            <Placemark id="7054">
+                <name>1 → TC-8211418</name>
+                <description>Pole to TC Connection
+From: 8888053 (Loc: 1)
+To: TC-8211418 (Loc: 67|17)
+Span Length: 10.85</description>
+                <styleUrl>#7006</styleUrl>
+                <LineString id="7053">
+                    <coordinates>70.3420053049922,23.29787119966702,0.0 70.342036485672,23.2977778943983,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7056">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 8888054 (Loc: 2)
+To: 8888053 (Loc: 1)
+Span Length: 36.68</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7055">
+                    <coordinates>70.34164622426033,23.29787581873802,0.0 70.3420053049922,23.29787119966702,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7058">
+                <name>1 → TC-8211418</name>
+                <description>Pole to TC Connection
+From: 4792274 (Loc: 1)
+To: TC-8211418 (Loc: 67|17)
+Span Length: 15.52</description>
+                <styleUrl>#7006</styleUrl>
+                <LineString id="7057">
+                    <coordinates>70.3419486433268,23.2976639571828,0.0 70.342036485672,23.2977778943983,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7060">
+                <name>4|1 → 4</name>
+                <description>Pole Connection
+From: 4791827 (Loc: 4|1)
+To: 4792271 (Loc: 4)
+Span Length: 50.14</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7059">
+                    <coordinates>70.3424059599638,23.2980818291419,0.0 70.3424176946282,23.2976310077536,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7062">
+                <name>12|1 → 12</name>
+                <description>Pole Connection
+From: 4792234 (Loc: 12|1)
+To: 4792263 (Loc: 12)
+Span Length: 24.85</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7061">
+                    <coordinates>70.3433541208506,23.2990299655881,0.0 70.3431150689721,23.2990718447947,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7064">
+                <name>8|1 → 8</name>
+                <description>Pole Connection
+From: 4792235 (Loc: 8|1)
+To: 4792267 (Loc: 8)
+Span Length: 42.13</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7063">
+                    <coordinates>70.3433333337307,23.2981498833308,0.0 70.342937707901,23.2980427210629,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7066">
+                <name>15 → 14</name>
+                <description>Pole Connection
+From: 4792260 (Loc: 15)
+To: 4792261 (Loc: 14)
+Span Length: 26.39</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7065">
+                    <coordinates>70.3432190045715,23.2997465293125,0.0 70.3431593254209,23.299515578813,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7068">
+                <name>14 → 13</name>
+                <description>Pole Connection
+From: 4792261 (Loc: 14)
+To: 4792262 (Loc: 13)
+Span Length: 28.42</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7067">
+                    <coordinates>70.3431593254209,23.299515578813,0.0 70.3431204333901,23.299262456605,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7070">
+                <name>13 → 12</name>
+                <description>Pole Connection
+From: 4792262 (Loc: 13)
+To: 4792263 (Loc: 12)
+Span Length: 21.2</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7069">
+                    <coordinates>70.3431204333901,23.299262456605,0.0 70.3431150689721,23.2990718447947,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7072">
+                <name>12 → 11</name>
+                <description>Pole Connection
+From: 4792263 (Loc: 12)
+To: 4792264 (Loc: 11)
+Span Length: 22.56</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7071">
+                    <coordinates>70.3431150689721,23.2990718447947,0.0 70.3431140631437,23.2988689152814,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7074">
+                <name>11 → 10</name>
+                <description>Pole Connection
+From: 4792264 (Loc: 11)
+To: 4792265 (Loc: 10)
+Span Length: 30.5</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7073">
+                    <coordinates>70.3431140631437,23.2988689152814,0.0 70.3431009873748,23.2985948521696,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7076">
+                <name>10 → 9</name>
+                <description>Pole Connection
+From: 4792265 (Loc: 10)
+To: 4792266 (Loc: 9)
+Span Length: 30.49</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7075">
+                    <coordinates>70.3431009873748,23.2985948521696,0.0 70.3430262207985,23.29832941073,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7078">
+                <name>9 → 8</name>
+                <description>Pole Connection
+From: 4792266 (Loc: 9)
+To: 4792267 (Loc: 8)
+Span Length: 33.14</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7077">
+                    <coordinates>70.3430262207985,23.29832941073,0.0 70.342937707901,23.2980427210629,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7080">
+                <name>8 → 7</name>
+                <description>Pole Connection
+From: 4792267 (Loc: 8)
+To: 4792268 (Loc: 7)
+Span Length: 30.72</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7079">
+                    <coordinates>70.342937707901,23.2980427210629,0.0 70.3428384661674,23.297781897596,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7082">
+                <name>7 → 6</name>
+                <description>Pole Connection
+From: 4792268 (Loc: 7)
+To: 4792269 (Loc: 6)
+Span Length: 30.94</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7081">
+                    <coordinates>70.3428384661674,23.297781897596,0.0 70.3427311778069,23.2975216894956,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7084">
+                <name>6 → 5</name>
+                <description>Pole Connection
+From: 4792269 (Loc: 6)
+To: 4792270 (Loc: 5)
+Span Length: 11.37</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7083">
+                    <coordinates>70.3427311778069,23.2975216894956,0.0 70.3426299244165,23.2975641850544,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7086">
+                <name>5 → 4</name>
+                <description>Pole Connection
+From: 4792270 (Loc: 5)
+To: 4792271 (Loc: 4)
+Span Length: 22.91</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7085">
+                    <coordinates>70.3426299244165,23.2975641850544,0.0 70.3424176946282,23.2976310077536,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7088">
+                <name>4 → 3</name>
+                <description>Pole Connection
+From: 4792271 (Loc: 4)
+To: 4792272 (Loc: 3)
+Span Length: 18.98</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7087">
+                    <coordinates>70.3424176946282,23.2976310077536,0.0 70.3422540798783,23.2975500198697,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7090">
+                <name>3 → 2</name>
+                <description>Pole Connection
+From: 4792272 (Loc: 3)
+To: 4792273 (Loc: 2)
+Span Length: 22.29</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7089">
+                    <coordinates>70.3422540798783,23.2975500198697,0.0 70.3420653194189,23.2974493238388,0.0</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="7092">
+                <name>2 → 1</name>
+                <description>Pole Connection
+From: 4792273 (Loc: 2)
+To: 4792274 (Loc: 1)
+Span Length: 26.68</description>
+                <styleUrl>#7004</styleUrl>
+                <LineString id="7091">
+                    <coordinates>70.3420653194189,23.2974493238388,0.0 70.3419486433268,23.2976639571828,0.0</coordinates>
+                </LineString>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
